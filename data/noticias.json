@@ -1,6 +1,6 @@
 {
-  "revisado": "2026-11-28T04:10:44.413Z",
-  "actualizado": "2026-11-28T04:10:44.413Z",
+  "revisado": "2026-11-28T13:28:51.894Z",
+  "actualizado": "2026-11-28T13:28:51.894Z",
   "noticias": [
     {
       "titulo": "Tránsito de Rionegro incorpora 14 vehículos para reforzar la atención en las vías",
@@ -10,10 +10,24 @@
       "auto": true
     },
     {
+      "titulo": "Aeropuerto José María Córdova de Rionegro recibiría 240 000 visitantes en diciembre y 215 000 en enero",
+      "medio": "MiOriente",
+      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVHQxajgxX0tTWGNUbmpHZlJ5dTBST1kzcmtJVGo2TzN2ZE9NSnV1clRYRHZ5SlVaejRxa3M5YkZjMGNnOUM1WG9ienJ2Zy1vTDliTzIwYzlqSnhncm9SVVFRMWJlbEFjVVg4ZHFseXZxTndpZmFyR0hkMzJBYzBMQlRMZExLRWw1ZkhLYnpxMkhJSVBhV3pMN1dvRHBMSGFxOEd5eHBTeGNRZzBOQ09SelFYaUVFUHpnMDk5WGRfTVo1cDFQQ3BJeGFXWXczcWJscGVZT3VISE9YX0Rr?oc=5",
+      "fecha": "2026-11-27T20:00:02.000Z",
+      "auto": true
+    },
+    {
       "titulo": "Hospital Regional San Juan de Dios de Rionegro recibe distinción departamental por su excelencia en atención materna",
       "medio": "MiOriente",
       "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVmd5NHBoakRDYjgzX0lVTndabW1BNkxCN1ozTWhLS1VLRWV0bmR6Rlphdmw1QVN4dlU3Q3BXaVdRRVFXOGpFRjZLUnVobU5yWDRmaWNrN3RZdkxxRnVnT0dGOEVNVEkwbHppUkEzd0QzenV4N1l2RGVwT3hvU1VYUExybEE0dw?oc=5",
       "fecha": "2026-11-27T16:13:21.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Clima en El Carmen de Viboral, Antioquia por horas",
+      "medio": "SpaceRef",
+      "enlace": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvbWVzM1B5SzVOQ05aamxEdjFJMmptOVNIWjFpOFBQelRLR00wM2xILTdLLVdUM0ZSWDdiS0Jsd3ozMXpPT01wcWNCNjF3dFVRLUJfbUdRejMtQmtGNXFkVEFZUTE2aDhMOVlQTVBn?oc=5",
+      "fecha": "2026-11-27T16:02:18.000Z",
       "auto": true
     },
     {
@@ -486,6 +500,13 @@
       "auto": true
     },
     {
+      "titulo": "En Rionegro y Medellín hay convocatorias para las marchas de este 19 de noviembre. De la Espriella y Petro se pronunciaron",
+      "medio": "MiOriente",
+      "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZ25zSDUtc3dSV1hCNFo3eENWUllRdU85N2pudUlLRV96WHl1eXFpckE0a2FfZWNQZmNQZEVEN0ZoN09LdWpKTjZGQmwxV1JuZGpDRi1BSTFEWHBLbXZ0RUZxRXhZc3lZZzgwYkEwY0dhZ3d0RnZab09VVmx4aE1wc09yRFBzbXBYZG5XcGk1ZV8zbHJzMklYTkZwbERHTkR2Ulc3OE5iaFkwNEp2QlJJaG01anBCUDNsaTY0aXVoRnRZMkZ3NFRZNHFyeGhCaFN3SWctX3BpOWdkemhydW9FbVVoMXZZZXpqZ29z?oc=5",
+      "fecha": "2026-11-18T08:00:00.000Z",
+      "auto": true
+    },
+    {
       "titulo": "Autoridades investigan tres muertes ocurridas el fin de semana en La Ceja",
       "medio": "MiOriente",
       "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYWdINS1iSGt3N3JaVllhX0VoVklKcklTaVYyOUFuNmQtQzBHTS1lVVlmR3Z1b3ByNHU1X0N1TGh1aHpKWWZRS1F6UkQ5OHZFMzBMczRoYXl1SFVSWXZxdTJVWmpxZXJxZm5QMDVpVF9DN2FhRkpYYmJLaFo5STNYVE9nRlZpZTU1cFE?oc=5",
@@ -616,6 +637,13 @@
       "medio": "La Prensa Oriente",
       "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOekJoSTQtdGlVa1Q0d2FEVHVnQ2F0MFdtY2JEUmZFV2JEYlhfWWlrbDlKbktsOHJTVXJILVBEcnZYRDNjQUVkX2djYjVpMlFCcjREUkJ4UXFzTTdHSkdRVUdEaHNqWWdJeWxHSG8zTzl3bERPcjNNQ2E0OTJmUGJpSEt3aEtWS0EtOUl0dk95VHZMcXZIR0hUZXNEUjVWSVBmaTlrTkVQS0VQX3o5a1NkVG1kZ2R1NG1ENG10Z2l0SXkwMHRXQWlGcGlRSzl1ZzB3TlZsOGNwTVY2bURvWGNkbDh0MjdLUQ?oc=5",
       "fecha": "2026-11-12T21:40:30.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "El Carmen de Viboral tendrá nueva Subestación de Policía en el corregimiento de La Chapa: estaría lista en 2027",
+      "medio": "DiariOriente",
+      "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMGQ5YlUzcm1ocVM0T1BQVE5nY1NJMk1sY3Q1ZDVXa0d4Qk9Fa0Z1aGVQaHZFNnJzcmVnWUZRRVNkTUtZY0h1MUZNcUJEM3U3WG1pNEIxV242LVF4TmNXcGxjc1JwdjN2WURBTmlhemtYbWZPdFhqZ3RGZnVqR2V0eUxfdlVwcU10c1JZ?oc=5",
+      "fecha": "2026-11-12T08:00:00.000Z",
       "auto": true
     },
     {
@@ -983,6 +1011,13 @@
       "auto": true
     },
     {
+      "titulo": "Defensoría alertó sobre escuelas de reclutamiento del Clan del Golfo en el Oriente antioqueño",
+      "medio": "Blu Radio",
+      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYTdsWXVZczJHT2lvZmNzd1ljWWNnZFJJb2llc2pWNVFjMWthcGlSeVRxbVc2VE1EbVh2Vm9JUVlEb2toZEl6YUpGR1Foem5KQThTdjBNWlVuSU90OGtOSDFaRThGSS1Rd3ZIeTYzNHNnOEY4Snh1TTU5eFhnT0VFa240alh6NlZLcTRHbjlhU2V6MTVjMlNWNlRIQjZCbE9FMmlJMkF1dEd5RkpNcjdpV3d0d3dMbndXVDFtV0xITUlyYWFIZ2FjY2dEdGZwSm5oZzhjX1JrS0hBZ9IB5wFBVV95cUxQY1N3WFpnbF9BNmkwbzFyUWVrTHdzaFZDNUpQaElneGZmRUw0bjhUaVpfQlloTEMwODRDY1VKWjNRSzNzMGdndEZlbkhaRDlveWpkOE9JTjdtZGdWenY2TkxDUUxDTW5fN2ZKc0pQSlVCMHB1SWg5WnFsd1NPVnE3eWtETlpua2R5NGltbHJORG5ta3V4a1VaVHVXa1c3by1CVFFxMkFrNzV4WEpfNmhFM3ptZUxLTng0dmJnQjg3b0dEWFBJWTRVRjlXM3psMko5aVR2QUJrNUQxenhnN3pSZHZSRVgzTlE?oc=5",
+      "fecha": "2026-11-03T08:00:00.000Z",
+      "auto": true
+    },
+    {
       "titulo": "Rionegro es una Arepa dejó ventas superiores a $13 millones",
       "medio": "MiOriente",
       "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNX0IwYmlENVl5b2FrVHBJNzdYMUllUFJTUVhvQVRtU01xZ01GYlNUd0FHaGFGRUMwcWVmbE5QMjhUUXZYYmZRTEE1Mm9EX0tzY3lTeEE4ZE5qVi1zRGVYV01rUjNTRVlhOVZjOEdTaWNscVV0b2hYQzQ4eERRT244dDlwdmFQRGdUZzluYUNXTjNVelFhMWhJcE0zWTlFMmxOUHc?oc=5",
@@ -1015,41 +1050,6 @@
       "medio": "DiariOriente",
       "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbEc4cWtCaDBSTXdOb0xNVU1aakNxNzhBUVp5RHZBbVZtZHJ1WUdCTW9vVm1LSjlVSXZpcXdZVElwYjd3c0xCNFN5MTRDdWJQZXBDNHNJeFd6QmFwQ3ZQZkF0cjZZV292cFZGQ1JSb1MxcF9DeUNPZFBaRGNvaFVqdDlGbEZNOWc?oc=5",
       "fecha": "2026-11-03T08:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Advierten sobre posible escalada de violencia criminal en Rionegro, Oriente antioqueño, por disputa de territorios | El Colombiano",
-      "medio": "El Colombiano",
-      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT0VoTC1DRjJDc2tVU1ZrTFNsQTduR2NWZnpfV1lZZEZ6RTV6Nkszb0d6YmZwQ2pJTmRTUTZWd0RlVGRpTHZKa1AyalhScUdRalg5MVFvYi1aV3d5cEFlSkJ0WmFaVkJHVC03MmhJeUNoSkJmODZNTVJ2Q2Z1c1RwR2FjemF1SlBNZlRSd3haUnphd2FsTEJ6UNIBngFBVV95cUxNT1h6bzR3clFHRWQyZ3BSc2ZvWXR1c1Y5WGhkektUY2FtbFVqTkU1WkQ5cEphU3lOek9ZQ3Y0aGdWVHBlU0RBZTB4UzU0dXlQZTYzVUY2dVFtVHFwWFp1OE05NTBmR0s3czZsMjU1ai1LcF9BaXJobkpOemFuOVBnS3B0eDNNUVZqVmVDMnZOZkw3bUI3aFZuNENkQ2JuZw?oc=5",
-      "fecha": "2026-11-03T08:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Amanecer de Fe 2026 saldrá de nueve parroquias de Rionegro",
-      "medio": "MiOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLRUQwQzhhYWVjQ2NOSDg0Q1JfTkE4c0FJc1lST0ZBVGh2T2RvVkpqWVcwaGVHLU93ODhoQVB4T3NmLS14UURnRWtaTXBNS1d0WnQ4MnpLVmZ1bU9BMVNYY19qMWdndGFrNzM0a3h3?oc=5",
-      "fecha": "2026-11-03T08:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Hallaron sin vida a joven de El Carmen de Viboral que desapareció en el río Claro Cocorná, en Puerto Triunfo",
-      "medio": "DiariOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lekNTVkpSMDBGemZhT2hUdWxUbmtDU1BFVUtjbGxDN29KVDMzTG9IeGltU3ZRZHV6R1F2NVlLQU9CaTdmaHhGMWhqbzQwSU1OTmJfbk1KN3lxdUh1a3E1N2tQRkQ?oc=5",
-      "fecha": "2026-11-02T08:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Buscan a joven de El Carmen de Viboral desaparecido en un río en Puerto Triunfo",
-      "medio": "MiOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdHEwdFZhQkw5OV9DZ3gwdEZKYVpIb3R4Vi1PWDgyZzVTbFFCRGJnTWtKU05ETXUwSG9FTnZ2bTg1SmZuNWMzdzhMNk9pZkVLTlhES1VwdVpBVkNqVkpyU0FGSWR4UWdYUkdfeXJBaTRXZHpWVG51czdmYmVUeS1LQWJjTVlUQVc1dHBCcGZZTQ?oc=5",
-      "fecha": "2026-11-02T08:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Hallan el cuerpo de Mateo Valencia, joven de El Carmen de Viboral",
-      "medio": "MiOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNakVtUG1SVi1naHlSMnRKZWZ0SXBIV29HOG5Na2pxejNwcldxVThFbjByZ1Z4OW1mZHBJdWxGRXRoTFlGOHFTVFpoLWRxdDdrUW9JQVVwOVRKd1AzVXpibEkxa1JCZERuUUlFUHROV2w3TmN3d0dpN2loYkZqUjR3UG04LWhaTmItX3oxdnNn?oc=5",
-      "fecha": "2026-11-02T08:00:00.000Z",
       "auto": true
     }
   ]
