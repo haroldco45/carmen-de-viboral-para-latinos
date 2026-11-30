@@ -1,7 +1,14 @@
 {
-  "revisado": "2026-11-30T01:15:31.097Z",
-  "actualizado": "2026-11-30T01:15:31.097Z",
+  "revisado": "2026-11-30T10:27:10.947Z",
+  "actualizado": "2026-11-30T10:27:10.947Z",
   "noticias": [
+    {
+      "titulo": "En el Oriente antioqueño le dijeron “No” al área metropolitana | Q´HUBO Medellín",
+      "medio": "Qhubo Medellín",
+      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdFQyTEdKaXZOdEpPc2R1TVNycXplcnlmMXAtcjgzZm9HYXBnMmdzeHpyd1RBcWs5TVU1S1FiMmJySW0tWUZ2NUp1LVdpUTF5V19wR19vUVVsZkcwQ1ZaS3hhMVhCWEFjbVFfYVBCalVULWtUbDVDTHNYNFFkam1UYzRqQVYzbnE5cTFMd3VpZnNob0lzZmdZTGl2dG9ES3FDWVBmdlRqWEFyOEtX0gG3AUFVX3lxTE5GNkJrSkx5OHpPWXFFWTA3c2I1M2RnZS1XTGZDRFFhRkN3LWlIMzhsb3JhWlh5V0hQQXE2bVFTU0QtenAzRTdTTzVGYzRqUW9iY1NWVzVFMFNzYmFyUmJDSnJBb253RVdOWHN1UEFHQV83TVZCLVo1dXlzYUMteVlLUmZxZ3pDdFBFaUN2dkRJRjRzQ05uc2dLV250QUM2bmpKZGdnclZURjJZWDNkSFJaMWYxZHlMbw?oc=5",
+      "fecha": "2026-11-30T00:25:06.000Z",
+      "auto": true
+    },
     {
       "titulo": "El Oriente antioqueño decide si tendrá Área Metropolitana del Valle de San Nicolás, siga el minuto a minuto",
       "medio": "Teleantioquia",
@@ -598,6 +605,13 @@
       "auto": true
     },
     {
+      "titulo": "«A Rionegro lo Mueves Tú»: la estrategia de movilidad reconocida entre las mejores prácticas de América Latina 2026",
+      "medio": "MiOriente",
+      "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbTBUeXZYMV9aQWRnUHlTWl9ORDdhdVQxcEhCREV0eHRZTmxDLW1mbFdVRnFlY2ttMloyVUg5SThnbHE0d3hxQl9Mc1VaT2xTRHpWY0d5WVZiaXc0WU5nQWJSQ1poeWRkbTQwMWRtV3N2anFtR1pYSzJRdnR6ZUNxZg?oc=5",
+      "fecha": "2026-11-17T08:00:00.000Z",
+      "auto": true
+    },
+    {
       "titulo": "Rionegro vivió una multitudinaria Media Maratón 2026 con más de 3.000 corredores",
       "medio": "La Prensa Oriente",
       "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdGR2Ylo0eThiV19iYVh3RDBmZ0JWajdoc3Nfa3NzelZRQVlBeVFDR0VjaldLWXVWT2EzSjYyUW1udDhfbXd1VGJSMnhGcEZ1SXNqcERVVXZCaEUwdGJEczk3RUVYN1llRlI1OV8tRDR4dDdFWTlsc2g4bEQwb2U5MnpFTVZ6UXZuOUp0NWhTNWlrLVhWVFExckhWUmNobEhnYjZLd2ZxYzNLaFFjb0cxZjhEb3pTaWpKNmdrbzVQVzk?oc=5",
@@ -1018,37 +1032,23 @@
       "auto": true
     },
     {
+      "titulo": "Presidente Abelardo de la Espriella destaca rescate de dos niños secuestrados en Rionegro",
+      "medio": "MiOriente",
+      "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MRTNBdFFlZERlRGpvYl9EQXdsaEk1N1dWYXpMazc4NVBXTzdqZDdRaTNkdXdPSHdWbUxjRk45WlV5bTRMS1g5Ynlfc2U4bktKRzVCSWFFV0V1NWxITTk0MVRCdjB6TWJ4Sm9SQnEzYmlTQm50SjZhSXJHSzV1UQ?oc=5",
+      "fecha": "2026-11-04T08:00:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "¡Tres meses secuestrada! Rescatan en Rionegro a dos menores que tenía el Clan del Golfo",
+      "medio": "Minuto30",
+      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObTI4S1JMWE43U0VURFdybEc4VXp0cXNFanJQOHFFWUlBejFfRVlXZnNFMlhYV0ZXaUNiRncyZkpLQi1zbnhmamFyYTF6X0p2anNRQ1NSazkxd3JUejlqTVlOcjF2Nml2UDI2bDdyN1FIVEplaFlCWXd0QW5tSHM1YV9tbWtBbjc5OE56RkpPcThiNlE4LWM0ZnNVZFNRT3pocV9QLV9ORXdraFpKMEo2a2VDbmNoNmluZnpz?oc=5",
+      "fecha": "2026-11-04T08:00:00.000Z",
+      "auto": true
+    },
+    {
       "titulo": "Liberaron a dos menores secuestrados y capturaron a dos presuntos integrantes del Clan del Golfo en Rionegro, Antioquia",
       "medio": "Infobae",
       "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPLXp1VTluMVAwU2VDVmh2bk9LRnVvTUhqemFDWGZtWUJDbG44bEVYclpKQkZOTlZBNThpRjI1TmdtOXd3TU1sSEY4UGN1b2k5Tjl5S2RLSnpxNUxuOU5nMzhYVW5FOTZ4NVd0TVktU0dDakxtRWY0M3U1RzBIV1oyd2dudi1la1dVNFNsSWxDT1dVM3pmLWxlU1plYUE4MUFuVW0tREM2Rm9PS2xnektRQTQtNGpaT0U5VjJMQmdabVRRQUdvbjVkS2xJdy1KN2NfTDVmRTBScDRnNmJ6R0hTTmplcXFSaEh5cGdydnNUSjFVcDJXQ3fSAZACQVVfeXFMTXlaU3g4QjRQcTA5VEZoQjZnUWpMalR3RDNrcDJ5OWd0bzhNN3pfUjN5MUpqN2JWSXdiaktvMzJJeUpjWGpiR091N2lRZVNuX09wRDBCelJGUFUyNFVjTndZam1yVVViblhyV3FKbV83U1hfdk1DbzVmNFJnZGZHVlJVX0Vzc2haUmNnZGF6WF93ZDlPUHU3V3VjT0VIOWd3Ul9oOXVlVzk4WUR1d3JQU3RkM3Vyc0hiYjlUSDVBRU5iQUk3UFM2czhfS284b2RKSTFILVpDQS05dWpITzgybE9pNzFRWGdTTjFBMFpCQWRlcVBUZjNmX0JEa0RfZ1Bjc2tlQzUxemlRbUhZUXF3bmE?oc=5",
-      "fecha": "2026-11-04T08:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Así fue el operativo que liberó a dos menores en Rionegro",
-      "medio": "MiOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94UEJGaGZfRi1TV0NHdU9nSDU1YmUwS05zNTNic1BvMGh3TDA3NDRYWHpGR1FoaUR6YkJFNHRzSkJEaHpDVWtSY2wzNV9VQkZZZmpBNnU3djNwVkNBVUsxWU56MTJoT2EybXFleng0LUdWUS05YWo4?oc=5",
-      "fecha": "2026-11-04T08:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Investigan reportes de patrullajes de hombres armados en zona rural de Rionegro, Antioquia",
-      "medio": "Blu Radio",
-      "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVm00aE13eGNZaDhweE90eURreU9IWXBPQTNhSXlNaW53NkhKZFRnTTN1dFVCaEZaQ2c5NncwRS1xZmRDYjRLLUV2SnNBUl8zZVUwTlUyN2pLN0UzVW9VRzViamk1ZndBS3JHbVNWMjROb2hnaU0zNXVlaFhpOEFJZzZqWEcxRU02Q1gwemMyZ3ZZZTNlRFh0dHRpTU04bHVSQ1JYWnhKVmFXLWpCbmVSS0Z2WWxySEFGbTl4WUdNUWFJbjQyRDJqSUhjSHFJWEV1cktmN9IB4gFBVV95cUxQYlRFWkJJYWNpWDM4elBuaEVDeGFhQ2hUWHVzUlk2dHBiOGV5VF9McGNyNV9RckQtU1JwV1ROWlphd0hkcTBMZUEyNFVGOUpwOXU1by1IRDB6TVF1c21YcndVZlB6amZ1Q1FuemxjOGo4MnJiU0FVTUZOaEVfajhWeThlTl9nN1ZZVEwzQWdxYXhoM0s4X2xybjJUejhmM21WV05LaVo5YnljODlhTl9tNXhQODk0bVpYc2tWczc5bDQ3YnhucXFBUVBKNEdObDBrS3h4anEwNm9POUcxZ2JMR0dn?oc=5",
-      "fecha": "2026-11-04T08:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Rescatan a menor secuestrada y un adolescente reclutado por el Clan del Golfo en Rionegro, Antioquia",
-      "medio": "Blu Radio",
-      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRS04Y2NOTlhRX0h2OWs0MjBFaFoxV2p3WXo1THJZaWJ6MU9tSzhpU0NpSUl5T0FOSWpkYlB1cE1vZTNrZWZLUThjZkVlN2Y5SEZIcWNkZG5sU2V6Tmw5d08taUhwblVEQktRWVJOS25MSnczS09pUzhHYVdwVTFLb3p2SVF5ZjJfblhHYWM0ak9jdDI0dld0dm9YajBnYmFFUmZmR2YwR00wQkRZemFwVDdocUpPTlN5LTVJRk5JMXloUnpZYkY1Z1VvdlJMU2tXUE9pT3VwSkJRdnVrMmlXR01R0gHvAUFVX3lxTE9ZVTFiOUhOMnJadHp0bk8wbXNzdUdZRDl1aHhBcS1CUXI0eUFVRnBhckVLOGx1WEJvSkY3Q1NmdHFFYnBYSVRRN1FjYk4weDFjWVR2cjlqQllrMzJUQjZNOVVfbndUZU0wMXBDQTU5QWY3dUFIMWF6VDkwd3A2bVRzeURCb0V1Q0Y3QUJ6Rkp1OUNWRzZVV2dDb19xX0tIT1NtV1FpQkFBNjJhalIyd3RlX1NDNk1tdFVZckpNXzVZam1PTEFYX0dUTk83azIxRVdNWGJFdnVPTS1wVWR0dG5jWTltbGpTaWFpanJ3aGdZ?oc=5",
-      "fecha": "2026-11-04T08:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Comerciante de El Carmen de Viboral fue asesinado en zona rural | Q´HUBO Medellín",
-      "medio": "Qhubo Medellín",
-      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQnRHbWpxVHJMY3hfRVFGblFENU1kdjg1X2hZT19wUW9abTBNdGVjV0Z5MUhkUzlqbnA4cmtaS3lWTnRWUUVyd0p3S1hBXzBId2ljc1pUT1lVQU9Lc2Jmak9sa1lMcjFRVGw4bTNIUVQ5U0lIbzlQR3ExdVhFejlfeGMyOVdBUHRBOFpLV3ZIVldiRS1CSTZSSHVuaWlSRkRuSFJMTHRSLUtTUUlSUWlWMTdtSVZlc1NrNFQtRNIBxwFBVV95cUxNZF9ZaUdEN3Bpb0tyelpmOU92VUVqb1F2bENYODlXUUhyNDhaWGhtcl9fZE45Zlo5bFJ4aV9sN0cwbm91WmZ3XzZ1bTF0TEczTm1sazRydlM5X0w3MWRFV0ZXSXMwX0N0OWZqbUZXMkh3ZHNoWGM2czhCc19iSFFMd3VzTlJFTUNtSnhLZVZLMzl2cGxZMzZlMGk4UHlseVJud2xFNEJ1ZmQzZ2dSeFc3MFNYSXk0SHhKdEZWZ3RseFo5NDBMMmZ3?oc=5",
       "fecha": "2026-11-04T08:00:00.000Z",
       "auto": true
     }
