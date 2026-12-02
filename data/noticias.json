@@ -1,7 +1,49 @@
 {
-  "revisado": "2026-12-01T12:08:26.646Z",
-  "actualizado": "2026-12-01T12:08:26.646Z",
+  "revisado": "2026-12-02T11:09:31.769Z",
+  "actualizado": "2026-12-02T11:09:31.769Z",
   "noticias": [
+    {
+      "titulo": "El Oriente antioqueño le dijo NO al AMO",
+      "medio": "El Colombiano",
+      "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWDM2Z25sMVRidUV3emxMRUJmQW9lTm05NTNYbU5lR0lJa3YtNk5wZ1BGd2RGaU0tZFByR0JKb2syUGRTNjhNUG1lUE5NRVRRX0FNOHBxOTFkNkk1SzhmX3UwSUlrTko3QVZQRU1oR3Q2ZGY5QlBpWFRIS253bFQ3VW9mRGtIUkxSMzhKanNscDNUNjk4MkNPYzQ4bEJHbGZv?oc=5",
+      "fecha": "2026-12-02T06:14:43.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Estos son los artistas confirmados para las Fiestas de la Loza 2026 en El Carmen de Viboral",
+      "medio": "Primero Oriente",
+      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUtZcFQ4dnE1RkVwdEZxSWp0Nmgzd3d6dk9ROGNGOHZ2OHFDR1VUZDJEdWtGa0R0bC1zazR5ZXhiOG9TT3NxY09rNWs0UDhjYkRqX29HOFU0WDhfT0JCUU54UUVYU3owLXNzT2Y1UndaUnhQeHZOb2R6RERyZ2tpWWNvV0xCYjE1YmdaOFZZeWlLQTY0QjFhZDBLNTBsX1ZkOURhNFBfSW9EczVIblF6UWZTVmlvMHRFUDdB?oc=5",
+      "fecha": "2026-12-02T01:59:14.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Muere la poetisa rionegrera Elsy Ríos, una de las voces más representativas de la literatura del Oriente antioqueño",
+      "medio": "MiOriente",
+      "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pc2tDRzZBTTNBUHYtRW1Nck00RWd3OU9UUzVUX1kycHlKWk5fVF9GamVtWHhJRGJzamtXWDhySGhEanNkaHkyYnlzSXdFeHprM3NIaUdDc2YxVFQ3RFNfZHh0UWdNRGx0SzM4MHBwWFNIbDNHNmsydjBvaHFiUjg?oc=5",
+      "fecha": "2026-12-01T23:32:47.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "El Oriente Antioqueño reporta primer lesionado con pólvora",
+      "medio": "Primero Oriente",
+      "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMmROQjR3NlkxSUxQU2poeTJISDlVcjhCdGZ4M3pBcnY3LWozU3owdmV4bk1ncHVWaF9UQk5PZmNCZVdWNDJzazctdWtJWWVCNHZxNE1yaWE2ckxhaWtBZDJWSEdxZ294LTNoSjRLR21FZUVaQ0drSXZFekI2LXk1Rlo3cmJZWTRFdU8zS1h4dw?oc=5",
+      "fecha": "2026-12-01T22:08:04.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Cocorná se consolida como referente de turismo sostenible y economía regenerativa en Antioquia",
+      "medio": "IFM Noticias",
+      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY3BLSGpjTXFnNWtXTXh3enlIZ3FBUDN2cTRDeDNnUkVhQm1JMGU5Y2ZrVGVReDEzdmZjSW5qMW1XY0FyV2VVSGRzUlpBbjlHMGRYSWNzQzE1MlZOTUlidHJOVllHRi12YVNSLW55Nkl5Zl9idUh4UFdkMnV6UFpmMS1ONFNJR2wtVURsQ0JjTVBSLWNFWkhkT2h0Q0x3RTlTTks2UVpyZThQc0h5U3huVjVBdnNfeGs5R3NIZUlURk9GdWx3WWxXQw?oc=5",
+      "fecha": "2026-12-01T16:52:33.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Rionegro inauguró la final de los Juegos Departamentales 2026",
+      "medio": "MiOriente",
+      "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQODBmTHBxYTF2WmJjb0ZPOWQ0amN5dUtkd0pxa2hfekVHckVIXzQ2cjRQeVVTU2NpeFE4Rld0OXp4dm1QYjkzMkdjZjRtY1BESExYd19rLU9rSnB2M3RlRzA2M19JUEw5cTZ0MXEzX3JkdnBQcHFqMHI0OUlVUDZaOTk3S3ZwcmxQU1ZFdE1sV0ZKRmlLX2h5TUZHZGpjQkwzbmNoeUJ3?oc=5",
+      "fecha": "2026-12-01T13:56:18.000Z",
+      "auto": true
+    },
     {
       "titulo": "El Carmen de Viboral presentó plataforma digital para facilitar 36 trámites y servicios a los comerciantes",
       "medio": "DiariOriente",
@@ -80,6 +122,20 @@
       "auto": true
     },
     {
+      "titulo": "Oriente antioqueño dijo no: así votaron por municipios a la creación del Área Metropolitana del Valle de San Nicolás",
+      "medio": "360 Radio",
+      "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02NTdqSnFxRy0tMW56WlpSUW5SVlU3OF9jWEY5SGhKWkM1b044aFVzc0E0OFpWZTlyYTZoOFg5SGdpb3JORFJKM1c0N240cHRYTGZkbUdkWURONVVVNFBrZHF5Qm1lZ1F0eUZtRDRBbGgtQ3pJQTAxQkpyT1k?oc=5",
+      "fecha": "2026-11-30T12:03:49.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "El Oriente Antioqueño le dijo no al Área Metropolitana",
+      "medio": "Primero Oriente",
+      "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUjIyeW5GcWtGYnpabEt4Z3dmMlMydmpyYXlyck9TUGVoNXpJNDQyVkM5UFNVc2NSOUNTYVRRRHYyR1pfZ29XT2c0bGlLcFpYd3cxYkU1dldKTFpZTVNaX0k5a3FFYlJuNmpFdUY2aXRGb3pOMWNvRFlkZnZzbzQ4cDJjR0t1TjRMbWc?oc=5",
+      "fecha": "2026-11-30T01:20:04.000Z",
+      "auto": true
+    },
+    {
       "titulo": "En el Oriente antioqueño le dijeron “No” al área metropolitana | Q´HUBO Medellín",
       "medio": "Qhubo Medellín",
       "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdFQyTEdKaXZOdEpPc2R1TVNycXplcnlmMXAtcjgzZm9HYXBnMmdzeHpyd1RBcWs5TVU1S1FiMmJySW0tWUZ2NUp1LVdpUTF5V19wR19vUVVsZkcwQ1ZaS3hhMVhCWEFjbVFfYVBCalVULWtUbDVDTHNYNFFkam1UYzRqQVYzbnE5cTFMd3VpZnNob0lzZmdZTGl2dG9ES3FDWVBmdlRqWEFyOEtX0gG3AUFVX3lxTE5GNkJrSkx5OHpPWXFFWTA3c2I1M2RnZS1XTGZDRFFhRkN3LWlIMzhsb3JhWlh5V0hQQXE2bVFTU0QtenAzRTdTTzVGYzRqUW9iY1NWVzVFMFNzYmFyUmJDSnJBb253RVdOWHN1UEFHQV83TVZCLVo1dXlzYUMteVlLUmZxZ3pDdFBFaUN2dkRJRjRzQ05uc2dLV250QUM2bmpKZGdnclZURjJZWDNkSFJaMWYxZHlMbw?oc=5",
@@ -126,6 +182,13 @@
       "medio": "Blu Radio",
       "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVDJ5MXppNUFvMHVIeThDdVBmWHF4RU1zNF9uTTNBMXhRR2M1cUFCdnlXblNfRnZDdGZSSk9wMzdnYUVkdlVxWG5mdEREU0NXRHhZQ01Gd19TYkpBRTdUQThTc0I0OWlldC0tY0Vrc3lmUzFzUGJ6VGMwSEdNVDRha3pvcFBDNFBWYnNmNlpEWTJPRlZYOTVVV0hPZnFmTWJyTkdyTkZ5OFBFLXJwaVF1Q2pyQVRUSzFmT1ZoZGYzNExGUFFKVHg2bTl1alB4OUN4dC1fUHRGYmRaelFLTzBZ0gHsAUFVX3lxTE9xMENBRnYyUGdISUdiM3czRHAxcnZUOGNXVVhpdDNUMUp6c0tQZndpMmpITXNJQjBXSzA3S1FRWjMwYTVqOEJvN1NlOUQ0cFR4WE8zRlFwUmp4LU5WMjVDZUhCT2VFQUNHOTFjQlpGYWxxZTdXTk1xb3FRcGtqclZMUUpfeWFqc3plSno1RFRvQ2VQeXZuSkNKYjF1S3JkUVVGbzFGOWtvRjRyUFpiWW5sSlR4c0hEalFfVUVfV3JsaEh6MThGZkwtSmo0NUIxSEhsWXkwM2RsbHFpR19XUXdiYXNZbDJoZDIxczIx?oc=5",
       "fecha": "2026-11-29T12:43:28.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Más de 380 mil ciudadanos decidirán el futuro del Área Metropolitana del Valle de San Nicolás en Rionegro, Antioquia",
+      "medio": "La FM",
+      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY0Y4cE5DbklDeVNFMTNsTU9USUhKaEt5dWxST09RdUJ4ci1rRVh5WnhscGhvVG5tVWJuTE40YVp3R3k2TlBFTU1tYVBFcGQwbktPRnJFb25odU9BemZUb2NJSjJDakpGN3lpS2V0VFpHM1NJa1ZSUHBaYVNSc2xqTEk1Y20xd043aXVyaTZXa1IwQ0hxOGpRZGU1SmkxN1lSNEQtdnFncU53LWfSAasBQVVfeXFMTUR3MGdSYVEzdEEtSVpHU0djVkdFUFNlczU2NXAzdGtXbnlObVpjbnZ4YU5LUXIxT0dsM016RDZ0MHRMUXZwOWxfYUVGamFYUkFobUZZNzF5aHlJeU94QlE2djJoSExhX2VfdXczSjJCdlEwMXdDTFV2V0RIMzVubDFqejhwSnZBOEpQdG5PQjA5ZjZ4RXZLOFdQdUNfTWRwVFZETHYwNzB2LXFz?oc=5",
+      "fecha": "2026-11-29T08:00:00.000Z",
       "auto": true
     },
     {
@@ -913,6 +976,13 @@
       "auto": true
     },
     {
+      "titulo": "Rionegro será sede del XXXI Congreso Regional de Alcohólicos Anónimos",
+      "medio": "Primero Oriente",
+      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNjN0Y3dmbE04N1BvRFVpOVNaZFdIVEZTMnc1QXE1SnBqVzRhdjU0Y2lVbUxDMzdBZnpXOWZpZXYxdzBHYzYwNUhqdldHVWRfQnpsTzJIdjkxZGZRa2VWYlZSa3h2SmNPN01HTXdDT3JteFhhUEtwa2hMSndWcU84MjEzNUQ0R3pyZTBKN2lnRzd1Smdkbks1TTVaYnBsdw?oc=5",
+      "fecha": "2026-11-10T08:00:00.000Z",
+      "auto": true
+    },
+    {
       "titulo": "Capturan en Rionegro a hombre que presuntamente se hacía pasar por sacerdote: estaba armado y llevaba sustancias psicoactivas",
       "medio": "MiOriente",
       "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcjU4YXZObENaNTlTSXEyZGlBRFRweDNHQmRUTEdrV0d1aUFDYWVnOUdDbGM2ZElkTTRiTGF1SGZWUTVFc3NHZHlnNndqUjItT1lWYzgyaUNTTVdHMFNXUGFuSjJTSG1UdTkwNDZwV3FRUGI4YVg1blpyZ2g1U2R0SQ?oc=5",
@@ -980,76 +1050,6 @@
       "medio": "Análisis Urbano",
       "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVmw4bEllWWNWcHkwSk9RYXZMUFpfWDJMWTVUajNzZEdPUXJsWDFUQVZROWRfRG9mcksxNHctbjJyU1FEY0J0Y0hLUTF0dEw0Sy1yNUIxa3NQMkxvOGh2MkZlWUJuWm04cTB2ZGFRZTZ0WExvUjdSS3lvRDdTY1A5dVBzdkd0WWJCOGFWSHdUTmtMMnNodlFxMUlmd3RMVUpJeTZaSktiTk9hdGhkS1JVMVBUeTJwemJQT3NhWU5VV1oyR2Y2VkE?oc=5",
       "fecha": "2026-11-07T08:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Defensoría del Pueblo advierte sobre escuelas de reclutamiento del Clan del Golfo en el Oriente antioqueño",
-      "medio": "Revista Semana",
-      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNY2FweEZlWkZrWVFkTnI2dmN4ZS0xZ2Ewajl1cXZSSmFiY3dfY3R5UTdORV9zNXU3eTJVM0lmQlhOcFIydWxOd05sSmE4ZFI2NExYeWRTVFJzRGR3TTNHTmllV01GclNsZ3pXQjlRYUZGbklnSnQ2TkRsYWdOWjgteGZTekFUbWlRXzNBeEtmQS0tcFJEcHlSbzlSNG9tZ0h4YjhjQ1FlUWw3UVVHX3hZa3JXTjhqZEhiZ2Q2M2J4US1nOXZZMlBiM1FrT2pOQ1NEQ2FDUHE0M0lzX0F1QlVHa1hjby1tcngtNy0tUTU2WmtzZWZt?oc=5",
-      "fecha": "2026-11-07T08:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "El Carmen de Viboral realizará este domingo la tradicional carrera ‘Trepadores al Alto de La Florida’",
-      "medio": "Primero Oriente",
-      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNa19sbkRTQkVrSktTbndhSjU1RW90UENhTDh4dmxpVTZ4NFJlM0IyZFhDNzFNUG5uYXNaWERVXzZyc2I0TmVTU0NlYnV5V1cwd0szQU01V1BPaVVMRzItZ21XajM0Z0JBV1k0amZpZ0EyME54QXFjRVZvOXVXM3I5MkcxajZibkxkNlktRUxnelJTZ3FFdlJvb1owN3RILVNyQXFGRW5IX2UyQkFVbUJoeTVXbEtJd0FZaEhfb0dOeVRFNzdOeHc?oc=5",
-      "fecha": "2026-11-07T08:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Fue ultimado hombre en zona urbana de El Carmen de Viboral",
-      "medio": "Primero Oriente",
-      "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNei1Lc3NsbGJmSzBRS3dGNXl6UlVyZTcyMWtfS29GaDRIWnZUZmJpTU90YjY5RDZWeWZQMFY3XzEtU0c2VERMUTJqREkwLVc4QnR3b1ljd2tUN3d0WkRCd2JYdnJJd2hJSHNxRkxneVI3MXJHSVNqTWtRa201U0xhbjg1b2hVd0c3UmZ6SW5NNA?oc=5",
-      "fecha": "2026-11-07T08:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Subsidio de transporte en Rionegro: fechas para reclamar tarjetas",
-      "medio": "MiOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSklyaTBFR09iakJxM01Qc3RlNW5haVMxVUdzX0sybHJkcHNpRUdBRThqcGU5SXh4bEJlbnNTbUN1aGZHdy1pdkVlZkg4ODljbU84WERCWWNsNWl4Z0FMX2l3ZXUxV3JUOG1qa1VadnNnZERaU0RobTFGTFJLU1g1RW82RWRpQmVFaDVxNVlJcjQtcTF1andhTVhBVVZ4Zw?oc=5",
-      "fecha": "2026-11-06T13:57:56.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "El Carmen de Viboral vivirá una nueva edición de la tradicional carrera Trepadores al Alto de La Florida",
-      "medio": "DiariOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM2ZKNF9OVDU1N1pJRUQ5THhWalVKdDJTRk1JMDMtNzBVXzljOVdsbkNOT19oWHJVVXp3NmtMam9sT3k1TUoxR2NFTE0yUFUzR0xXSXB2bUxtd09GWlZkSm9rRE8wcWNtLXRma3lJUlZtOVlnblFDdGZwS3FCeGlYR2ZKR0ZkZw?oc=5",
-      "fecha": "2026-11-06T08:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Entregan 16 635 paquetes nutricionales a estudiantes de Rionegro durante las vacaciones de noviembre",
-      "medio": "MiOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTVp4Z1RQYVZZQVVzWGdsV21wcVY2djBYNFpxYzZ0WU9lWERkV0hnR28ta0x1N0tlZXNGbkJ0Y0xFR05Fd2ZQMUtRTXdSWHpnRmlVUGJpRUlQY0dDR3ZxS1VJU0VrRXdzZWNpVXNCaTZ4d2NIY3J3WmRJQzlpSF9uckxwVmt5bktMempzZXBaX3BjbTJvY0tqVm5EdjlnbllnUVVCWnB1VTJNMEFiLS01MElITWNpQkJRZGVGUVVFNDJsRU1sX0NaQXU0UFNEUGF2Qk1veWI4clRRdw?oc=5",
-      "fecha": "2026-11-06T08:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Accidente de tránsito deja una persona fallecida y provoca cierre total en la vía Rionegro–Aeropuerto",
-      "medio": "La Prensa Oriente",
-      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVF9Lc1liLTFyQzkxVkhoOFdSWWhnTkdMaENWNDQ2d1RPTU5mOU00UmhtZ0NfSVhoVmdNQU9tU01XUjlGalZBNERiSldkQzBnYTFMUklLYVF3anJzSnpLMEpNM0hSc3Y4cUYxSDFLWWlOYzdlWFNhX1RuVlBoT19hcVpYRHNMSURFV2pDT0F0TFVWekJHM1VRZ19GU3JOTVc3VGRmOWVMTmg2bkIwbjNsLWFYRUlheHM3dXBxU1lTZDRnM3Ztc0lvNjJsTW1qY2lPSURhNTZDcDdLRDVjQ3c?oc=5",
-      "fecha": "2026-11-06T08:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Ataque armado en Marinilla dejó tres personas heridas; Alcaldía rechazó lo sucedido",
-      "medio": "Primero Oriente",
-      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVFcxZnc0c1RoeFk3OGR0Qm5ycHBMVXQ3dWV0d2RuUUJmTzlUd0QxWDFYSi1YSVBPUjI5bFRIUk9XTXVUelVicVhud0J6WE9KZHJsOTFtbHBpV1IwMnBhSVI0X2g1Ry1jemlMY3ZmQ1ZHLWJxZ3k0eDRkNkp5SVVKdXpLVkJXei1RWHU0clFGalR6ODRrdFJvY0MtZFJMdDZHbTJsdDFldHQydlc2N1k4?oc=5",
-      "fecha": "2026-11-06T08:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Distrito Vivari invertirá $150.000 millones en clínica oncológica en Rionegro, Antioquia",
-      "medio": "ABC Economía",
-      "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONU1vcHhtUlBhbHdiZV8wSHF1Z0Yzci1vZFd3U01oeEo5WjdPMXdHQk9vMjNURklIT2tCTjVibnlJZGNqMFlZVXpMRzRjZUxlRFNPT3NPZlRoYzZuX0trSWl1Rk1DMFVqT0JfbERqVjYyVVZwOXpQRVFWQXlGTUZXc3ZsMndLM3VSMUxGa2lyWTQ3ZUJUa1E?oc=5",
-      "fecha": "2026-11-06T08:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Deportistas de Rionegro representan a Colombia en torneo de fútbol sala Síndrome de Down Costa Rica",
-      "medio": "La Prensa Oriente",
-      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY2Vzbm9vQjBDZ0F4N0tGdVlCLXIwN1N0ZG9NdTgtdUNFVk0xNF90ejhSMGN0dTlHNXdObEJKZ1htQzhZSnNvY1Vnc0lCS0E0OWowaXY0aXF1LXRodzJzVFZhVHVFRWhfRjBEUFVfU2FCc0c5ckRwcEdtOFZlOVpxRWJENUFIbTRuN0s2YXN1Vm1yazdUUUh1TzF2TVZzUHBIUWZYUkpCOFVETDA1bW1WOGhkNXFCbkF0OU1tMzlvNEZld1hEOHJwUlo5ZEpJUEVacFZEdDJqemFVQQ?oc=5",
-      "fecha": "2026-11-06T08:00:00.000Z",
       "auto": true
     }
   ]
