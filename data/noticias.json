@@ -1,7 +1,21 @@
 {
-  "revisado": "2026-12-04T08:29:42.206Z",
-  "actualizado": "2026-12-04T08:29:42.206Z",
+  "revisado": "2026-12-04T17:18:53.686Z",
+  "actualizado": "2026-12-04T17:18:53.686Z",
   "noticias": [
+    {
+      "titulo": "Está es la programación oficial de las Fiestas de la Loza 2026",
+      "medio": "Primero Oriente",
+      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT0p4OFByQnEweUhqNEhJQUIzQ21wNXFrZTFhNk1NOFNoS1RlaVdBbGN0OHVHZndBNlRncG81M2x5TnYyZ1A2QXRvNWVpWWtDaV9fRjIybnZOQnRyVVNHZ1JUbC1wY2paMHZ0Q3ktR0h4LVpkempBT2h3VmhUeVE3Mjlxd0JfSnljdUcwVklpd3l1OVZm?oc=5",
+      "fecha": "2026-12-04T15:38:53.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Rionegro y El Carmen brillan en los Juegos Departamentales",
+      "medio": "MiOriente",
+      "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORnpqR21IamN2QVBLQ2p1czltd25aMFVBQ2JxZ0c3RDhwamVyNFByTmFkWjgxNTJLQU1tMGFLMXdkTllTVGVoeEhlbzlMazRuSF83VnhpQ2ZZTVRWZkdxdTlyckUwV2JlRFpPUjd3bXBaWV9YZGJ4VDNxWUxWUHo3N2FsTU9UQnIxcUxwYmQwMVBsUUFXQ3c?oc=5",
+      "fecha": "2026-12-04T13:35:58.000Z",
+      "auto": true
+    },
     {
       "titulo": "Medellín se destaca en las subacuáticas y el patinaje, y El Carmen de Viboral domina el ciclismo de ruta",
       "medio": "Indeportes Antioquia",
@@ -955,6 +969,13 @@
       "auto": true
     },
     {
+      "titulo": "Álvaro Uribe y el vicepresidente José Manuel Restrepo analizan en Rionegro proyecto de Ley de Rescate Fiscal",
+      "medio": "MiOriente",
+      "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZjNlTVU1VzVPblNKaF9LSVJsc2wwdE5mbDEtWFVmT3ZLQTVtTXcyMkg0ckRlVFZSN21HT3dVdi1KNGV3OFVyQ2dMdlMzSEpraGRMQ2VURnloMXQzNTRtVHRDNnlLNUdCUENjcmVwVFBwQ0hTdlpIb0Q1Qm91RFpSUV9vRFhMZw?oc=5",
+      "fecha": "2026-11-14T08:00:00.000Z",
+      "auto": true
+    },
+    {
       "titulo": "Tres homicidios se reportaron en las últimas horas en el Oriente antioqueño",
       "medio": "Primero Oriente",
       "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORGo4Ri1ycVd6LWR2SWVJMnFVaXZSZVlFTmVpa3dSdGFsQVoycnlWaDdUQ3N3WFBLRFZaTFlzcEo3amh3QTNyS21tZDdQZ3BCSktobzdWTUwwakZDT25sLTZMWGlsd0ZLT3FVeTdpVkFiR0tjVll1U3huRW40QjlVWlJGU205MnVfSjhEMk5KdU9rTm42bXhpeEhTSU9uSERhWTkzYS1B?oc=5",
@@ -1029,27 +1050,6 @@
       "medio": "MiOriente",
       "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oUjY3N0wxZ19RUGUzWFFRZ3VHLTVKMnl3eXNVODFaN2tEZTdRN2VGUVZHVTF4bEt0UF96cXlkSVc3SkkxNDA0UWdjMG82UGd1YnM2UThVSzNrNEpORk96R1BPSTlSeExWOGZ5SnJjT2dZYmluSWFvWTZ3?oc=5",
       "fecha": "2026-11-12T08:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Falso sacerdote capturado en Rionegro sería un abogado con antecedentes judiciales: aunque llevaba tusi y un arma traumática quedó en libertad",
-      "medio": "Teleantioquia",
-      "enlace": "https://news.google.com/rss/articles/CBMilAJBVV95cUxON1owOXI4RWpFOWs3aHZWcVZxOUYyVHpsR3lXeUNzOXBSQWJVTFhqVW1TYnlSQTlCY2RrdHZkTXA2UUt5S2puSE9HZzZTZ0hGblJmQVdTZEZWXzRsTmJHVGViUFhaeGtvR2tQTXJmUzYtM2w0MFZQREZSQzJRQzJRYm9sUXQ5Q2FPRHREc1IwQnZIUFBhbWw5MUZ5OFltMGQySFU2U2FZNXZnbkNTVmFBZ2RCVVdWUTBJMWVqR2ZFUDZTMlJ1cnFTRU5BcTctTC1GTmprcXlnTWdNaDh1VDdOVUtvaV9zRFRNTW5ZRmc2dGQzb2htRU93NW55elhtdHo0WFBacnZUQ05ib3FaNGRYdGVzZG7SAaACQVVfeXFMTnFodVZOTzJ0WjhaUUlPUmpJV1ZWUUc3SnhCTTdGYjlod0l5UVhBb3JMREduNjFrNTliMWc2YjJCTkpNdTlqNTcwNEhPcHpTSnlkalhUZjhpT09sWVZkZlRnTVpCYXdJRU5CMlRpRl9pNGN2c0VCR3FGaXpuTkI5WlpvdnR3RE5NY1E0SjlCUEgwMFBzZU9US2oyWUFtZmd4akNlTlMwRjBibXA5dmUwTDRvV3BIZ3Uwck12Ml9YWE13TFppR3JzMm9mVUFBenktVTE2M3VmS3lyRVZsV2NSREh2cmR0YU04ZlNqZXU4alAtMU5iVlpxX2V1Z0VfU0JWNUt3clFzRXJzMnJwNHBOY1VUR3lVVEwzUkJLelk0RTIy?oc=5",
-      "fecha": "2026-11-12T08:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Rionegro tendrá cierres y restricciones viales este domingo 15 de noviembre por la Media Maratón 2026",
-      "medio": "Alcaldía de Rionegro",
-      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOV2trUnBQS3BfYjZiVFd4MXg4UDJra3d2ZjRXaEZXVXZjRTdFZ0ZEYm5Od0xOTGViRkFQcTA5TnNRd09HNjl0RkRNSlExNHlDNUkxZ2xldkY5SDdYRXN4SVNFU21FQ1BEZnI3LTJ5d0Fpa2JwQ3UtVV8xR0ZNcUF2R1d1c1QzaXBGY29nc3BHQld2UDBkbWctVzJsUGRhRDhPRllZWE1hMmdScFczMnZmenVRYWN4bThHbnZQWVRFS21yUDFLWjBRS0FVbkdoeGdQTzU4QmdoX1V4dkJScnc?oc=5",
-      "fecha": "2026-11-12T08:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Rionegro obtuvo el primer lugar nacional por su compromiso con la inclusión de las personas con discapacidad",
-      "medio": "La Prensa Oriente",
-      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPX25kOF9teHdLWGlVX21fWE5wZDdYTGtVZzZ2dE5qVjU2emNwSnFEZW4wWW9LdHE0Y0N1Wlp0bS1Mb0VBbU8zSV9BNUFSdGQ2UGZ4ZDVGd2xqMDNrdEtaLUpOYzFRYlVGRXNac0ViYUV1YnA4LUdHNzNqM1dReXhBUXlXTHp3TjZmUmphVTRSczdLa2djcS0tYlRiWHJkMktjZl9HcE90ek9VcnN5dVNXN0gyM1ZQdnRtY0psRmdMU3lFUmVHWi1DZkdYby1zVzFLUFlscEt3cDBkX0drZzg5OWtubw?oc=5",
-      "fecha": "2026-11-12T00:08:51.000Z",
       "auto": true
     }
   ]
