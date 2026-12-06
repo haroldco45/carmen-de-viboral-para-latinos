@@ -1,6 +1,6 @@
 {
-  "revisado": "2026-12-06T03:45:31.899Z",
-  "actualizado": "2026-12-06T03:45:31.899Z",
+  "revisado": "2026-12-06T13:06:12.119Z",
+  "actualizado": "2026-12-06T13:06:12.119Z",
   "noticias": [
     {
       "titulo": "Programación de las Fiestas de la Loza en El Carmen de Viboral",
@@ -14,6 +14,13 @@
       "medio": "Entre Ceja y Ceja",
       "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdG5FR1Jnc3NfcWlWSTRNakVfek0zSXZEdGsxa0pNTV9vM2J0WEktNzd0SkZ1SE96ajI0dElVbmJ2SHFRbUJkR0l2U3FnLUtUU21RZzVoclhBNDdlY0dBbEhvVHRkRDFGX0JXMWJQWTJySVN5NWoxMHdabTlPU3B4aWFDOWFacEo5MDFIMVlSTWM5LTJJZDhNb0tKUUV1dmladzhfcHJZWHZ3WTVsbkNRWTlGYVVOLWZkQmVUOVVDaUY4N2NLZy1ISDliZDFlYTd4RXY3R0lXQXFGaUxhYVE?oc=5",
       "fecha": "2026-12-05T23:19:10.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Polémica en el Oriente antioqueño por cambios en las rutas de buses de Rionegro",
+      "medio": "Entre Ceja y Ceja",
+      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNEdmM09GOFJ5Wk9QWTZ5aGc0UVhHT1lvSUVrT0NYZUl2UjJEeTljbUo2UV9qRW10RDlGUlJ1Q0E2Zko1YXc3OTYyU3llYmdjNkluMHk5NnFSVWUwcGlmemZ2V1RPREJnbFg0b1lUTDJkLVFFLVYxVmJHQTZlcnZDQkY5aFNKc2VEN1B3X3lwSFNtc29DYXlZbEhlOFhrUENxUkVNMGgwTjkteGRFbG16ODk0NWhRdw?oc=5",
+      "fecha": "2026-12-05T22:01:40.000Z",
       "auto": true
     },
     {
@@ -63,6 +70,13 @@
       "medio": "Teleantioquia",
       "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMXlnN2VOVklqN1dPemNxMWhyOWVQRWJtWGNHU2p6QkdqQ3I5d0F2TUw1VVVtUHc4eFBjSTFBSGFuaDk4N0lfX3BlWmNxZTJ2SU5rNm1HelE1MUl2X25kcmM3MUhhMGRnQTh0ZkJIaGxkUGIyLTNvNEN0bGNrNzdOdnpuX3poQmkycDRxYW1zZHRIUUhJNE5GOUg0QjRkVnB3VTJVVkJ4NUQ0QklDbEtsQVk4NUN6dXJ6UTBGMlVhMnc3WVJWNE5laVJKVGlHNE9TbEJMd3lzV2VMVkNIdWZFUC12M21wV3B1R0tvd3JB0gH6AUFVX3lxTE1pejdpek0yVjRoR1UwelNSaUdHUVY5VHNGaHZ2alRKNmFBLUtUVDlOUFhkUFhQc09yVlVtYnRRbUxGU3JYQnF4RlJUVHQ4dWstWEpJMlBpMTJtMlFTaVdQOWp0OWpKc2F3aGFYQmlWTlNJbkduZ2ZPX0UxamlwTVFQSFREUzEzQlNwaGVvby1DUnhXeFdWS1Jjei1jdzl5RnhLMWlaQXBjcXJZRjJqT1VuWlVvVWdUTS1aeFdUcTd5dlhYa0FNR1kydk82RUl6S3g0eUFobkhqY21RNnlFSEFzVkJaT2Q4aGdOYUROdUlYeVBSc3MyT3dBOFE?oc=5",
       "fecha": "2026-12-04T22:04:03.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Menos vehículos y más alternativas: Rionegro se prepara para una nueva jornada pedagógica",
+      "medio": "La Prensa Oriente",
+      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdThfMjJhRG1OZlVwZ0JTcWU0NlVMVUZwSHZNNlh2U3R4SDVQRzEzVkNIMi1kUjJOc0M4NExHRFhuOHdTU2huczNJX2dLX2tLcnJia05fVVF4MzdmNWFJeFhvb3ZHVmR3YXktMmh2ZGdGNVg4bk5nVERUdlUtcVhPXzVpM0ZpeDJZZDl3UGhRMTU3Q0p1ZlNyZEYwNHREUmVYSFBTTkNJNWNhZmRSWHZpRktETXkxclpKamhLOTNXaWt6TW1YdkEzdWcyWVdwdw?oc=5",
+      "fecha": "2026-12-04T22:02:47.000Z",
       "auto": true
     },
     {
@@ -1036,20 +1050,6 @@
       "medio": "La Prensa Oriente",
       "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNWRZNk9qTUVFQjg4WGdtWEtlVDRiRkYxU3EwM242ZmFxRTRVRnVDT2ZzWmFOZUMySXdMdVZ2Q2lrX20zeEFiVnZhYVVWQXNVRF81T1ZrRmdqTzgxdC1lbHExOUp1Vk0wajZEQmo5a09YSVh6NVRTd1JQMmo3MjduYkF5TEk2TERXd01CcllEYXBXTUh2SGVBcG9DdTJTODg0YkctOFZFWGxTZWptaW1EYmJaTFJPZUNWWDdndEdpUGN0b2k4MDlXeTRqQ01FeTVFOXotRDlHS1djd0lNYVdEOHhOZXpiTzRERGVHdE93aFZyekcxZF93?oc=5",
       "fecha": "2026-11-16T20:17:10.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Jóvenes de Rionegro llevaron sus propuestas al Concejo Municipal en sesión conjunta",
-      "medio": "La Prensa Oriente",
-      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbDc1T211UUF6ZEgwSEREQ01JdFkxcEgtOGlJU2xKNkVzUE5pb1ZhTTY1U1ptWXlyYWFuN291R3BmN1prVTh2Zkd0dU1WYzJ1WkpuLWdoa1ZDTVd4dG1kUC1NTlNWbHBZWk1tQW9oMTZHeU5MSW9UbDlLOEVteDFmVjZRcmpoT3RLWEdDRGRvYzUwbnplTkc1aEgxYzRRVWxaX2dZOUhkNlV3WjFUNjdWQVd4VlNqbGZlS2d6bUlZNEY0anJ1bEhJS2ozeVJGc041RnZV?oc=5",
-      "fecha": "2026-11-16T18:37:43.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Marcador en vivo y H2H de Independiente Barranquilla El Carmen de Viboral",
-      "medio": "Sofascore",
-      "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTHB3WVhOdUg5X3N3MEVZSTJkdmMzRzVQMGNJdlI4LXJBN0lxcXV6eWNLU3hlR2t2NUZIQjNWa2I4OUQxODNnZUJQcVBkNmNNVzg4WDdQTk1jLXlxY1NhX3NvYndDaFh0S2ctd20xNldldU1VUXJQLTN5UmVOd1N0OFJPdHpQMXhBVmVyUVNHNXZRT1V6TnVzQW1EQk9kN2VlS09PVg?oc=5",
-      "fecha": "2026-11-16T15:40:00.000Z",
       "auto": true
     }
   ]
