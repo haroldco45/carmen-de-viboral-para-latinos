@@ -1,6 +1,6 @@
 {
-  "revisado": "2026-12-07T02:47:56.892Z",
-  "actualizado": "2026-12-07T02:47:56.892Z",
+  "revisado": "2026-12-07T12:57:21.506Z",
+  "actualizado": "2026-12-07T12:57:21.506Z",
   "noticias": [
     {
       "titulo": "Bomberos rescataron a un perrito durante incendio en Rionegro, pero otro fue encontrado sin vida",
@@ -14,6 +14,13 @@
       "medio": "Entre Ceja y Ceja",
       "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNai1pVlFOQTlidzAtcTNjc3BUamtNTEtrR3FOd1JMZ2d5YU5pUzZXWlNmNEpTME1sTk1QTkRxZVlpZDRnSFZGZ1RtblktV0lFVDFRZ3NlN0lDZ3lDR3p3TW5tMTUzTDFubGlEaHFqUWtrV29CVTB5dUtzRkVlZ2U2MnEwSDZQTDY0MnhWWXgwZXFPOTZFZ0lJWWhPSzhXWXRWcUZZdFhLOXV2RW1qNGpJQ051LU00bHVFLUV3QUVhTGlfUEctXzFJd085RzM1SjgzdGZTNw?oc=5",
       "fecha": "2026-12-06T23:17:37.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Silvio Salazar, el maestro que lleva 53 años dando vida a la cerámica de El Carmen de Viboral",
+      "medio": "Entre Ceja y Ceja",
+      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWUlndnJOQTQ2WnQ2RUNjemFnQnhMOXpQQUk2NVNIbU90bU95N3NUVUhfNHkwdk8tZjc1aUN5WFFjeGlmRTNPSC1nRlQzcHUtRnoteGZoNmQxUm1Ka0FZNWVySDByVVdYWGNacWU2NEt4OEZPVVV2ejk1T1J1RlVMekxMZUJsY0ZxeVp1NXo1SUhUekFpTUpWLW1XSGo5cmw0dlcyT29wTlRGY1JlZXZzUGV4N1E3YnVlQUo2a3BRMkJyci1fMUNvbEc5Z1B3dzZzbTlvSFlKQQ?oc=5",
+      "fecha": "2026-12-06T22:32:02.000Z",
       "auto": true
     },
     {
@@ -42,6 +49,13 @@
       "medio": "MiOriente",
       "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZEFHWUNoSVlkTkwwbjNscGN2YXpLTjdSbVFmaUUyTjRHT2wtdHFFOGZ6aWoxQ3ZKSHlBTG9veVQwWEdSMzNiZ0h4MzFfMlJZUVNaWF9zYUpMeFlidy1jMWpDdENRYk1TR2xJaEFRZzBXWnB2U3dzYmlDQzZUSXBBNg?oc=5",
       "fecha": "2026-12-06T19:39:37.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Gaula Militar Oriente refuerza prevención de extorsión en centros comerciales de Rionegro",
+      "medio": "MiOriente",
+      "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOelNXSDhJZkFQdkJqUVRwTzJST1VITk1fNGE2eGVTNEFsNFREUkZLOFppNWt2Z0NpX3JBbmhSZ2JJQU1uVnhTdnUxZU5wdVE0SlM1dlR3eWRjTm41c1EyTGhGY3dNVWE1Z0EyTGdyMzAxZl9Gd21qemVfOUM1Y1pBZUFibw?oc=5",
+      "fecha": "2026-12-06T19:38:57.000Z",
       "auto": true
     },
     {
@@ -1036,20 +1050,6 @@
       "medio": "Gobernación de Antioquia",
       "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQYWtCdV9kMTBfUmV4WVFycHl3YmFZbTBRSUw1Z2hoZHVxb1UxcEttSVl4clROTlloUmRvZC1rU2htUDZqSld4TU1kN1U2S2QtTXVBWTcyV3pfa2RUN0tyZ1dCU1Vkcmp2MnI5azZBaGl2NUw0SEFsN3JXV1pzYWh0d3lMN2ZqTEEtM1VoTF9YTE5UcUxGNHVxVnZhelQ1T1N3U0xad3lSS0kwVjhYMjU3a29IY0ZZVTRNdDFWY2hSWFg0cHVvZVBIcVpCTl81M0hicnRxbUpWNk05NU5Bd1JwWjhRUDlzTy1MRzd6TkkzWlhtakJRWVZ4WExsczZWSS1RcHFFREN3?oc=5",
       "fecha": "2026-11-19T08:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "La violencia no cesa en el Oriente antioqueño: nuevo ataque sicarial deja un hombre muerto en Sonsón",
-      "medio": "Análisis Urbano",
-      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNV0NKV2h1cWozdGF6T2dSU3FCZDc0WVhQUFF6QUVfY0FRUXBlQTBYaGRicUxWVFpBZUhZS0tGajNiazE3T045Y0tpZy0yNlFTeHBMRFlyQUZkOEdyYlF3TjVxdUxpcWhGU00xVFFWdkoxUUtIQVU3Q3AxRnBvU1VHaG5mb2o2b3k4UDNRSWdPMlVrMkxhV1RQNUNMcUxmeVZiQ09uU3NEdk1NUHVIem0zUWNRakM4V25FQTZTUXNWSDJUaFZKQWdWemYtWURDdEk?oc=5",
-      "fecha": "2026-11-18T23:39:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Hospital Regional San Juan de Dios de Rionegro hace llamado urgente a donar sangre para fortalecer las reservas",
-      "medio": "MiOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtempIeXo1U0RlazRBVi1nVlpGbURHZVpXMENsdklIV1VGS0ktb2I4aS1aU1J4ZTJ2UFM4QUdieU5ZUndsN01QZ0tRMmIxOURnc25oUmVxLVdGdmFPdUtWVnd5LTlGZUFrWWVLaGE0b0Y4ZVUxM3Q3WUFR?oc=5",
-      "fecha": "2026-11-18T22:52:43.000Z",
       "auto": true
     }
   ]
