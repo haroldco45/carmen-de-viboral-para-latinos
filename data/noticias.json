@@ -1,7 +1,42 @@
 {
-  "revisado": "2026-12-11T09:38:25.145Z",
-  "actualizado": "2026-12-11T09:38:25.145Z",
+  "revisado": "2026-12-12T03:07:29.043Z",
+  "actualizado": "2026-12-12T03:07:29.043Z",
   "noticias": [
+    {
+      "titulo": "Cambio vial en Oriente de Antioquia desata polémica entre el gobernador y el alcalde de Rionegro: ¿cuál es la razón? | El Colombiano",
+      "medio": "El Colombiano",
+      "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPemFtbHRqaml0SkdteGM3eVlUTjBoNVh4YjNVODY3RzdqbU1zc1FDU1J5VF9fN0JPV0I1bUlXZ0UzZXJfZS1IejlUVzdfNkNNRHJQR2NuS1JkQTJjUXZGWWswbVkwYVNVUERPaTEwYjdIeF93d1FtRUVGY2xjZWZDMVNpbHJUYndEenZKMmVwZ3lEYUc4d3I2d1ppTdIBoAFBVV95cUxNNF9CbjNuVHFKTEg0MXRtRS1BSlJYd1dKbEdDNFVmNUIyNFh2bkhaNWJHTUpiV0xmWE80eEZoczVkME1EZjl4SmFQakZfUE0yU1lpcm9PXzVOVzdtRnBQR1dhV1JOUm5FRUdjcktJSVMteldONTZ4SER3OVBRZ3lqR0RoQnFRcXVHRTJ4WEVEbzlQTkZDeXhhWHkxWXZxZUtp?oc=5",
+      "fecha": "2026-12-12T00:55:22.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Recapturaron a un hombre que se había fugado de una estación de policía en Rionegro",
+      "medio": "Caracol Radio",
+      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcGFWdzVQNW02V0NJT0MxMDRVaE9TNXdCMHQ0N09WOE00Y2p1TVd1QWEyZEFEZTJuamdFUW9VOEpkbHZqWWJiTF9leFE3VFlIcWtPcGdiYmhZSGRMVGVEd1l3NnIyS01VWU44MFRLeGt5YXNtTVppWUdyTFl0bXYtWVNybVlFRGtIZFZGTUJuV0lQLXdmMkg4UXhFODRjSzhfLTNBaERGQlVrZno5VXBxd0ZLSFVFa2JoM2fSAc4BQVVfeXFMUEwzazlmZFFYMU5fS1FnT05hbTR3dnEtbVlMdDhpdG9tZDh0ME96WlFVS2syWktERDJwX2psZ3dOc3dqY0dlbmNBM1NZS2dnLVdvQnZRejZBNG04WF96clZJRVdDeC00NEJ5WW5jNFpkeDhzbS1oaU1PX20yajM1WXF5aWV6SXRic0N3dmYxRWlhT1NSUmVkRmszaGY0c2Y2Z21xYVdhQnlDMURsODROZmJOR0ZPLXJwRVJqUDJPQ1l3Mm91RU1sUTlQLUM1SWc?oc=5",
+      "fecha": "2026-12-12T00:46:49.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Oriente antioqueño cierra filas: Rionegro, Marinilla y El Carmen de Viboral pactan más prevención y presencia institucional tras la violencia de Velitas",
+      "medio": "IFM Noticias",
+      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObXAwbkt3emZ5Z0xyQXZoUC1HaThXTmpOMjRiODNWTVNrTkc0LVo4YnVRYjg3a00tZFVER2hrVkNNZmFBUEZ0T2RoTU9QR2tzY2dHTVpXYmp4SFFzR3loQ3hDTHBGUnA2ZXV1SE9iRGNMLXpITk9TOFhUMWpvQWdHU2g5aDNPLXAwZWhTdXlHSzhqUGduSlN0MXJ2WnpoaXpEZy1HemRzZjFGNmFWaS1mNGkwTXhUUQ?oc=5",
+      "fecha": "2026-12-12T00:05:37.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "La red de atención opera con tranquilidad en el Oriente: gerente de Savia Salud en rendición de cuentas en Rionegro",
+      "medio": "MiOriente",
+      "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBOSmp5dkt3OVVOaDVLbm9Yb3A3bUc0VlJfODdwRWpkenNtbEpWQWJRbmlwNFNlNVE0YUZ2Z2RKOWdUakJ3T2g1VF9Sa2Jld19ENXlLNDVXMi1EX19wYkJWYmJTRkNldkpQbXRUTVQ2M0xYOFhjV2FISw?oc=5",
+      "fecha": "2026-12-11T22:11:35.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Juegos Departamentales llegan a su final en Rionegro y Envigado",
+      "medio": "MiOriente",
+      "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQemU4R3djdGYwRDBJT1JVdUh6NjFiNEk4NUxNVlQtS1RvdmpWX0VWWkQtMlpzMTdxdWxpZUtUbjhkVFhQN3dPWVFoMVA4R2QtYWwxSWd5eWstcGZDTEZmZlZjMUgtZnhrdkwtV3lmanZXQnY1Zy1JZjNQbGJUdHNxVHQ5bHk2em15emVqWUt1SDdHNHdFTW1sNG9JYWY?oc=5",
+      "fecha": "2026-12-11T14:59:19.000Z",
+      "auto": true
+    },
     {
       "titulo": "Tanque de agua abandonado, en El Carmen de Viboral",
       "medio": "Vivir en El Poblado",
@@ -49,6 +84,13 @@
       "medio": "Alcaldía de Rionegro",
       "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQVHItR1FXQndfUVoxOW1qb1JaZjU3Sjg1QmxtOWszYnd0WDZWVnF6cy1CVjdmUXN4aElGVGZpQnZBYm5Rd3FVQllTQjdZT3NJSVhucHF2TnlkbXZVR3NXQjVyMzhYb2NKTDJSQl93VEJNSWdOckdwMzVRYmJjX3lvNFdXaU9oazRuNmQyNFR1OTg1U0QwZ0ExUVBLS01HU1o2amxPY3k0Qk11bmgycUlzOE1MTDZwdjBVU0MtT2hwbVFNLXR4ZjZLYkxxTHVoT3NRY3Z4TUhRaWFUcW9aQjMteklXRkozcWczZnVsNWgyZF9RUm8?oc=5",
       "fecha": "2026-12-10T16:57:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Alcalde de El Carmen de Viboral fue elegido secretario general de Asointermedias para 2027",
+      "medio": "La Prensa Oriente",
+      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWmx2NDRyckcxc004V29sS1BFV1BEZzhoUi16Y1JOWVo1dVAta1l0S0ctSkdDR0U5UFRxMmRocjJyMF91Z2wxNDFxcDRqRXlobjFuQmkwSzhGUFNSRG5ad1FhZ0dzOFQtWXZGeEk2MVJ1QzA5NGRmWHZZSlR1aXlFSlBDRFRKdm9uMG5nTTU0dHpwYnEzeWo5SXZURUNHVWM2M0laZ21WTXFpcy1za0ZHZFJtSW9Ec1pBVjJBMkJlLTNOM3NiV0FKSDg0SlhHY2p6?oc=5",
+      "fecha": "2026-12-10T16:52:16.000Z",
       "auto": true
     },
     {
@@ -1008,48 +1050,6 @@
       "medio": "Primero Oriente",
       "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLUdQOWFrR3J1eFV1Rk9WRlZUSGc2SnRlYVhHUnM4VUVBaWlKM0QyenpLRm5Hcm5nZ0FzR0xySzNlMUY1Z1lxTm9Ia2VOZEdYb043bjVkSVlHNlhoRUlGZlptcm05VVQzTDFfeU1la0VNb3pjUlVTc1J6eVVuYVVRMEJKdnFQSkV1WHdVLV9zU3NJZ3NTMGhYUzNKQ2dhZVp6UVpzb0hLd2EzVmlCa0w2b2JPUDZSdjdOX0xRaGlQc0xGUQ?oc=5",
       "fecha": "2026-11-26T23:52:50.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Rock al Río llevó cerca de seis toneladas de alimentos a 200 familias vinculadas a MAKIA en Rionegro",
-      "medio": "Primero Oriente",
-      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSjE1aHRLUTBBbWtBbUk4R3F0c0o1emRYVGhqbHNMZC1fSWN5ZldsX0RsX1VwTkRKRFYtb2JGWDdyU2NHQ2M2aGZBMzFKYS16RUN2RHBxU2JvMEFjUG5jMmlJWWpkckV5cjVjZWY2NXd2WkprMG9leWtldGNPYlF2N2VaNVJjZ3NaTXItQjNUMGJmSWhpek1KcjFsejBiYkMzUTZpaGNrVEFGVHI0dEVwUTFoQUdYNVMtZUhnaXFJaUdaMmVtcFJB?oc=5",
-      "fecha": "2026-11-26T23:07:42.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Bicirio amplía su cobertura en Rionegro: tendrá 31 estaciones, GPS y una nueva aplicación móvil",
-      "medio": "Primero Oriente",
-      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNamE2WExIMnlyOTVWeHVUZ3BWVkNPQng1eUxaMm96NlN5a2ZwYk1feUgtcU16TnF1aUdxSG9mZ0JUTk1SX1U3RWY0dlZsVUI5VlFvdThZSjBLZ01EbXpiZFRfTVIwWGtZdnZsQ1dROWZOWGl3SGVrSWI3Q24wcnNtR05kb0lBVVJ1V2pxMmhmUlk5MWUwU3JBdVJQMDZGc3lPdG5jUnFUNGdUWWJiY3pLbVp0OEtTejBKdGU1TjJR?oc=5",
-      "fecha": "2026-11-26T22:21:36.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "¿Qué es, qué implica y quiénes votan? El abecé de la consulta del Valle de San Nicolás que cambiaría el Oriente antioqueño",
-      "medio": "Revista Semana",
-      "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOMWRYVmxfSU9wSklUenA4Z3A1VzF4Szk2UWNpM2tTa0V6eTN1alRBTS0zSGJZdFlzTWF4aWJFMnJpaUpwSGtndXRQS2JuOGJJOGtnd1hHOHh5ZWpJaHJ3X3NSUzF2Uk5GVGpOZnRZQWMyX2ZiQjNWdy01dGJBTkRWcmJWRHVCZFdKeU1CREIzcWtyeUNiTkhxU2duTGRRVkJxQmwtbDM0MjRseVpBOUJYNDJreWNjWEREQXdaaFJPbGtJTzQya2t3MzBtaDVrd0gtSkxyWTNLUlpKNVFlX1NjY1N3ekZ0eHhyU0FycXQ0WnFYZEE2aWFhWFJLNmU3d2dxa0p0U21B?oc=5",
-      "fecha": "2026-11-26T22:20:27.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Con el Encuentro Municipal de Comerciantes El Carmen de Viboral fortalece su economía local",
-      "medio": "Orientese co",
-      "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM0cwSk0xRWVfNVdwZTUzeFZCeG5Sd1JlYVFGRERwRXFTbl93OFlqNmJrTmpPSi1HYVJhU0o2NVhWak1UQk40cXZLQkdZNjExTVVCLU8wM3VHV1JHWUNMcTlQN2d2X21HeDNnQ3FLYmR1a3V1emRmdjJfZk5fTlVnQ2FoU2c4blJPTFhnX2d1SGNyaEd1Z044Y0hfZWhNejhrU29qanJhT2dkZVEzM3RPT3FjMA?oc=5",
-      "fecha": "2026-11-26T21:32:18.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "¡Pa’ alquilar balcón! Estos son los artistas que estarán en las fiestas de Rionegro 2026",
-      "medio": "Primero Oriente",
-      "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeXBkTDgwOTRDdlRiQnlCYUdlUFNmUmJ4X2VyeWtJUVpOS0JVMHNvQ0NCMDRHNlN1U3ppTTNBOWhEdzgzSHRydVgxNXItQlVhT1RwWU1QWTdpUUUtend0OWJFNE9YVi1KSjItNUlrc3BKU2psQl9Vc1QzdFRCWUk4aVVtWEZJLWd6MEFuVUM2M2psN0dES0dWaXhxazVOaFQ4ckJPUUFNaks0alVpSmhKREFFRQ?oc=5",
-      "fecha": "2026-11-26T01:14:57.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Capturan en Rionegro a alias ‘Mono’, presunto coordinador financiero del GDO ‘El Mesa’ en el Oriente antioqueño",
-      "medio": "Hora 13 Noticias",
-      "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMSW1hUzlRQzVLMk5SeV9xU2pkb1QtN3dvZTJUU0pJY0s5b0lLdjhUc1N2b1MtUUQ3Y0o2TTllNVcyczVodXh4SnpicjJBazNnMFk0LXh3eHB0WTdMY0JYR3NjLUlWZw?oc=5",
-      "fecha": "2026-11-26T00:58:20.000Z",
       "auto": true
     }
   ]
