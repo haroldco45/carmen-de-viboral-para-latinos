@@ -1,7 +1,21 @@
 {
-  "revisado": "2026-12-12T18:49:07.113Z",
-  "actualizado": "2026-12-12T18:49:07.113Z",
+  "revisado": "2026-12-13T07:55:28.015Z",
+  "actualizado": "2026-12-13T07:55:28.015Z",
   "noticias": [
+    {
+      "titulo": "Asesinan a Paula en El Carmen de Viboral: van dos mujeres asesinadas en diciembre y CORPADES exige respuestas",
+      "medio": "Análisis Urbano",
+      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVkZRZVZaYjctaTBCUGJpS2hmVGo3SjRrbmttVVlpbVRmd0JXZGMySGlHSFVHWnA5OWxKVjZpc0V6YmpsQXRJNnNlZzRHMTVRMHZtN1cwSUxadU5wOGxLM19uUXhNdzA2YUNmc2RnQjZkT0xFcEswY0VyLW9ibXFVUURkRFZqdllLUUJ3MjhoWXhYdXFCRjdZNnB5dm9TTFFIREpZZFpEWV9xMmZVajlNb1M3RktHNTJnc0pIR0dTRTZPV2lyVFNpTFltR1hvcVpwbW0tRFFNNFBPNVk?oc=5",
+      "fecha": "2026-12-12T22:09:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Asointermedias elige nueva junta para 2027 con Santiago Ospina en la dirección y El Carmen de Viboral en la secretaría general",
+      "medio": "MiOriente",
+      "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DVDM1QVV4MDllb0J0bThkTWZSSFp3UDVWYkZxOHZ2bm1LR0JxVmFNM01zTHQ5aDR5NFJ5cXMzNFVISThpanBYbGhndzd4aG9pN19PbmVRVnc3cVBURFJsVlFuaC11RHNJYkVLYy0yeU5jbW8?oc=5",
+      "fecha": "2026-12-12T19:35:09.000Z",
+      "auto": true
+    },
     {
       "titulo": "Operación contra la minería ilegal en el Oriente Antioqueño dejó importantes resultados",
       "medio": "Primero Oriente",
@@ -66,6 +80,13 @@
       "auto": true
     },
     {
+      "titulo": "EN VIDEO | Los reparos del gobernador de Antioquia a los cambios anunciados en el intercambio vial de Belén, en Rionegro; esto dijo",
+      "medio": "Teleantioquia",
+      "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdlVUQW8wRE1ZVDgyMlVMSXBnenktMkFWWFdrNVE1NUdzUE0tNEt3TERPaklxS3hwbkMwLWZrdGRmdlRDOFE0LUZLempFaXZEZjBleHpzalAxNXNRZm16OHBzY2E4ZXNjUlJLRHVRNzV0UEtlbXppLUJmVGdnbWw5SlJfeEZ5RWR5R2JOOTR6TUlJd0k1U3dUdEtGWkV3NDByai0yTUlSTklGVDlrazFIRVlYdkNiTXJrWGM2N1lINnZHLVdRaXg5ZVFTZ1V2cmtoWFNhM2drS1o4Skt4ZVNvMUFPNUU3UXB6UVIwenpPR2VoNUZXQk5EVVh4R3JtVnhCR2fSAY4CQVVfeXFMUDJXeTZLb3NFeE9QSTB3eTU4NGU1ZXphdzZKWlZQMjFERS11VW1XdzcyLU5PT2dKVUxoNUZmVWZLcVlCNUg1UENfbW12QU81cDRBWHgwenVLM2ZWd0QwVk5iUFdCeHc0X3F2NDZzYlBwa1o4czlTLXVFQ1BEX3ZRRjdCZGFhVDExZTNhT21UV3d0NGlnU2NMbjhMbTQtTW5tSTd1dXJGSFgwa0ZwblJjN2dmMDJqaVdIalVDdWVOZDdWVGNOc1I4Qmp4T0h4dWNPeHpJazdOY2pRM1pJclFUMm1BN0xxVm9BM2dGMERIWjFRLXFKZzhGaVROZ0RnTHB4RkNNUmVEQ1dUTVJtcGp3?oc=5",
+      "fecha": "2026-12-11T17:40:28.000Z",
+      "auto": true
+    },
+    {
       "titulo": "Juegos Departamentales llegan a su final en Rionegro y Envigado",
       "medio": "MiOriente",
       "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQemU4R3djdGYwRDBJT1JVdUh6NjFiNEk4NUxNVlQtS1RvdmpWX0VWWkQtMlpzMTdxdWxpZUtUbjhkVFhQN3dPWVFoMVA4R2QtYWwxSWd5eWstcGZDTEZmZlZjMUgtZnhrdkwtV3lmanZXQnY1Zy1JZjNQbGJUdHNxVHQ5bHk2em15emVqWUt1SDdHNHdFTW1sNG9JYWY?oc=5",
@@ -105,6 +126,13 @@
       "medio": "MiOriente",
       "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hRTJ2N2FYalkzUl9mSzlBNElVaUlEMHNSODlTNjJYSG45MWhSQzhxVEljUG9YdTFjbjZPYXlsQTRkMGMzRExnbVhJd1lxUkRqNmRNcUoyNkV4R3c5d0kwVlRWS0d5ZW56b01jU3lPSDVyVVN6Yjg2SENlcHNCR2M?oc=5",
       "fecha": "2026-12-10T20:49:31.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "IDEA aprobó créditos por 1,09 billones de pesos para 94 municipios y financió obras viales en el Oriente antioqueño",
+      "medio": "La Prensa Oriente",
+      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVHVJOXRvWHRIT0lSX0hfeVNfaXM3dXJIbGZLYndmSmJjZXRvOWF2NXE5QXF3bm9kQTZvRUNld0ZNRnM0YWZ1UHhOM3BxTTlDR0lKdTJHYWRodndxNnpzNi1DSG1IVmJlSmVCaUJjVVV5NWFHcVNDMlR0R09tTFFsYUdKcHByNVN2dWc2WDNHZDQ3R0x3Y1MyelN2SHYzZGctUl9RdE4wRTdnWGxzbWEyeS03UkVwTjEyMHE0RFpkejFTSmlLZDJ3MzhkWG9oQWFyQzFVOXJYSWtyVUp2RnlETE1GQmYxY2JEOEVBdWZEVQ?oc=5",
+      "fecha": "2026-12-10T19:12:03.000Z",
       "auto": true
     },
     {
@@ -1022,34 +1050,6 @@
       "medio": "IFM Noticias",
       "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSldqV2ZfZFM3a1M2Mi1WcnZ3MHlDRVJBUVdxdXB1T3VJeHlHWkQxQUtXeF9feDdDQXh6UE5iRUtQd2xyc0tjYWk5dGZha2hfQjliVUtvaDU4RDJFUF9PSU9hSTFfWFRCSkp3Tm5wb1l1cjlXcDJwRlF1VG11MmdubnlOU1VZUnMzMVRyNXpNeDlCUkUyUF9RWUlLMU1ReWsz?oc=5",
       "fecha": "2026-11-28T14:11:04.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Tránsito de Rionegro incorpora 14 vehículos para reforzar la atención en las vías",
-      "medio": "MiOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbFN1V3lrS0Zya2puX0NaX1dPWWNZcUdWQ05uMk5RNEpLd0Vkdks5cHRKZkNlOFctMXZ6ek9RNGZaZ3BYMThsYlo5NVFsbWI2blBienJDT1JuR2otZi15MWd4T2NIN00xTlZYRklLNmZPMDI3eHhQTmhXMUxpWmhTcFNwTXgtUQ?oc=5",
-      "fecha": "2026-11-28T02:01:47.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Aeropuerto José María Córdova de Rionegro recibiría 240 000 visitantes en diciembre y 215 000 en enero",
-      "medio": "MiOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVHQxajgxX0tTWGNUbmpHZlJ5dTBST1kzcmtJVGo2TzN2ZE9NSnV1clRYRHZ5SlVaejRxa3M5YkZjMGNnOUM1WG9ienJ2Zy1vTDliTzIwYzlqSnhncm9SVVFRMWJlbEFjVVg4ZHFseXZxTndpZmFyR0hkMzJBYzBMQlRMZExLRWw1ZkhLYnpxMkhJSVBhV3pMN1dvRHBMSGFxOEd5eHBTeGNRZzBOQ09SelFYaUVFUHpnMDk5WGRfTVo1cDFQQ3BJeGFXWXczcWJscGVZT3VISE9YX0Rr?oc=5",
-      "fecha": "2026-11-27T20:00:02.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Hospital Regional San Juan de Dios de Rionegro recibe distinción departamental por su excelencia en atención materna",
-      "medio": "MiOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVmd5NHBoakRDYjgzX0lVTndabW1BNkxCN1ozTWhLS1VLRWV0bmR6Rlphdmw1QVN4dlU3Q3BXaVdRRVFXOGpFRjZLUnVobU5yWDRmaWNrN3RZdkxxRnVnT0dGOEVNVEkwbHppUkEzd0QzenV4N1l2RGVwT3hvU1VYUExybEE0dw?oc=5",
-      "fecha": "2026-11-27T16:13:21.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Clima en El Carmen de Viboral, Antioquia por horas",
-      "medio": "SpaceRef",
-      "enlace": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvbWVzM1B5SzVOQ05aamxEdjFJMmptOVNIWjFpOFBQelRLR00wM2xILTdLLVdUM0ZSWDdiS0Jsd3ozMXpPT01wcWNCNjF3dFVRLUJfbUdRejMtQmtGNXFkVEFZUTE2aDhMOVlQTVBn?oc=5",
-      "fecha": "2026-11-27T16:02:18.000Z",
       "auto": true
     }
   ]
