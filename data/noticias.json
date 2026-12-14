@@ -1,7 +1,35 @@
 {
-  "revisado": "2026-12-13T23:38:24.259Z",
-  "actualizado": "2026-12-13T23:38:24.259Z",
+  "revisado": "2026-12-14T13:27:47.334Z",
+  "actualizado": "2026-12-14T13:27:47.334Z",
   "noticias": [
+    {
+      "titulo": "Tres homicidios en menos de una semana: CORPADES alerta por la violencia en El Carmen de Viboral",
+      "medio": "Análisis Urbano",
+      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLVlWZDlES0NQMUpuYnRnaW9KRUtNWDNWcTB6TkJjSjlvcllCeW85M2xxUVEwdDBDQTdkSWxJZ0Y4cXNTTDBKUVNoeGh2V09xeHFtZE5ZeGptN2w3Y3pTblRYZFFNMWdHa0I0NUxDWWczQmh6SmhaTEV6MTJIeEFjSjRGMW5DdTFqUWRoMXJDM2dIVnlBN3EwMHREMEl1WmxrYVBmMzdTSjFVVW5iLVlUVFpsdUdyeVRLYjc0M0Y2NlBoRmZFTnB1ZjZB?oc=5",
+      "fecha": "2026-12-14T06:44:07.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Más de 1.000 corredores participaron en la segunda Media Maratón de la Loza en El Carmen de Viboral",
+      "medio": "Primero Oriente",
+      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNUxtZmdKOWV6Rlc2dy1yWGg4VEtUdjQ4YkltOUM1eURDRTM4NDZUX0I0c0ptSDNwQ21IUWZxQjlENkNaNndoTEVSTHFJdE1LUjVXT254QWYtUDlUQWp4a1U1QnFSbkNHc2xBY1RRVXhSUnVxaXl0cmVIczdBY0xidDFodGpyeFVORWh1WnFkWkdBV1hQdUphLXNWVnZESXVBWXhxNnpPMVJ3R3BOVUZNN1BCYW1YTlZSVEFZR3pzM003elZYMmc?oc=5",
+      "fecha": "2026-12-14T02:15:30.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "A bala mataron a una mujer de 40 años en El Carmen de Viboral | Q´HUBO Medellín",
+      "medio": "Qhubo Medellín",
+      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQjBIUUZTNm1qczhWcWk2NG5nZEdpVTJ6c3otWC1aM2lmN2l0dlc3bVU5NnVlYkdlSml0QnZId1p3OHJ0SFFsMTR3WVVaTk5BWll6b3dLTF9ESHJHXzNmekF3eFhmZ3N5Tm54X2ZYSHRQS2RoRWVyT1Vab05XVlQySWJEYlBIbUdBS0lKNlBhRFBaOVYyc3JCdVphSThTb1FGa2VGYmlFSkpFRTJKUlpKX1EyMi1XNVRPcEHSAcQBQVVfeXFMTnd4OUR1bktSRms3blRLVURwZmk5M2xNbnBaWERrNWw0TTlWMWVmTWNYNkpaNkU0M1phZW9QN3JfbFBTajN5LV9KblFBR002dWRwci1fV3JWaWs5YkpXdHFGc3RhajdOWlYxYjl5UklSV0ZtaUJMcjBscHI4aVd1WHVYQ2ZIXzJvYVhOaTRFR2pGdkdaZEZQTEU3a2I4SThxUldNeHh3cFlIYWFCX3JfNVhGOUVQZ2R4TllNazl3dFpKYkJxRA?oc=5",
+      "fecha": "2026-12-14T01:53:38.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Más de 1.000 corredores participaron en la Media Maratón de la Loza en El Carmen de Viboral",
+      "medio": "Entre Ceja y Ceja",
+      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcFVva1FHVjBTRVc2dXhWbEFKSWR3T1hhdXR0Sm81ZldjWmg3Zng2SGZhX3F5SEZQWjZteVBLdmRVOWRHeUZtdlFvLUxLZUp3RklHdFJwZjFsZm5fZzB2Mmh1eHFiYzFfcDk2aU1LSE12WHl5cjBsSW9VY2d1NWdXNlJPX1piQkp2ellnTDRnQmhaSE1fWlhJazlrQl9lbGJYNzJzRUlOYXJRd2Y5WWdCNXlCRFdNaENFc2h0dlVmbDEyTmtNekJpTEZHUHJrd1F3REZST0tn?oc=5",
+      "fecha": "2026-12-13T23:13:30.000Z",
+      "auto": true
+    },
     {
       "titulo": "La Alcaldía de Rionegro lamenta la muerte de una persona en el incendio del Alto del Medio",
       "medio": "Minuto30",
@@ -52,6 +80,13 @@
       "auto": true
     },
     {
+      "titulo": "Julio Serna rinde cuentas en Marinilla destacando inversión pública histórica de $300 000 millones",
+      "medio": "MiOriente",
+      "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5dFJTWlZUQlhNaHFPd3NyWFZJc25pZnN4VktJSHdNb1NGY1RmeEhtZk1HUTB0dDF0UzBKS3hKcFpJSDNVY21VVkZKMk94SzNiOEVQdV93NTQtNHlWM3VoN1R2ZmNEMkdFekgyV0lMRGNMYkItUXpYRTR3TnNsZw?oc=5",
+      "fecha": "2026-12-13T18:54:48.000Z",
+      "auto": true
+    },
+    {
       "titulo": "Asesinan a Paula en El Carmen de Viboral: van dos mujeres asesinadas en diciembre y CORPADES exige respuestas",
       "medio": "Análisis Urbano",
       "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVkZRZVZaYjctaTBCUGJpS2hmVGo3SjRrbmttVVlpbVRmd0JXZGMySGlHSFVHWnA5OWxKVjZpc0V6YmpsQXRJNnNlZzRHMTVRMHZtN1cwSUxadU5wOGxLM19uUXhNdzA2YUNmc2RnQjZkT0xFcEswY0VyLW9ibXFVUURkRFZqdllLUUJ3MjhoWXhYdXFCRjdZNnB5dm9TTFFIREpZZFpEWV9xMmZVajlNb1M3RktHNTJnc0pIR0dTRTZPV2lyVFNpTFltR1hvcVpwbW0tRFFNNFBPNVk?oc=5",
@@ -94,10 +129,24 @@
       "auto": true
     },
     {
+      "titulo": "Mujer de 40 años fue asesinada con arma de fuego en zona urbana de El Carmen de Viboral",
+      "medio": "DiariOriente",
+      "enlace": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwaTRKeDZDR3pRQ0lUSGNxQUdrdlZ6d3QzVFJHZkFrVXpJTXkyaWkwakNEMTg5cWI5aDRHZ3Ztd0E0OFprdUlqZERSc2ZRcjBUZXNZUFBLeTVmWWx0Z2djbg?oc=5",
+      "fecha": "2026-12-12T16:00:30.000Z",
+      "auto": true
+    },
+    {
       "titulo": "Asesinaron en El Carmen de Viboral a una mujer, tenía varias anotaciones judiciales",
       "medio": "MiOriente",
       "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51MUFVcGgtLUFZdkhJWVI1VGJFVGV0WFUtcFBTY0RCTU9FcVdiSi1OSUtwZU9zamNPVmFtN2VTNVM2ZXREOXF5Um1sTU1CS3MtWlNyRUJnZ21PUWZaal9va3llb0J2TnZEN0NHV014Y3FkR3hfcHFOcA?oc=5",
       "fecha": "2026-12-12T15:14:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Medellín se coronó por 22.ª vez en los Juegos Departamentales. Envigado fue segundo y Apartadó tercero en la final de Rionegro y Envigado",
+      "medio": "Indeportes Antioquia",
+      "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNdDZreTJqV2VkNm50MEJWRVFjaXZmZ2ZkaDBRUjc2R1lSaVhBNjAzRDA1Q1BnU2pCaGVMMXR2Y2FuTGQwTmM1dFJZeHczN1ZtWXNLcUlSZmdURkRMeERJdV9pWmJ2SDlpRWpGdVFuUU45Z2ZFVHhtNUVFSjNQX0NraGJ1VHM4LXBNMjlGSVpYZG5tSm9ZbjJILU5pWkhGQzU0LWhIOV92VG9pUGtGMURVUThTSkkwQnpadXYzTUphUm1jaS1RVUh5ZnBZU21WckUtR3BpV3pFUVR0M3BiWnBMMXJUUzdwaW8zdFVTQnB0M0xNWDh5eGFfaWFNSDFXZFdKQkE?oc=5",
+      "fecha": "2026-12-12T06:14:43.000Z",
       "auto": true
     },
     {
@@ -161,6 +210,13 @@
       "medio": "MiOriente",
       "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8tN1lHaXBYdmNDbUQ1Q2RKaXBPUmZnRTNZTGU5b3FlSUpQYnNqZFlXSmdiczZPV1JKc180dFc3ZGpocVo1bzl2X2Y2Tm1zaTRhLTcyVXUxZEdyeDFrd1dRMHZsS2tRUzgxQVpZT2dKVndua1ZnenhIbQ?oc=5",
       "fecha": "2026-12-10T23:49:05.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "El deporte del Oriente se destacó en la final departamental disputada en Rionegro y Envigado",
+      "medio": "La Prensa Oriente",
+      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ3pNZy1SZ195clpTdS1pb2pyYVNTVVJkTEoxd1NPX2dwVkotTDk2bDFTalRtdFBJcVZLMGszUlJCM25wUFJVNUJlZndOc0swZmtJYTNacWZkUjNjUkhXZ0p3S0hpUWRpSExrOHR3UllqQ1VEMnMwVHprVkROa2d3WThuSkFhZm9kQk1YWjBDcXdWeWZqRldtWXdlcjh4LTBmdzVBbDY0Wl84YkxRaFFMcEdBRDJseVQ5X2l5c0RsNlpGdlVlRWN2WjF2b2xNcFlD?oc=5",
+      "fecha": "2026-12-10T23:41:45.000Z",
       "auto": true
     },
     {
@@ -280,6 +336,13 @@
       "medio": "La Prensa Oriente",
       "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR2N1TmZsREtnUmRuZklUZ1JJMEt3Vkt1SWRVUVBUUnpjSVRxbXZLall2UXN1NmNlWXRYbEljSGEtZG5KeC1ZQXlraHRZVjJoTmd4TzNycFZXRkpxRUVTdTNIQ18wNHJYLV9lVGFkUGhYWmxWQ0VlXzFYeHhJOUhYR3hKMEd3YXh0OUh6cWwtSXVxVEFRQnRyXzAyaEdHSHJpSDFuNDRkalFBSUVIaXh2dExCZktDVlVuOEVYUElmblFUbkxlc1ZtSXo4QUp3RHpkd2c?oc=5",
       "fecha": "2026-12-09T15:44:57.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Tragedia en la Noche de Velitas: asesinaron a Diana Carolina, una joven de 25 años, en El Carmen de Viboral",
+      "medio": "Entre Ceja y Ceja",
+      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRC1ZMUdreDBqcTV2aTlYT241XzRVS0NnUmlCSmNMLWRnbHRkT2J3cjBiYjQ2NEZjNmVqNGtVc1ZwSnljMEtXbGlLNENrbDBEZUNBYmFYcmNpR1FUNUUxV1pNNG5ya1A1UmZRUGhWM3lmRUI2WEllXzU0eC15eXJRYUdEVU5rMHFjQTdLOHZycENBTzgydDIydU9Qd2R2V2JNX21sTi1wc1ZmZlBhaUJIX052WFZjVG5lMnNva2xsYXhuU2ZCd3NkR3IydHJxVUQtNTFrQzk5Zw?oc=5",
+      "fecha": "2026-12-09T14:37:44.000Z",
       "auto": true
     },
     {
@@ -987,69 +1050,6 @@
       "medio": "Al Punto",
       "enlace": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNYWZfVDdsa3ZvYTNPczVNWFVFTUpMcS1BTFJzTE1mWG1YV3hKRkJWZndqa3RhQThFNV84TjZibVhTRVRDTllmSV9helQ4clZDYzBiR1JsN0hTNzNyWnFSa0lrRnZfYktOUmFPX2phSzlvSXJxT0lzdmZPaDhzVloxZjFER2NrbWxBZXpUenJma1FEUklMZ3RuS0xoUTllNk1rNGFtbFh2QXI2ZkJzRkh6QlVHVFVUSWlJUEtiQ0hnbzdpeWxuRldDR1ZFUkZldXlLcTl6dWxtYTdhTzNnNFpENjhuRGYweG55WC0xd2hPSGk5Sk16MjBGT2hTa0F6elNyUTVWbl9JSm5fMHFHRGhRSWR1dVJnb0xz?oc=5",
       "fecha": "2026-11-30T18:08:46.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Cerca de 8.500 deportistas y participantes harán parte de la final de los Juegos Departamentales de Antioquia en Rionegro y Envigado",
-      "medio": "La Prensa Oriente",
-      "enlace": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPQ01qaWo1Z0FwRnd6NmJmUTA5eGhWOWxGR3ZlM2JmdV9sRUF3UXJ6eGJxakdER2dBMmprZ1cwOGlOV1lHUlZYMnZLWVJxOXN4Y3pteFNHSnNYQ25OaWhhTnJORzZGRktOQm8wbFpvZlVlUVdRcE9hWnJlSDhiUG43VGRKR3lzenFqQlhDNmRsVGdfT1pGd0FjODdsYzRtcnh1V2NibGM4UTN4aHVRX3hIVWw2NThvYUtiVUEtbXhtYUk3aDEtcEo2OE00WWdLLUs3N2lCdVBtUUJqQ0pxSWdTeHZ1MHYyTWdJR29HdjlPcG13Y2syYTd0b1ZYLWVnOVVwb3RKTTI2Yw?oc=5",
-      "fecha": "2026-11-30T17:45:36.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Juegos Departamentales: 8500 participantes en Rionegro y Envigado",
-      "medio": "MiOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeUNnbFNOLWc2ZXBUOElhQ0FPVjdiVmVBaHpGc2NCcDRzbmJsWFdlUHByamI2WFhraG1zM1pVYVZYZV9zUTZOekMtRDRzWmMwdE5aTFZfRGhkbUFYaWxoZURBRXJLNWhJazhXWFBGSjRmNm5zT1lvS2ZoUHRJSl9CUWRKOV9uYWFIeUx3Mnd3azhVUEtnUHp1YnA1cXM1aERkSTgzN2V6NVFaQQ?oc=5",
-      "fecha": "2026-11-30T16:04:47.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Consumo excesivo de agua: así será el cobro en Rionegro y Medellín",
-      "medio": "MiOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82Ui1QWkpvRzEyMnVleFQwckJpQXU4b2YtTXVjREVjYTlVdkIyVnAwUnFLcGMzZnVSamE0Nmp4U1A5Q0J6eFlCS21JMWZReE9kbzZFNTI1Vl9tbTBVbkZSRDQtT20yOVVJT1QtZXFSTWszX1lzcTBJ?oc=5",
-      "fecha": "2026-11-30T15:44:21.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "83.207 votos por el No: así votaron los ocho municipios en la consulta del Área Metropolitana del Oriente antioqueño | El Colombiano",
-      "medio": "El Colombiano",
-      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTlJ3MFBiVnZpTWdpTm5ZV1BnNm1BWVk3dlNCZzc1clR0Q1lpaUtOT1YxbzNZMUU1dlBOejN1YVhMZGFXRUZBa1JjbTJBMm5UNHR4SVBVYkdEaC1nVzdIai1lRG54Y3htSEJNeVdVSjdNZTVUSFZvb1NMbzkxT1YzS1ZXdE5CeHQ5MXRkSXF0NnRtYlFnU3pUZk1NSjIxdVJFX3RQaGNrNWnSAa4BQVVfeXFMT2FybmZOUWlaTW56STljbG91LTI0VXNMR3dObzBocUZjWlJqOWJTQXlnTy1DRmFoOXdHTFFkRkRfNWY4eWdjdGpLcy1tNEcyS2duSVZRM2QwQUxXZnNubUFWQU1nd2p1TVhxUVhkZmxaYjQwUDB4ckV4bHlJeFR3Qlg1Rnp1c2Q4Y0tRNkpNT2M1WDI2NmxiMTY1VUZRN0puLUZhT24tTktOOTVqOFF3?oc=5",
-      "fecha": "2026-11-30T15:04:59.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Oriente antioqueño dijo no: así votaron por municipios a la creación del Área Metropolitana del Valle de San Nicolás",
-      "medio": "360 Radio",
-      "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02NTdqSnFxRy0tMW56WlpSUW5SVlU3OF9jWEY5SGhKWkM1b044aFVzc0E0OFpWZTlyYTZoOFg5SGdpb3JORFJKM1c0N240cHRYTGZkbUdkWURONVVVNFBrZHF5Qm1lZ1F0eUZtRDRBbGgtQ3pJQTAxQkpyT1k?oc=5",
-      "fecha": "2026-11-30T12:03:49.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "El Oriente Antioqueño le dijo no al Área Metropolitana",
-      "medio": "Primero Oriente",
-      "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUjIyeW5GcWtGYnpabEt4Z3dmMlMydmpyYXlyck9TUGVoNXpJNDQyVkM5UFNVc2NSOUNTYVRRRHYyR1pfZ29XT2c0bGlLcFpYd3cxYkU1dldKTFpZTVNaX0k5a3FFYlJuNmpFdUY2aXRGb3pOMWNvRFlkZnZzbzQ4cDJjR0t1TjRMbWc?oc=5",
-      "fecha": "2026-11-30T01:20:04.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "En el Oriente antioqueño le dijeron “No” al área metropolitana | Q´HUBO Medellín",
-      "medio": "Qhubo Medellín",
-      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdFQyTEdKaXZOdEpPc2R1TVNycXplcnlmMXAtcjgzZm9HYXBnMmdzeHpyd1RBcWs5TVU1S1FiMmJySW0tWUZ2NUp1LVdpUTF5V19wR19vUVVsZkcwQ1ZaS3hhMVhCWEFjbVFfYVBCalVULWtUbDVDTHNYNFFkam1UYzRqQVYzbnE5cTFMd3VpZnNob0lzZmdZTGl2dG9ES3FDWVBmdlRqWEFyOEtX0gG3AUFVX3lxTE5GNkJrSkx5OHpPWXFFWTA3c2I1M2RnZS1XTGZDRFFhRkN3LWlIMzhsb3JhWlh5V0hQQXE2bVFTU0QtenAzRTdTTzVGYzRqUW9iY1NWVzVFMFNzYmFyUmJDSnJBb253RVdOWHN1UEFHQV83TVZCLVo1dXlzYUMteVlLUmZxZ3pDdFBFaUN2dkRJRjRzQ05uc2dLV250QUM2bmpKZGdnclZURjJZWDNkSFJaMWYxZHlMbw?oc=5",
-      "fecha": "2026-11-30T00:25:06.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "El Oriente antioqueño decide si tendrá Área Metropolitana del Valle de San Nicolás, siga el minuto a minuto",
-      "medio": "Teleantioquia",
-      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSHVtbllfYnZoOFluakNkdWwwUEFwTm1lVTlLb2NNLXhhakQzVk5wVUZiYVhhZ1hoNkFlNVQtWWdkMEI2U3RwY2dFSXYxR2RET0hhdkdrUGk3QXpCYUlzZV9FNkFCdFk0M0FzRi1KUkplTDliajVUbHlCVWdWQjM3MC1oTUlZNXo3Nk80ZmNnNzVLNHhkVXVPYS1MYXRsdEh2LU80YVlKaGpQVzdna1NDTHpyWUQ0TXlZZWlYZTZYNmxRZHFRTVlDRktjVGZ1VG1rT2dXVEhBYjZjcVpmYXB1cU1fSkUwUExORWl4eVJodzJVQdIB8gFBVV95cUxQSHVtbllfYnZoOFluakNkdWwwUEFwTm1lVTlLb2NNLXhhakQzVk5wVUZiYVhhZ1hoNkFlNVQtWWdkMEI2U3RwY2dFSXYxR2RET0hhdkdrUGk3QXpCYUlzZV9FNkFCdFk0M0FzRi1KUkplTDliajVUbHlCVWdWQjM3MC1oTUlZNXo3Nk80ZmNnNzVLNHhkVXVPYS1MYXRsdEh2LU80YVlKaGpQVzdna1NDTHpyWUQ0TXlZZWlYZTZYNmxRZHFRTVlDRktjVGZ1VG1rT2dXVEhBYjZjcVpmYXB1cU1fSkUwUExORWl4eVJodzJVQQ?oc=5",
-      "fecha": "2026-11-29T15:06:21.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Consulta popular para la creación del Área Metropolitana del Oriente antioqueño: reportan normalidad tras apertura de urnas",
-      "medio": "Revista Semana",
-      "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQelBpT2VZYTVqVDBjeWczZnBmS3RVR3BCVldnZTRad0xsOXp2NnFTRGt0b1RETG91S2plb0pMYWxpQkloOE9MZ2wtckNxZjhYNVFyT0twY0xrbGdkVE1vSzREOFJvbC1vWEtackNVZ0ZiaTdxcGQ1QnJnWXVDUWVMRldjbE9uQ25keDB4d0R4WFcxWGpxR2NhRFMxOHVUZEJ1VkNVMXpsakNGRmI4UmQwTDBVeFRuQlBuYTAyQjlFZ09lS0w2MU1HWWliY3hHbG1ZQTZxa25zMXNicUg0cjdQSFYtWlhCOWxuSnBIbHR6RGVLekpQUmZZYjdIdWM3Ymh50gGGAkFVX3lxTE1MS3JZejhUNjN6LVlUTHE1ZXhLRk80SldPY0N1Y1JLalBWZEdqSkJWd2xwSExUTk5wWi1uNWNDY01jYzZfTVU3ekFIdlRuRjV2UG5ibTRfVmg3RE4tNE9oaURLLUtseGFWUXdLN2kwbVpNcFJ6Sng4akZKc0k1QWk0cDBBWTBxWjhTN1BNSTdySTZzdEJ5RzhTWGF0LUZoS1lFMVB5RTVhcjRqeC1RQVVieGlHX1lUQ1h0cWxzVjkwTWpqN0JoRGIyX0ZKVklOb2dQUlhNaHNZZm5pdnpyZmNFUkJxVE1pVFJqWVFNZk45aG5kNnVha1dUQ2xGNk1uUVZnaE1KUlE?oc=5",
-      "fecha": "2026-11-29T14:46:33.000Z",
       "auto": true
     }
   ]
