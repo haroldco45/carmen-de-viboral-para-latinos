@@ -1,7 +1,14 @@
 {
-  "revisado": "2026-12-16T04:58:48.611Z",
-  "actualizado": "2026-12-16T04:58:48.611Z",
+  "revisado": "2026-12-16T15:52:37.207Z",
+  "actualizado": "2026-12-16T15:52:37.207Z",
   "noticias": [
+    {
+      "titulo": "Bomberos controlaron incendio de grandes proporciones en la vereda Mazorcal de El Carmen de Viboral",
+      "medio": "La Prensa Oriente",
+      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVXc2ejhiaVBUU3huRmxObndhUzBnS2w2QmVUZVZkNHJRUnlLMGpmV1FwZzJRRk54XzNzTUwtQmM4QU5rUlVHNngxb1BIYWR2WGxOWnFDb3Q4WVh4NDh0ekxGdVprWTFCWHFTVFNpY3VwVnEwXzlLalZfRkJzSkJZWEx3aEpmNENiZFZsVW9vdlFIdGZSOW9GNk1pWm1VakJwSlNkRHBES2VLSk1QamN3RG9HRzR3QlBhNHJ0cDl1akdqZ01wa0dsRjl3a2U1WkFydGY0a1Q1cnBKSW1GdWU0MEJXeXY?oc=5",
+      "fecha": "2026-12-16T13:22:36.000Z",
+      "auto": true
+    },
     {
       "titulo": "Rionegro recibe la máxima calificación nacional por su atención a las víctimas del conflicto armado",
       "medio": "MiOriente",
@@ -371,6 +378,13 @@
       "medio": "La Prensa Oriente",
       "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWmx2NDRyckcxc004V29sS1BFV1BEZzhoUi16Y1JOWVo1dVAta1l0S0ctSkdDR0U5UFRxMmRocjJyMF91Z2wxNDFxcDRqRXlobjFuQmkwSzhGUFNSRG5ad1FhZ0dzOFQtWXZGeEk2MVJ1QzA5NGRmWHZZSlR1aXlFSlBDRFRKdm9uMG5nTTU0dHpwYnEzeWo5SXZURUNHVWM2M0laZ21WTXFpcy1za0ZHZFJtSW9Ec1pBVjJBMkJlLTNOM3NiV0FKSDg0SlhHY2p6?oc=5",
       "fecha": "2026-12-10T16:52:16.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Colombia: El Carmen de Viboral enfrenta un déficit hídrico de al menos 20 litros por segundo",
+      "medio": "Prensa Mercosur",
+      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYUVjaHFnTi1razVEZWdSLWxSMHBlMXptSlItWWhKeUdER3EzZlJIcDhRYnJBSFdNbWRzSGRhRDhESk4yRkZDazJkU1U1bElHZVFpbWdUa3k3NEtMNzRoV0RBNGxjdV9Qa1ItY29wcERQLUxkUER6Z3BuT2lVNmltakQ3THFaYlFhaFd3VEtKRmRQQTl1d2VTS3lLRUlIeHR4Rm11cUcxbWhHMThpc0Q1cERjMjdBaG5RSk5wRzJMZjBoSWM0cDlFTWF3?oc=5",
+      "fecha": "2026-12-10T13:07:30.000Z",
       "auto": true
     },
     {
@@ -1004,6 +1018,13 @@
       "auto": true
     },
     {
+      "titulo": "Rionegro fortaleció la participación ciudadana en el manejo responsable de los residuos",
+      "medio": "La Prensa Oriente",
+      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdGl2aVhNSjJDU0NzcmRwWnRydThMc0JrWGFSd2t6UWkwU1dmUmlfU09BZE1VUzktREZqVnpUa3o0ZDFucVcwUWdYUnNVYVZndHp5R0hIaEJYa3M4NTQ5dWFkemJWaHI1RXBIQVJFOGxfelpZekdTU2daYjdvSzM4VFA2UjJLQmFka29hYTc1LXNtYkpaajJFSUhiMjJpUk9TUTExOUtRTHlDRDJBYXRweTZEM2p0S2JoMFQ5TDMtYlptTXdvc1REVA?oc=5",
+      "fecha": "2026-12-03T13:42:57.000Z",
+      "auto": true
+    },
+    {
       "titulo": "Cuatro obras viales proyectadas para Rionegro hacen parte de un paquete de $160.000 millones para el Oriente antioqueño",
       "medio": "Primero Oriente",
       "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeG9JclhTWTlGMHdBS2pDUnVZNEJwQU9FcWhsampwRUllX1ZsY2JqTUZHV2JQMmhPcG5DNzc1S2hGelgzNUNibXZtX3VxbnFseWZTazhYeklTc0RDVmpJR2pyZlVwYnZmRnlCdHI2MUNEMWo3SG5qZmtzREhLVXI4clNsTFQ1Mi1rbVYtcWVTdDJ6VE14Q1Vpc1BzT2E2LTVWb2RTV2NycHByWkZGZ1Y0MS1CNEYyZU1RMG5NN1Utekp3MmlVSThlRkpfS2VBSmtvb3NsRnotLWdVY2hZYzZJ?oc=5",
@@ -1029,27 +1050,6 @@
       "medio": "MiOriente",
       "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYWdINS1iSGt3N3JaVllhX0VoVklKcklTaVYyOUFuNmQtQzBHTS1lVVlmR3Z1b3ByNHU1X0N1TGh1aHpKWWZRS1F6UkQ5OHZFMzBMczRoYXl1SFVSWXZxdTJVWmpxZXJxZm5QMDVpVF9DN2FhRkpYYmJLaFo5STNYVE9nRlZpZTU1cFE?oc=5",
       "fecha": "2026-12-02T21:43:46.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Proponen inversión histórica de $4,7 billones para ampliación del aeropuerto de Rionegro",
-      "medio": "MiOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5lbUZrWUozaTdjLUR0QTJaZm0tY3N1V25kU3JjUzhBZTBZRkFTZ05GVnVKejk1ZTJXMmZSUmpNR1RBS0VBaDdLemU3RE82MzJvSXAtNmFvR2VVc3ZjajRIVXZOQ2l4ckQ5QWY3Vmx2QlNTaVdsTVFRbGlsdw?oc=5",
-      "fecha": "2026-12-02T20:08:48.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Gobierno anuncia inversión de $160.000 millones para destrabar ocho obras viales en el Oriente Antioqueño.",
-      "medio": "DiariOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12ZWxxTzJhcG5KaWp1ZV9GaE0zZktqeVJqNmpQSC1SRV9VZDFxMktJcmZqMHRlYmx3eWNKQ1RrTzhTbG9seS1meXRqcE90ZUtVUWFuM2Z4ZDJPclE3a1E1QjZLYTFqSENjNTlrdGJYcWM?oc=5",
-      "fecha": "2026-12-02T18:43:12.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Destraban ocho obras viales clave en el Oriente antioqueño: Gobierno De la Espriella anuncia inversión de $160.000 millones",
-      "medio": "El Tiempo",
-      "enlace": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQQnpibzZMZ2FYVk1nQjN5c2l1T0xLbXo1eTJhNk9HY01VaHJmc3I5ZkpQaExmeE9STTJPSVZVRjB3SmhLQktSOTBLNkhCWXBTLUVmWTlpWENUa2RCZGJRWGdXeTFqODlmTHNzM2hpbjZJMi02MHdSb0RtZVZYZXliNnpuQXBaNnBLUk12ZEdCcGhKUEtiMEIxRGRkVGZEUW5FZEpfalhid1A2UzByb0FkeElrTkNOV1ozM3h2R2VWZDJ2emhRMHBsWGUxQWdsTHNFbHpmS184czZiM1dPRlhOeE5kUUZLQmcyOGExd2NncVdqcmYxN1BCV2tXVnIwdFRReGdSS0VoRdIBhwJBVV95cUxQQnpibzZMZ2FYVk1nQjN5c2l1T0xLbXo1eTJhNk9HY01VaHJmc3I5ZkpQaExmeE9STTJPSVZVRjB3SmhLQktSOTBLNkhCWXBTLUVmWTlpWENUa2RCZGJRWGdXeTFqODlmTHNzM2hpbjZJMi02MHdSb0RtZVZYZXliNnpuQXBaNnBLUk12ZEdCcGhKUEtiMEIxRGRkVGZEUW5FZEpfalhid1A2UzByb0FkeElrTkNOV1ozM3h2R2VWZDJ2emhRMHBsWGUxQWdsTHNFbHpmS184czZiM1dPRlhOeE5kUUZLQmcyOGExd2NncVdqcmYxN1BCV2tXVnIwdFRReGdSS0VoRQ?oc=5",
-      "fecha": "2026-12-02T17:30:34.000Z",
       "auto": true
     }
   ]
