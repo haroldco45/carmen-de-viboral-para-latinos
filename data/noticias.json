@@ -1,6 +1,6 @@
 {
-  "revisado": "2026-12-16T15:52:37.207Z",
-  "actualizado": "2026-12-16T15:52:37.207Z",
+  "revisado": "2026-12-16T22:58:00.815Z",
+  "actualizado": "2026-12-16T22:58:00.815Z",
   "noticias": [
     {
       "titulo": "Bomberos controlaron incendio de grandes proporciones en la vereda Mazorcal de El Carmen de Viboral",
@@ -70,6 +70,13 @@
       "medio": "MiOriente",
       "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQzFkUjMtVnB4b3c3eG55ZTdtTzgxWTloY1JKTmNkaXBjM0x1WmxFWEFvdmRYTjJUaDhqd2hlRTlMZXVLeUROX0NibjVFc1hMbXlJTzd4VUotS3ZWUkxlMUdidDRTYzh1b1dhbjY5Y0JsNVdIRzNKQ1dVc19QTmpNdDlIUHhkaVk0dTZn?oc=5",
       "fecha": "2026-12-14T21:38:17.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "La cerámica carmelitana llegará al Museo del Zócalo de Guatapé",
+      "medio": "La Prensa Oriente",
+      "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVWIzd0w2aVRMd1N5bDdoeXR0aU8xaTQ5UW8wbGR1bTVjNDhrTDYzUVhMblNoNFVaMG9aVlN6eW5qZ2d6cmk5dU9nSHVtQXlMdmlaQnBSMUxYNnQta0xuTmQwZlJjUTVoeHM5WDZFRV9ZTld6X0V6MzN3Tl9DUjI0T1QtaThqSDg2QXFkeVI1SVhld1N6bDBIcWJJemdGYlB1VGRPOFhHaw?oc=5",
+      "fecha": "2026-12-14T18:12:54.000Z",
       "auto": true
     },
     {
@@ -570,6 +577,13 @@
       "auto": true
     },
     {
+      "titulo": "Asesinaron a una mujer en plena noche de velitas en El Carmen de Viboral",
+      "medio": "Minuto30",
+      "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOREo3M1lxWTJKdHlOb1dBV1VNTGpjQnZhWXZ4c1dXTzdQeFRCbWRMOGgya0tOUkRvTlFMbWFGcGRNVHRzRUNMa0xYYmliY3JJUE9kbG84X0cwVGZYeVJpQk9FeDg1WElqeGFjeXd6bnJPT05UY3ltX1B1d05jbTh2eUVCUXBHQ1NZeGJZeGMzYzRHZmpfbUdWcUFtaS1sQUM5NVhoMGEwUHNEZw?oc=5",
+      "fecha": "2026-12-08T16:48:51.000Z",
+      "auto": true
+    },
+    {
       "titulo": "[Última hora] Una mujer fue ultimada con arma de fuego en zona urbana de El Carmen de Viboral",
       "medio": "Primero Oriente",
       "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ1hvMkszQS1Rd2xKRFdNZ0ZHUGNCTE1wNmlSZmtwRFBKc095WnozQlhUNWFWTmtRYXJneHhQc1ZfeFk1MEJIRWNIMEV5cXVKT2lZcFdheEJnNlhNTHUxR000bUNfNDh5NFNDcURSc1dzdjhwMFhNNjRpUVhxNFJ3M05PLVJvdEJtYTl1a21RMi1Kd0I4YnpLZmFubVdZWlhGSUVNSk0tWnZuenJVOWZFRGR4M2NNVWQ3dTZj?oc=5",
@@ -1036,20 +1050,6 @@
       "medio": "DiariOriente",
       "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5mbWlLRmRjN0pZOVczWGNRTERVeHZIVm5ud0dudUVMckNNbUtaa3YwWk5WTm93YkkwdXFUMmRvY1luTHkyOXZ0NHpJTnJxVEdzb0tkVi1VWU5nTVg5ei03SllzUVpldXFQYmtVWm0yUEJqb1NwRmRURDR3Sk9hdw?oc=5",
       "fecha": "2026-12-03T00:23:13.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Así comenzó la Navidad 2026 en Rionegro: luces, espectáculo y miles de asistentes",
-      "medio": "MiOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZzNNdWVxTWxKNVBLX3Q4QXlvSXdzYWs2OWpHaEtJY0NQUy1QWVR5eWVOdWhfS2FDQjM1MEd2Q3IyOEVhRFdlemg2WkNPTFplVHlIeWxjaWZENURjc3RDSldmaHhxUm5oci1pRGlENDlHSUpjNlVCNlZzYkVBR3hMMEktNnJZUQ?oc=5",
-      "fecha": "2026-12-02T23:50:37.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Autoridades investigan tres muertes ocurridas el fin de semana en La Ceja",
-      "medio": "MiOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYWdINS1iSGt3N3JaVllhX0VoVklKcklTaVYyOUFuNmQtQzBHTS1lVVlmR3Z1b3ByNHU1X0N1TGh1aHpKWWZRS1F6UkQ5OHZFMzBMczRoYXl1SFVSWXZxdTJVWmpxZXJxZm5QMDVpVF9DN2FhRkpYYmJLaFo5STNYVE9nRlZpZTU1cFE?oc=5",
-      "fecha": "2026-12-02T21:43:46.000Z",
       "auto": true
     }
   ]
