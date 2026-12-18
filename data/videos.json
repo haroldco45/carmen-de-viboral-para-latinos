@@ -1,15 +1,6 @@
 {
-  "revisado": "2026-12-18T05:48:22.927Z",
+  "revisado": "2026-12-18T12:21:13.083Z",
   "videos": [
-    {
-      "id": "eChMoen7dtY",
-      "titulo": "El Carmen de Viboral, tierra de la cerámica",
-      "canal": "Viaja por Colombia",
-      "hace": "hace 6 a",
-      "duracion": "4:40",
-      "tema": "El Carmen de Viboral",
-      "visto": "2026-12-18T05:48:19.115Z"
-    },
     {
       "id": "e1iGQxGj87k",
       "titulo": "EL PUEBLO DE LOS PLATOS Y CERÁMICAS EN LA CALLE - Carmen de Viboral",
@@ -17,7 +8,16 @@
       "hace": "hace 4 m",
       "duracion": "28:36",
       "tema": "El Carmen de Viboral",
-      "visto": "2026-12-18T05:48:19.115Z"
+      "visto": "2026-12-18T12:21:07.731Z"
+    },
+    {
+      "id": "eChMoen7dtY",
+      "titulo": "El Carmen de Viboral, tierra de la cerámica",
+      "canal": "Viaja por Colombia",
+      "hace": "hace 6 a",
+      "duracion": "4:40",
+      "tema": "El Carmen de Viboral",
+      "visto": "2026-12-18T12:21:07.731Z"
     },
     {
       "id": "fBXexupMuL4",
@@ -26,16 +26,7 @@
       "hace": "hace 10 m",
       "duracion": "5:39",
       "tema": "El Carmen de Viboral",
-      "visto": "2026-12-18T05:48:19.115Z"
-    },
-    {
-      "id": "D7kEv7wMn0U",
-      "titulo": "El Carmen de Viboral",
-      "canal": "DronPaisajesyHorizontes",
-      "hace": "hace 1 a",
-      "duracion": "7:28",
-      "tema": "El Carmen de Viboral",
-      "visto": "2026-12-18T05:48:19.115Z"
+      "visto": "2026-12-18T12:21:07.731Z"
     },
     {
       "id": "F54GazOOgA8",
@@ -44,7 +35,16 @@
       "hace": "hace 4 a",
       "duracion": "10:37",
       "tema": "El Carmen de Viboral",
-      "visto": "2026-12-18T05:48:19.115Z"
+      "visto": "2026-12-18T12:21:07.731Z"
+    },
+    {
+      "id": "AeYWCn4K-YQ",
+      "titulo": "Asesinan a una mujer en El Carmen de Viboral",
+      "canal": "Noticias Telemedellín",
+      "hace": "hace 4 días",
+      "duracion": "1:37",
+      "tema": "El Carmen de Viboral",
+      "visto": "2026-12-18T12:21:07.731Z"
     },
     {
       "id": "Kprk4w-fj78",
@@ -53,7 +53,7 @@
       "hace": "hace 7 m",
       "duracion": "19:19",
       "tema": "El Carmen de Viboral",
-      "visto": "2026-12-18T05:48:19.115Z"
+      "visto": "2026-12-18T12:21:07.731Z"
     },
     {
       "id": "lGpl7ekEOM8",
@@ -62,7 +62,7 @@
       "hace": "hace 1 m",
       "duracion": "16:35",
       "tema": "El Carmen de Viboral",
-      "visto": "2026-12-18T05:48:19.115Z"
+      "visto": "2026-12-18T12:21:07.731Z"
     },
     {
       "id": "GxIUpilceWI",
@@ -71,7 +71,7 @@
       "hace": "hace 2 m",
       "duracion": "1:36",
       "tema": "cerámica El Carmen de Viboral",
-      "visto": "2026-12-18T05:48:19.782Z"
+      "visto": "2026-12-18T12:21:08.674Z"
     },
     {
       "id": "wmo7Ifneh14",
@@ -80,16 +80,7 @@
       "hace": "hace 8 a",
       "duracion": "1:01",
       "tema": "cerámica El Carmen de Viboral",
-      "visto": "2026-12-18T05:48:19.782Z"
-    },
-    {
-      "id": "z_sk10wU8gY",
-      "titulo": "Proceso cerámica en El Carmen de Viboral",
-      "canal": "Safari Televisión",
-      "hace": "hace 1 a",
-      "duracion": "31:14",
-      "tema": "cerámica El Carmen de Viboral",
-      "visto": "2026-12-18T05:48:19.782Z"
+      "visto": "2026-12-18T12:21:08.674Z"
     },
     {
       "id": "4uKUk2UL2kU",
@@ -98,7 +89,16 @@
       "hace": "hace 3 m",
       "duracion": "7:36",
       "tema": "cerámica El Carmen de Viboral",
-      "visto": "2026-12-18T05:48:19.782Z"
+      "visto": "2026-12-18T12:21:08.674Z"
+    },
+    {
+      "id": "z_sk10wU8gY",
+      "titulo": "Proceso cerámica en El Carmen de Viboral",
+      "canal": "Safari Televisión",
+      "hace": "hace 1 a",
+      "duracion": "31:14",
+      "tema": "cerámica El Carmen de Viboral",
+      "visto": "2026-12-18T12:21:08.674Z"
     },
     {
       "id": "tXe8LbJRyB0",
@@ -107,7 +107,16 @@
       "hace": "hace 2 m",
       "duracion": "17:42",
       "tema": "cerámica El Carmen de Viboral",
-      "visto": "2026-12-18T05:48:19.782Z"
+      "visto": "2026-12-18T12:21:08.674Z"
+    },
+    {
+      "id": "0B_CxBKPh5g",
+      "titulo": "La Cerámica en el Carmen de Viboral: Una Historia de Artesanos",
+      "canal": "Vanessa Callejas Balbín",
+      "hace": "hace 2 a",
+      "duracion": "18:01",
+      "tema": "cerámica El Carmen de Viboral",
+      "visto": "2026-12-18T12:21:08.674Z"
     },
     {
       "id": "Lp1rwNpUa1o",
@@ -116,7 +125,7 @@
       "hace": "Transmitido hace 12 días",
       "duracion": "1:44:20",
       "tema": "Fiestas de la Loza El Carmen de Viboral",
-      "visto": "2026-12-18T05:48:20.348Z"
+      "visto": "2026-12-18T12:21:09.434Z"
     },
     {
       "id": "xC8ToQgtrbM",
@@ -125,7 +134,7 @@
       "hace": "hace 12 días",
       "duracion": "1:21",
       "tema": "Fiestas de la Loza El Carmen de Viboral",
-      "visto": "2026-12-18T05:48:20.348Z"
+      "visto": "2026-12-18T12:21:09.434Z"
     },
     {
       "id": "J1pSUPnVpNI",
@@ -134,7 +143,7 @@
       "hace": "hace 4 a",
       "duracion": "0:58",
       "tema": "Fiestas de la Loza El Carmen de Viboral",
-      "visto": "2026-12-18T05:48:20.348Z"
+      "visto": "2026-12-18T12:21:09.434Z"
     },
     {
       "id": "9Ddqr95am08",
@@ -143,7 +152,7 @@
       "hace": "hace 9 a",
       "duracion": "7:14",
       "tema": "Fiestas de la Loza El Carmen de Viboral",
-      "visto": "2026-12-18T05:48:20.348Z"
+      "visto": "2026-12-18T12:21:09.434Z"
     },
     {
       "id": "_nR3EvnO0QQ",
@@ -152,7 +161,16 @@
       "hace": "hace 9 a",
       "duracion": "1:08",
       "tema": "Fiestas de la Loza El Carmen de Viboral",
-      "visto": "2026-12-18T05:48:20.348Z"
+      "visto": "2026-12-18T12:21:09.434Z"
+    },
+    {
+      "id": "KBUDGF5OBCM",
+      "titulo": "LAS FIESTAS DE LA LOZA-FREDY BEDOLLA-4K",
+      "canal": "Fredy Bedoya y su Música Parrandera",
+      "hace": "hace 2 a",
+      "duracion": "3:04",
+      "tema": "Fiestas de la Loza El Carmen de Viboral",
+      "visto": "2026-12-18T12:21:09.434Z"
     },
     {
       "id": "hQB572wBhCQ",
@@ -161,25 +179,16 @@
       "hace": "hace 11 a",
       "duracion": "9:15",
       "tema": "Fiestas de la Loza El Carmen de Viboral",
-      "visto": "2026-12-18T05:48:20.348Z"
+      "visto": "2026-12-18T12:21:09.434Z"
     },
     {
-      "id": "zxFXh2fdgyQ",
-      "titulo": "Especial Fiestas de la Loza 10 dic",
-      "canal": "Administración Municipal El Carmen de Viboral ",
+      "id": "DDcn5D0BF8A",
+      "titulo": "Fiestas de la loza el carmen de viboral #1",
+      "canal": "Julian Gonzales",
       "hace": "hace 9 a",
-      "duracion": "5:54",
+      "duracion": "0:41",
       "tema": "Fiestas de la Loza El Carmen de Viboral",
-      "visto": "2026-12-18T05:48:20.348Z"
-    },
-    {
-      "id": "r4haBPnoX_8",
-      "titulo": "Fiestas de la Loza El Carmen de Viboral, Néstor Martínez Jiménez",
-      "canal": "DM Medios (DmProducciones)",
-      "hace": "hace 12 a",
-      "duracion": "5:20",
-      "tema": "Fiestas de la Loza El Carmen de Viboral",
-      "visto": "2026-12-18T05:48:20.348Z"
+      "visto": "2026-12-18T12:21:09.434Z"
     },
     {
       "id": "A7rohEIk4vc",
@@ -188,7 +197,7 @@
       "hace": "hace 2 a",
       "duracion": "9:40",
       "tema": "río Melcocho",
-      "visto": "2026-12-18T05:48:20.971Z"
+      "visto": "2026-12-18T12:21:10.610Z"
     },
     {
       "id": "TBWaqKlQx4g",
@@ -197,25 +206,16 @@
       "hace": "hace 4 a",
       "duracion": "18:47",
       "tema": "río Melcocho",
-      "visto": "2026-12-18T05:48:20.971Z"
+      "visto": "2026-12-18T12:21:10.610Z"
     },
     {
-      "id": "xRzJ6DsGyzk",
-      "titulo": "Instrucciones de cómo llegar al paradisíaco río Melcocho el más cristalino Hostal Puente Amarillo",
-      "canal": "Montañero Andariego",
-      "hace": "hace 2 a",
-      "duracion": "3:01",
+      "id": "oQSfhoqoev0",
+      "titulo": "El RÍO más CRISTALINO de SUDAMERICA existe en COLOMBIA y parece irreal - Rio MELCOCHO",
+      "canal": "Tequesuca Travels",
+      "hace": "hace 5 m",
+      "duracion": "24:53",
       "tema": "río Melcocho",
-      "visto": "2026-12-18T05:48:20.971Z"
-    },
-    {
-      "id": "xPGHD3GeuKM",
-      "titulo": "💧🏞️¿Vale la Pena el rio melcocho? senderismo Exigente, Calor y Aguas Cristalinas en el Puente Azul",
-      "canal": "ALMAS VIAJERAS GMZ  ",
-      "hace": "hace 1 a",
-      "duracion": "42:56",
-      "tema": "río Melcocho",
-      "visto": "2026-12-18T05:48:20.971Z"
+      "visto": "2026-12-18T12:21:10.610Z"
     }
   ]
 }
