@@ -1,7 +1,21 @@
 {
-  "revisado": "2026-12-18T17:50:12.909Z",
-  "actualizado": "2026-12-18T17:50:12.909Z",
+  "revisado": "2026-12-18T21:46:18.638Z",
+  "actualizado": "2026-12-18T21:46:18.638Z",
   "noticias": [
+    {
+      "titulo": "Clínica Somer: el nodo de alta complejidad que posiciona a Rionegro en el mapa médico de Colombia",
+      "medio": "La Prensa Oriente",
+      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZkcxaVozbXM5bWdkSVJGMVgzM1VFVXVrSjBiVnFBRFdqbUt5YjA4MmJoa2N6a2duYlJEdDFzbVlUS2JSZVozOHBkZmlsQ2d2bDB5OGoyX3FXcW5TbktBYWFJd3daMTV4SFNWcGZpRksxQ0hiYllIS3Rmc2VSRm5pNFUtY0lEN2FJODJYdkc5LUk2aFkydnRBR1NYR045UzZSN3hMNFVhSl91T3N5ZFA1NXQycVhmM241V1JDZERBeThRWko5VTBVWUZ1VHJISmwwUDQ2RmdB?oc=5",
+      "fecha": "2026-12-18T18:28:18.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Lista excavación del túnel Seminario 2: así va megaproyecto de doble calzada entre Medellín y Rionegro",
+      "medio": "Valora Analitik",
+      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNFFwZy1YTVRNY3M4Z1pTdkpmRHpINjJ4WEpLTFY1VHkxM05Ma2NpdTBJbXJ0OHh6aDhGNEJhQ1RiTjU0WTdSQUVrMGFOZnlsR2FIMnpUWktSWmtIMVBIWUxGMTVLcGRMOVNuLUN1YWxCQTRWRXFBc2w5eFZMVVA4eC0tRzlUanY1elZZbUhtV0dlUFd0bEVMZ3I4c0c2TVh2VkduV3F0NFNoU0Z4QXFXYXdPSlQ3V0ZNa1BCZ01DY9IBxAFBVV95cUxPYmQ4WnB4TngtWG5xNm04Z19BSm5CYmpGVk5Rdk9paGt5MW1OaV9makl1RVBfV2wwelZ0N2VZQU44NS1wQTRCek9PYkdxcWpYeG1JbGF2Tl8yYjkzLWFxZ2hST0dLdURPZ2RwTDVNRnNGc3dfUzIxM0EzckxXUUg1RDRob1RtS1VDb1BfZ2YtRVlHcXZzZHoyazZuc2dlTlFoNEdJbjd2MjJtMks1WDA5Z2RKWW9ocTVhRS05OWtsWmJSOWQw?oc=5",
+      "fecha": "2026-12-18T15:30:00.000Z",
+      "auto": true
+    },
     {
       "titulo": "El Carmen de Viboral exhibe un pesebre bíblico que recrea la huida de María y José hacia Egipto",
       "medio": "DiariOriente",
@@ -1036,20 +1050,6 @@
       "medio": "Entre Ceja y Ceja",
       "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUlRfaTNhYU9ibFhDcmhGelZEeS1lTDNRLXY5WDh5akc3UlZfTVNWekpwQ3F2OS14cHlfWWF6RXZYQXJ2b0ZxeXRYVHVkeC12UGtfcS1EWDhHQUxSbGVVWFNwczN2bk95N1JBX01HUjkxVjRXRjRuUm9pV21XSDkzZEZlZVFpOWJmeGRSMWxyanlQaWR2VkNCQnpqVjV2SmN4c2stV2FZaEZ2MlRhdjdqbUJEaC1vZGFkaEZZUWZsQzNKSE9YV3hEQWw5ZzMxZFZxUDFpUjdvUWJGUFBKLXUw?oc=5",
       "fecha": "2026-12-03T21:45:02.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Empanada Fest: más de 53 000 empanadas vendidas en La Ceja",
-      "medio": "MiOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3ai02OE9BbktkS29DNHFTeDJLbUJGc1VMaUxGNXdMb0REc1dvSE5lVXRMNXVHVDRVNUpSd2h2YjcySWNHeWVrMFk4TTlpWHlENnZDZXpKQnMzdHZ3bUJmeTVZZmQ0MnRaN1M3NnJUNDU1SmMtOEdmVDB3TFVSQQ?oc=5",
-      "fecha": "2026-12-03T19:53:35.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "¿Qué está pasando con el agua en El Carmen de Viboral? Cortes de hasta 24 horas por caída del 83 % en las lluvias",
-      "medio": "El Colombiano",
-      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdUZ0ZUIwX3ZPYkhuQ1ptOFJfcHMyQlYtRElxSFY0WER3YXRoTkdmUTFOdDlId3NZbG9SN0lzaGJ3anUyOU5XNGYxTm9oREFsN2lfY2JFdDVReU1DTTNHZTktZTZCb1J4eGNNVE9YbWFtSVdRRF9SX3cxdW9NNmZEZy1lVXVrZnJROE5NenBUR1JjYmRwLVNudGhUWXM3X2N3Z3c?oc=5",
-      "fecha": "2026-12-03T19:37:18.000Z",
       "auto": true
     }
   ]
