@@ -1,7 +1,14 @@
 {
-  "revisado": "2026-12-18T21:46:18.638Z",
-  "actualizado": "2026-12-18T21:46:18.638Z",
+  "revisado": "2026-12-19T01:06:13.619Z",
+  "actualizado": "2026-12-19T01:06:13.619Z",
   "noticias": [
+    {
+      "titulo": "Hugo Jiménez Cuervo, Alcalde de El Carmen de Viboral, fue elegido para la directiva de las ciudades intermedias",
+      "medio": "Orientese co",
+      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUWNmVEF2VWkyN2dnaUduZnllTVUwMUtETkt5ZEtncGVua19vWGRaRVh5alV3WlRzU0xkQ3Q5MDZWR29CbTFmUzFyNUREWjZsTnFyVFJTcTZDekotZkFfZ2pNSkgwMzctb19GQ3pOWjZQN1Fxc05Jam0tOTRTZVhZQ2g4YTUxOWxtbnNxSDFKSHFsQXdnQ1lTVVlYZk9KdzlxbmhnLWFzTEVTdi1mZWU3a29fNVc2Y29xRnRfVXlMS1B3Z0ZMLVMyVEtwaw?oc=5",
+      "fecha": "2026-12-18T23:20:59.000Z",
+      "auto": true
+    },
     {
       "titulo": "Clínica Somer: el nodo de alta complejidad que posiciona a Rionegro en el mapa médico de Colombia",
       "medio": "La Prensa Oriente",
@@ -927,6 +934,13 @@
       "auto": true
     },
     {
+      "titulo": "El Carmen de Viboral prepara cinco días de música y tradició",
+      "medio": "Diario del Sur",
+      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZU53aUtpWll4Y2F0V280c2dvNUFvMXFHOThJYmszNndkX2FjOG42RnNCb0MzTXVzSW96c2NLQ085RHZDSG1nYlpYVDZsNHI4UjBjdk4zZlY5Z3Z4M3BWQ25JRERQVEhJUkYzMmNUeElWZU8yRjd4THkyVWZVNm5Cd0htc3F0Y3ZhSm00a1o2X2dBR1kxTUxLM0tKQUpvS3dWMW9fbzN1bkpnTmFEaUpVVzlfclRhNzVsZndUbzZBbHJMeEtZRlpj?oc=5",
+      "fecha": "2026-12-04T21:54:33.000Z",
+      "auto": true
+    },
+    {
       "titulo": "El Carmen de Viboral prepara cinco días de música y tradición en las Fiestas de la Loza",
       "medio": "HSB Noticias",
       "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSkxUbjNXZ3dGUC1GLWJEWkNZdXNoc1c0b21UbTgwcGo0RGNxSGZRTENfd255M1g3WFBzdjdWY3ZuY2h1cW9BbEVwRXRMaWJpRHFVeGt3MjhXVDNRN0pmNW1LRjctS3lLUUdwTVlHUjg3X0I5Xzh1UTVFU0lKQUlLbGwxYVhxa1FwRVZWWEcwdm82VWU1cF9zOEp4bWdjUVFka2FUdWpIbG55eWRiUE9GTmhNbmRaTmpGM0JZWQ?oc=5",
@@ -1036,20 +1050,6 @@
       "medio": "La Prensa Oriente",
       "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYVdMbE9UY19iYmpGUzFjb2Fvc3VKclo0dHlodUJqLUc1d3cwYURZRktnbFZkME5JTzBER1pYd0F6NTNlaGcxaE5oTlU2WEpxalpwYW9qa0FLUmRqXy1aSXp0MVY0NVk2NVY4X3RpYllWU18wNjVkelpuYTRnNHQtaENWek0xOXB4LUFmTXJXTC04WjJKeUhzTnBHMVF6MWE5WjhySkhVQjRjTGp3UXZHdFFtRGFscXVWWW5xU1BXMDRVNlZVekNVa2M2TWlrb1R2QWlhWWxTVmFQWV9ERnZxZ09rUWp3QmRR?oc=5",
       "fecha": "2026-12-03T22:12:38.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "¿Qué está pasando con el agua en El Carmen de Viboral? Cortes de hasta 24 horas por caída del 83 % en las lluvias | El Colombiano",
-      "medio": "El Colombiano",
-      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdUZ0ZUIwX3ZPYkhuQ1ptOFJfcHMyQlYtRElxSFY0WER3YXRoTkdmUTFOdDlId3NZbG9SN0lzaGJ3anUyOU5XNGYxTm9oREFsN2lfY2JFdDVReU1DTTNHZTktZTZCb1J4eGNNVE9YbWFtSVdRRF9SX3cxdW9NNmZEZy1lVXVrZnJROE5NenBUR1JjYmRwLVNudGhUWXM3X2N3Z3fSAacBQVVfeXFMTlpZR2Z2VzFuajRXaUxqc0tNTTJEUDBtV3V3aC05WkdDdXczb3FWNXQyQ0RvdFMwZlJvaFg3TnAwS1JKRWxSOHZKSVJwV0xKZzFqUUxaQV9va1dGbUwyZTRjTUxralFSTnpJdk1jSW9KV1dsNTFpVjMzLUloVF9SQ3JVbjBDOWhjWGFWamVaeGpjeHI1dTd6enM1TDhFWTdkMElINTNVQ3c?oc=5",
-      "fecha": "2026-12-03T21:57:11.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "El Teatro Municipal de El Carmen de Viboral comienza a convertirse en realidad tras años de espera",
-      "medio": "Entre Ceja y Ceja",
-      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUlRfaTNhYU9ibFhDcmhGelZEeS1lTDNRLXY5WDh5akc3UlZfTVNWekpwQ3F2OS14cHlfWWF6RXZYQXJ2b0ZxeXRYVHVkeC12UGtfcS1EWDhHQUxSbGVVWFNwczN2bk95N1JBX01HUjkxVjRXRjRuUm9pV21XSDkzZEZlZVFpOWJmeGRSMWxyanlQaWR2VkNCQnpqVjV2SmN4c2stV2FZaEZ2MlRhdjdqbUJEaC1vZGFkaEZZUWZsQzNKSE9YV3hEQWw5ZzMxZFZxUDFpUjdvUWJGUFBKLXUw?oc=5",
-      "fecha": "2026-12-03T21:45:02.000Z",
       "auto": true
     }
   ]
