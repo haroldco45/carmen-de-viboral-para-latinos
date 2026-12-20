@@ -1,7 +1,14 @@
 {
-  "revisado": "2026-12-20T08:39:46.759Z",
-  "actualizado": "2026-12-20T08:39:46.759Z",
+  "revisado": "2026-12-20T15:09:48.747Z",
+  "actualizado": "2026-12-20T15:09:48.747Z",
   "noticias": [
+    {
+      "titulo": "Dos homicidios sacuden al Oriente antioqueño: un adolescente y un hombre fueron asesinados en Rionegro y Marinilla",
+      "medio": "Alerta",
+      "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa0JFT3ZrN3BrZWdQanZhbjM1N1NiT2RXQUNoRVEyc2N5N1d4ZGJWc3ZLUHRIQy0zTERYWElGZUVSMl9NOHBfOUZ3cng3UHIzQjVYbk1Jd005RDNUZWctbFJ5UVNxTTRxTHZYMnVYUGZHMkU5bWZXUjVMOHRsZnZpbWc5RWE0blk4SEJ0T1NsZmMyalQ2TXlDbGlmSXY5NThW0gGgAUFVX3lxTE9MdFY1YktUMFBuWi14ZExjUW1OR3c3VTllM0VoRTBmVzdXMzF5UFJzR1NuREJVR1ZvR0JFQVY4LUx2cmV3WDJkWkxQLUVtWVdxUmFDQ2tMSi0yTlBXTDhXbnQ5dkpDVXF2RVJZb2pFVTR4LXBpSkNMSjU3ZUJha3Y4cFFqd2tZdUUwc3BEVmJhdHVWZ3RtbU9UY1NLY0gtMEo?oc=5",
+      "fecha": "2026-12-20T13:55:05.000Z",
+      "auto": true
+    },
     {
       "titulo": "EPM tendrá horarios especiales en sus oficinas del Oriente antioqueño el 24 y 31 de diciembre",
       "medio": "MiOriente",
@@ -1043,13 +1050,6 @@
       "medio": "DiariOriente",
       "enlace": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FZ3hLMXFNa0VKUFhFaW5jOUNBcGpTNVZtTHJhM0JrQnVRampJU2xISDlYeDBiRW9UZEFNTFZKMkUxMzZEUDhqR3NtOS1RU3VORnJsS1lsbzYxUmdkQ0NBMw?oc=5",
       "fecha": "2026-12-04T00:14:21.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Nace la corporación ProMarinilla con la mira puesta en Marinilla 2050",
-      "medio": "MiOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1URUtKOW1iWXZIdHlIX0hMcVctQ0ppblExMW5hYkFyNkoyZTZmM1p2T2o2UjhvbEFLel9mY2dsb1NNak83ejR4TTJGXzZjNWFpOG1vSm5DREZzSENVc1NWS21CVW9YbklCTEdrdXpGd29UM1dUMXZ0SDZoano?oc=5",
-      "fecha": "2026-12-03T23:11:47.000Z",
       "auto": true
     }
   ]
