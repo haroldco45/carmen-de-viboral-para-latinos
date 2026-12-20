@@ -1,7 +1,14 @@
 {
-  "revisado": "2026-12-20T15:09:48.747Z",
-  "actualizado": "2026-12-20T15:09:48.747Z",
+  "revisado": "2026-12-20T19:30:38.156Z",
+  "actualizado": "2026-12-20T19:30:38.156Z",
   "noticias": [
+    {
+      "titulo": "Tristeza en El Carmen de Viboral por el fallecimiento de la hermana Ana Luiza, una joven religiosa de 23 años",
+      "medio": "DiariOriente",
+      "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPME4yNS03QVJkc1ZINmViUzZValoxUmpqVHFNTm9NVTI4Vm03SWlGUFJ2TmdObXA4YWI3MmtnZmQwV19QT2x6ZEY1VnN6aGpZY0w2SFk1Rm84aUNRbWRWUTBoQUpTWm9WUW8zUTRkQWNiYlJ3MU1CaHdJVlJYdEEyVGc4WU5hM0Nl?oc=5",
+      "fecha": "2026-12-20T15:22:28.000Z",
+      "auto": true
+    },
     {
       "titulo": "Dos homicidios sacuden al Oriente antioqueño: un adolescente y un hombre fueron asesinados en Rionegro y Marinilla",
       "medio": "Alerta",
@@ -140,6 +147,13 @@
       "medio": "MiOriente",
       "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa3JMTHR5Q0lQTUxNUkxqSldZY00zaldFbVpFS0EweE84MEd4cnNyMmlNNVRaREhOYXJNY2ZMQUIyeTZPNmdUbHh3X2ZWY0pYclVURlJxYU5sT2pYSng2bzB0U3BJdm9aVW4xV0lXOEYzMmg2Y1RvNFNIeGpveEthY2JPUERjeFg5VUtJ?oc=5",
       "fecha": "2026-12-14T23:23:32.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Las competencias de los Juegos Departamentales 2026 comenzaron en Rionegro y Envigado",
+      "medio": "La Prensa Oriente",
+      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMzB1cUp2V2EyOURSaVRxeGh4LUVGNTliMkVkWl9ILUtDekdiZFp1YnlncDJTWWU3ZVo2ZmhmX29WYUhLMHV2Z1FlY2tPNXRlUnVSdWg5TXI0ZVlJQ3dXa0h4NWJvUXZfbFdfc0dVdzlXdEdHMnlBLTVrZkdaZWFZR0txMDg0SGdwY1dkWnh6ajZoRjAtRXExb0RxaXVXUlpLN0lCbHg1SVllNVJCTGptY2V6eENHaV9yZEtTZ3NqSFFyZkl5RHU0?oc=5",
+      "fecha": "2026-12-14T23:09:35.000Z",
       "auto": true
     },
     {
@@ -1036,20 +1050,6 @@
       "medio": "Indeportes Antioquia",
       "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbDlDSUs1dUxHSms4bE5jWWdDN2sxeUlCWXJGeWljWnRGall5UUk5X0pTOVZId01ndjdRZVZtQ096ejNCX1lwalRMeXQ1bkJJc3FnLXNhU01sQnlfdXBqSlJZX2Q5YnNmV2oxTGNfaG03R1lpcHRqT1BYZHJHbmcyM2JwTHFqbS1tZkU2SlBxN0w1ZWtMdkxCWnZVQXpOTGRpYU0tVXhRd0x6TjZNU2N6TDI5QnE4T0xvR1pWdEVXaE5HeFZMT3hoa29ySnFOWnNZR0ZwSUlR?oc=5",
       "fecha": "2026-12-04T04:49:26.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Teatro Municipal de El Carmen de Viboral toma forma: la obra supera el 75 % de su cimentación y cerrará el año con más del 20 % de avance",
-      "medio": "MiOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ1RuajVmd1ZvUkg4MEtrcFRGblE3RGVOcUctWDZiOE0zWnJIVFNYbFgwc1QwNDNlZ1JURzdSc0ZQbnRiRGVVWmtoUG5hbnNWWkxyamdZNVFKbnJtN2xRT3BreDdPWWhpYzlEMUlYNVAzcEc5czluTzhYNUpkM0FxeWRFdjhwcUZOWXpQT2dLX1JsQ1VqV183NXNoMA?oc=5",
-      "fecha": "2026-12-04T00:45:11.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Teatro Municipal de El Carmen de Viboral alcanza el 75 % de avance en su etapa de cimentación.",
-      "medio": "DiariOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FZ3hLMXFNa0VKUFhFaW5jOUNBcGpTNVZtTHJhM0JrQnVRampJU2xISDlYeDBiRW9UZEFNTFZKMkUxMzZEUDhqR3NtOS1RU3VORnJsS1lsbzYxUmdkQ0NBMw?oc=5",
-      "fecha": "2026-12-04T00:14:21.000Z",
       "auto": true
     }
   ]
