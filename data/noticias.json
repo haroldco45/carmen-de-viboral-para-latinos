@@ -1,12 +1,26 @@
 {
-  "revisado": "2026-12-23T01:38:05.387Z",
-  "actualizado": "2026-12-23T01:38:05.387Z",
+  "revisado": "2026-12-23T08:34:22.701Z",
+  "actualizado": "2026-12-23T08:34:22.701Z",
   "noticias": [
+    {
+      "titulo": "Buscan a hombre de 29 años reportado como desaparecido en zona rural de Rionegro",
+      "medio": "MiOriente",
+      "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX1dYUkNRQUJEQzdPWUI4N0dibF9Dd19qV0VHU0FYUUtFWGFNdWpaWHZpUjhyX2NKUEw2MlZzZHZNT0lSSTN5Tk1uZjJlRDZhM0Z3YUZwZlJ0YlNMV3pkUnRRa2F2V1hsRXdPMTh6T3lfN0ZEcnJwa095WVB2V3lKNDlDc3U?oc=5",
+      "fecha": "2026-12-23T02:20:13.000Z",
+      "auto": true
+    },
     {
       "titulo": "El Carmen de Viboral recibe dos reconocimientos en los premios de turismo “Antioquia es Mágica”",
       "medio": "DiariOriente",
       "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPejFWekQ2Y21xbDJYUFdFMFlGdEc1TnVDa3dmcDN6X1g2b2g2UDVqd1d6Q2gzaWVxbXBOS2o2alFWVlZfdE51eXpDcHpBR0NsQmlCWEdOUTNJejNpUlVSWTVEcTZmUFdQRWtha3B4ZW5vQTNoOUVrZVRNYmpvM3FqYzZZanVyY3hHcHZhRlJR?oc=5",
       "fecha": "2026-12-22T23:39:36.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "El Carmen de Viboral se lleva dos reconocimientos en los premios Antioquia es Mágica",
+      "medio": "Entre Ceja y Ceja",
+      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZGxid0s2WXMzNGtlWV9xVWF0SnFRS0RsS0ZGX2Y1cXRaMmU1eGZNT1g4cmNYOTZfVWNHaW1VNTlaMWt3Ujl2NEhzYlZsbGE1bjdMQVRsbkZRNk5VOGxNOTdlZUxjbG5PTlVWcnU2ZkJBZ0ozOG1rS0JuRENDYlN4VGxpSDdBdjFLTjFFVXU3TWhpRF9jYUdXaFBuT3J6S3p0QzRPN1RiOGpkbzdUVklKdFNTcXppNFlpNEpyLUdoYXZxbUpfNzcxVmo1T18?oc=5",
+      "fecha": "2026-12-22T23:38:49.000Z",
       "auto": true
     },
     {
@@ -77,6 +91,13 @@
       "medio": "Entre Ceja y Ceja",
       "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWjBnNTJHcG9ORkpVMjQtaHVScmtWM1NrRTVJWjhMSHFJWjljZWE0VXh3WGhWdnJTTk4yYVdHNXp1ekNrdXMxVlFMYV9lc3ljR3dFa2tXZXNYY3lvM0FEWm1lcVRtRGpLVmQxLVJpRzg5QzdHNlR2amhNd2tGaDY0QlpyMDBVYUloUkhBdWthYTFpeG9WbU1uRzdjOUhuSkNtTWpZLVpvckxDdk5xdlU5WGVPbDlMR2ZiUC1QTzZrckwzWjZWMFE?oc=5",
       "fecha": "2026-12-21T20:15:42.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Menos vehículos y más alternativas: Rionegro se prepara para una nueva jornada pedagógica",
+      "medio": "La Prensa Oriente",
+      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdThfMjJhRG1OZlVwZ0JTcWU0NlVMVUZwSHZNNlh2U3R4SDVQRzEzVkNIMi1kUjJOc0M4NExHRFhuOHdTU2huczNJX2dLX2tLcnJia05fVVF4MzdmNWFJeFhvb3ZHVmR3YXktMmh2ZGdGNVg4bk5nVERUdlUtcVhPXzVpM0ZpeDJZZDl3UGhRMTU3Q0p1ZlNyZEYwNHREUmVYSFBTTkNJNWNhZmRSWHZpRktETXkxclpKamhLOTNXaWt6TW1YdkEzdWcyWVdwdw?oc=5",
+      "fecha": "2026-12-21T13:18:28.000Z",
       "auto": true
     },
     {
@@ -1029,27 +1050,6 @@
       "medio": "La Prensa Oriente",
       "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTFBIT01oY3VPRFM5bnRjb1pPbXNGQ2xWcHdLY0t2bFFXcmF4QWJSZFRoSklUZk5pci01ZmZiYVhHeXhZUlNieEVmNWIyaXA0aDdXT29VTGJOcUNtLXRpeGt5VDVJVFU4aUtTcnpBeUs1SW5MSFkxVml2RmdnOFJsWEVpY3VYeEZGVWlQM2k5VFV6R3FnWGJVb0hLenNWWVZTRFBQTlh4c08wQjl6Tmp1OVhNRkRyNmZFUFdSQ3FEQ2tqNTYtQ0dsODRMVQ?oc=5",
       "fecha": "2026-12-05T14:29:16.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Rionegro celebra 57 años de historia, identidad y orgullo en sus tradicionales fiestas",
-      "medio": "Primero Oriente",
-      "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa2dlUzZjYV91VjFTUmxVclNLSEhFYURDQkktOTFiV3NmMkZVbk1VY2ktNUFMNVRJVG8xbXpGam95WktYSTNYSHFZcXVfSUk2OGxjdE9NVjZUR1lFOFd2YXUwb2JYVGZKQV80S2duaDF0UzNnTGdRYW94TkwwLWNTS3hxTmt2OVk1cDFBUHNhaW83QmFwMndSaXpNUHhrVWg4dG9waU9rMW5ZemRLY095MzduMA?oc=5",
-      "fecha": "2026-12-05T08:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "“Suso el Paspi”, nuevo embajador de la cerámica de El Carmen de Viboral",
-      "medio": "MiOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SendnWWdwOXNoeEJmazZpQlNuSFVtZ0drNlRVeE9pbEw0LTZKV3dhVmRGdlpIYnVWbmxsWU41NG5nbTlLWkdGNnRSbGdHSERpMW4wbTh0cF9lcWdVTEpnRERDRGw?oc=5",
-      "fecha": "2026-12-05T02:30:27.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Preocupación en el Oriente antioqueño por escasez de agua: dos municipios ya aplican racionamientos",
-      "medio": "Telemedellín",
-      "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96M3RkNVMxT0s1Y2JUamo0QW5SekEwWk94b2Y0Z29aTHk5OWo5TnZxaWZNZUU5VGF5end5a09HUERNSEtfUW8xdC0yN2piN1pQTUhZNkJadHh2c0pnLWdWM1l6T290bFZ6QlpHM0FiYm1ic2JYWk9IVlFSdnk?oc=5",
-      "fecha": "2026-12-05T00:46:30.000Z",
       "auto": true
     }
   ]
