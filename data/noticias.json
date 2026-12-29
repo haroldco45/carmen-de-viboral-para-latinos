@@ -1,7 +1,14 @@
 {
-  "revisado": "2026-12-28T18:49:04.328Z",
-  "actualizado": "2026-12-28T18:49:04.328Z",
+  "revisado": "2026-12-29T02:15:52.445Z",
+  "actualizado": "2026-12-29T02:15:52.445Z",
   "noticias": [
+    {
+      "titulo": "Lo buscaban por concierto para delinquir y lo hallaron en El Carmen de Viboral",
+      "medio": "Minuto30",
+      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdjZBZFRsRDQzTjA3LWRNMzROZXgwUW5WSGplWHZhaU9pYXlnQ3hxVTVoZFdfSTdoRlZZelowbktVV2h0UV9KQVJoVUxIQUwtZVhnMkdJeE1vdTRucDhYTnU4c0RDM2o1VkRwU3pWOGF6dWF4OFFaNEtidEdLZ0ktMzUzWHF1WDREWndZT0k1UWVvQjFUZ0E1NXYzRnU3aFdraEVrUERIcmVScW9IODZCejF3?oc=5",
+      "fecha": "2026-12-29T00:03:24.000Z",
+      "auto": true
+    },
     {
       "titulo": "Accidente en la vía Rionegro – El Carmen de Viboral deja dos fallecidos y una mujer herida; autoridades investigan causas",
       "medio": "Pulzo",
@@ -91,6 +98,13 @@
       "medio": "DiariOriente",
       "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JUmFqd2JqNUx3a2ZJcTdBV1BGOTgtRk1naExUdThHNHI3dFhfZzlUNHdnS0lKMEFBM0s1UmJfMWlVMVdqLS15c0tnZVhPYlVnYjdiOUFiT3lzcC1ibXBZSjg5NF9odnpLdUwyZExwZ1E?oc=5",
       "fecha": "2026-12-27T00:08:22.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Revisión del POT de Rionegro analiza alternativas para planear el crecimiento urbano y garantizar mejores condiciones de vivienda",
+      "medio": "La Prensa Oriente",
+      "enlace": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNMlFHcUFTRnBzMVdIeEY3RUNTbkpGWkNTRUVCcklrZFpPaXJzM0p0NDAtNS1zNmI0MDlIQ2VOcXNuMUNTSUhyOHhvTUFWZ0l4ZFFZVTJTVmxoeFdvVEg2YTNOYmJCRDJ1N0NhcEFmYnRYZ2w5Sy1jZTE4dHFoSnlnZFNrcjhrU0h1a1doNTRqMHd3YlZJOXptb3Zubl9GLXctNEpjX0xYOWdXeE1vdjA3TjNBbFBGNkl2aFZsdG15aWRWN2FRWHJhN1FTaGJUNUZHVEhpXzF0WTlKVE9FaFZ6NlBiR0J0ZkVfaFB3a3ZRbnVvZTJUemU0eTBzZVhMYk5PeWJScTliRFlyY3VPSHBBQkcwS0o1bTQ2?oc=5",
+      "fecha": "2026-12-25T14:42:12.000Z",
       "auto": true
     },
     {
@@ -371,6 +385,13 @@
       "medio": "La Prensa Oriente",
       "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVXc2ejhiaVBUU3huRmxObndhUzBnS2w2QmVUZVZkNHJRUnlLMGpmV1FwZzJRRk54XzNzTUwtQmM4QU5rUlVHNngxb1BIYWR2WGxOWnFDb3Q4WVh4NDh0ekxGdVprWTFCWHFTVFNpY3VwVnEwXzlLalZfRkJzSkJZWEx3aEpmNENiZFZsVW9vdlFIdGZSOW9GNk1pWm1VakJwSlNkRHBES2VLSk1QamN3RG9HRzR3QlBhNHJ0cDl1akdqZ01wa0dsRjl3a2U1WkFydGY0a1Q1cnBKSW1GdWU0MEJXeXY?oc=5",
       "fecha": "2026-12-16T13:22:36.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Más de 160 personas participaron en el segundo Desfile de la Loza en El Carmen de Viboral",
+      "medio": "La Prensa Oriente",
+      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZndFeFFRNWpzMWN0WGJ2cVNuODFtV2gyOTQ4NDJpWnhEdW5TLXlRRHFsU0I5MDlJOHdlbU1kLTNsQnIwNmVJeThwOU15NlRXQTJ2UVIzaHc1Wk9GSTVOLTdoeHQ1UWJkcHZsOWlBRlptSS1YVkM1UVUtUmVzQ0U4NHlmdTh0N1pzeTN6UUtKd3g5M3ZRdUc2ZS14cFhTQ19BNFEwV1kzR1VjeHozV0FzdlluOTgzb1pXSHBydTR5SVl1SVNzZk8tRFQzaw?oc=5",
+      "fecha": "2026-12-16T08:00:00.000Z",
       "auto": true
     },
     {
@@ -1029,27 +1050,6 @@
       "medio": "El Colombiano",
       "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNnlNcExOTkVTOGtTeUM2RnE1bDZMb0dUWm10T2lPZDJHcVdGNlk4NTRfYXBIQV9IZ1dEUElWQ2M1V0F6MWN5X3dmb3V6ZHQ3eEg5ZEtEbjlKV2tlTV9EaWpNc0F3YjkwalozeXRpTHItN1NwRURRV3M0dU45bEVpcFJnalM0dDVPZTVDdE5CejlCRU5sb196TmVpbFhLYWFqbkHSAacBQVVfeXFMTTZPWTNZaHY0S0lYT2dzV1lFVmwwdWJ4dVpoV0lhT1daeWZ4dGp5V3RZWWNSNlJGSTIwV1ZzOUJOWU9DcnJLNklHREdqN01EczcyUWdoOVZ2QjR3R3VBUG9kcUdYTnc0QUJzYmp6Ymg4X0o4U2JvNmZpNDNFdHNkSkRHU1IwQVlmcVZEZ1dJNnFnNXktSUVzUExwMEhDTWR5V2RMYVVWVVk?oc=5",
       "fecha": "2026-12-07T20:44:31.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "‘Mi rostro es mi rastro’: taller de arte para niños en El Carmen de Viboral",
-      "medio": "Vivir en El Poblado",
-      "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ3hMSnFsdFJ5LW9YWG9XN1VlWEFJZVJRQW1pbzdBRlVJdk5sY21XbWtiU3JMM3FHODgzcXNBajRBVG5vVUZjTjFIdEY3YzlRQnZ5eGFFaEhZdUdtU0JBN3IyRG91T2RSYjZsVThwV3VYa3hmRFFJR252UDlWWUM1YjNZVmVxVDRMRGZzWVVpeVBYbV81a0VVTkhYWQ?oc=5",
-      "fecha": "2026-12-07T20:40:31.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Autoridades investigan tres muertes ocurridas el fin de semana en La Ceja",
-      "medio": "MiOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYWdINS1iSGt3N3JaVllhX0VoVklKcklTaVYyOUFuNmQtQzBHTS1lVVlmR3Z1b3ByNHU1X0N1TGh1aHpKWWZRS1F6UkQ5OHZFMzBMczRoYXl1SFVSWXZxdTJVWmpxZXJxZm5QMDVpVF9DN2FhRkpYYmJLaFo5STNYVE9nRlZpZTU1cFE?oc=5",
-      "fecha": "2026-12-07T20:01:28.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Desfile de la Loza reunió a más de 160 participantes en el tercer día de las Fiestas de El Carmen de Viboral",
-      "medio": "MiOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaDNsRGNfWTRoQW5CWENPaVFJWFZIeW1rQ3c2Tm8xQXBBSFltOUlBWjFDbkc5Q0JZRzVPOG53NjlNNlVJdnZ4b3FpYXZnTHQ2aG1Xc2pyQ2hDVmhtVDZHcnFlUm40ODI3OWtWbjVNUG5DQ2xsNE40QlA2bHk1YVdBb2VFRzdrdWFoaFo0YnhIcVI?oc=5",
-      "fecha": "2026-12-07T18:12:31.000Z",
       "auto": true
     }
   ]
