@@ -1,7 +1,70 @@
 {
-  "revisado": "2026-12-30T11:40:37.937Z",
-  "actualizado": "2026-12-30T11:40:37.937Z",
+  "revisado": "2026-12-30T19:16:47.868Z",
+  "actualizado": "2026-12-30T19:16:47.868Z",
   "noticias": [
+    {
+      "titulo": "Alcaldía de Rionegro entregó nueva vía que conecta varias veredas y beneficia a más de 6.000 habitantes",
+      "medio": "La Prensa Oriente",
+      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOaHpvaWhGSHBqSmpSdS02TkpodzNFaXZuci1UVjVscXlieVhWYzN5Wm8wZFZCc2lfWUlKRVpreXg5M2g3YzR0TV94Q1FTU1prbVhKblV6My03SVZCMDhkd09wSEVRb2Q0bnNSNjB0WjlJQkUwdm8td1hhS29tLTdqTEl6TTd6a3N0S0tmQ0pnd1J2Zy10UWNJamtROS1Qc3cxUVJuTGM0UGNKQTU3aDI3ekJDQjVSQzRyTDk4MnFSRnphXzRHOElGN0RxenBSNXB2ejhycU5NWXdGQUViYjVEQ3k3WVI5WTZpWXlwSUVVbW90NEpGVWY3aEtqbw?oc=5",
+      "fecha": "2026-12-30T18:12:22.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "El Carmen de Viboral declaró calamidad pública por falta de agua: ya son tres municipios de Antioquia",
+      "medio": "Minuto30",
+      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa1JSZE5ZLWhJNklFdWVTX2FzQWMwczdiVmhROEo4RllQVVVFUkJCS0Q1Uko1WEVoOEs5c2RUV3B0N1dDSUZXNWQ3Rk5FQ3F1UU9XUFRnYmlDampwd0VoczFHcENEOFlmemZKaVZ2MkdRb2JrbjlaZy15TGpyX2RnWTk5a2xLWUthMTBtYWlmVkpQa2hzcEtITkg2YWd1NnN3QVlobElIN2FEUDFrbV9KeGd6T3lDX0pPenQ2WGJvX0ZYMmpZSjZLTU50TmFaRHc?oc=5",
+      "fecha": "2026-12-30T17:21:51.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Carmen de Viboral declara calamidad pública por sequía",
+      "medio": "Minuto30",
+      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTDdTM3lCbHB3Q2NPdWVzVVNGcEFDR0tzZFVFRm5DRkhiNXVpMnlSbE5Oa0xqOWZMWHRGVHl2cEt5U24zT0JZdlBnZHV2eU0xV1JhYl9OSGMtOHZOWjhhT1lyYTVIUW40QW1IT3FkNmNvVEcwbFZEZmI3Y0ItRDRNWWpfTmdQb2Y2WlFvNTZzYnp0bGV5?oc=5",
+      "fecha": "2026-12-30T17:20:31.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Segunda etapa del Túnel de Oriente alcanza el 32 % de ejecución entre Medellín y Rionegro",
+      "medio": "Hora 13 Noticias",
+      "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KakJ4TlBEVm91bmpKZVpiU0FSaGxUVkRCZ1FvY0NKQV8zQmJhX2Etd1BtRnBkMTljYVI3Rm0tdldrVnU3cUlvTC1QWkxaUl9Ja3pDYUpxUExqcDE0S3BXMEFn?oc=5",
+      "fecha": "2026-12-30T16:02:23.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Superservicios pone la lupa en el racionamiento de agua de El Carmen de Viboral",
+      "medio": "Minuto30",
+      "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV2VDRG9aZVpGY0k1czFPeE80dktRa3NycE5ZUTdSeXhGT0xCbUdGS3pkTnNOajAtMnFwOTNFNDlEaTZNMVNVTHJUNDRDN0NmOUNTUzkzQjJGM184YnROcnNGMWZjODRUeGNtc0pyUWd4VjEyOV9pMnhrdVdqNGozcUszLWRBWE8ya0E1MUdB?oc=5",
+      "fecha": "2026-12-30T15:57:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "El Carmen de Viboral declara calamidad pública por escasez de agua ante el fenómeno de El Niño",
+      "medio": "Caracol Radio",
+      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdF9sWG5BUjNkcWN4T291ZXlNX0QzdmF2eGRHNTdIQjZTUUx4UmoyWThGanJaZDVQcUFXQ3EtYzA0cElKWkNqeGdVSFVxeTRxR093eFdoZldDWkVxOEE4N21XeWUxT2ZDazNuamNQTVpJeU5aVjNNMFE3T3RSa2tObWExa3l0TDlfR3E3VVA5and6X1FUd1hKMjNKc2FsZlk5ZXdnQlJ2bjc4NFVIX3J3U2FfYWhsSHk2VmlBTWdyMk55WkVPSGdvdNIB3AFBVV95cUxOemJsV21ZbzVoNmpUQTU4dm10RC13U1JFM0R2Rlo1emlUYzljNWhodUhyMWR5NmNNQkdvZTU2WDNVTHVNdF9QSXRwOTF2UGU5VVVhUzg0MGU3MFpxY0dKWS1GZG5TNG11bWRPZHh5VHMxUEpGQ0RoNXYyRTJCQ0x3NzBHZVY2TmVleFJjTFpPUV9QbUtTR2lOZFJOR3MxLUFsYUdMa0FKYVZnMU1yeVBTSlhaWGdQRVRrODNuNXVpVnVRak5VdEVXRGNjVlRNR1FnY3A3VDJxTUxEenIw?oc=5",
+      "fecha": "2026-12-30T15:44:44.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Carmen de Viboral declaró calamidad pública por falta de agua: ya son tres municipios en Antioquia",
+      "medio": "Blu Radio",
+      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNWZ4MVBBbWI4Zk5PWDRxaDRSWEVtaXdKRjdqeE4ydVZIYzVlRVFRWE9GUndPYmZycktNeU5OdTJ5RTdqSGlSQi05dUMwRGNzUmI1OVFTcTRSV29JNldVaVc0M01aaFlrMzFhY3VHdFdUM1NPM09IMXowSl9MMlNoMEhNRmZPTjQwY2hDdDhkT3d3aEpoVldzX2NfRUxKcmVoMGFBRHhlcW5BeWFZZUxsSTZLWWdjM0RXcnhRU052Ty1IMVE3djBMSlZWbWZibEo4N092amYwUGFBR3liZnpn0gHsAUFVX3lxTE93VFYtNnE2c1BCbk5EZmJnRVZpSGctR2F6Zkxtc2R4V0xBYlp1WjdJdXVYTFNQNTdfRGVNc08xWkxmajQyQlZoUkowWklSa1NNNmd1MHdLVUx2QTZTWDgtNWx3dnMwTmVxNTRoYXJmaWk5VDJMa3B0SGlELWRoOWl3VnRzQlcwc2hqVTBtdy00WEtidTI5N0lNZFg2aFlTZkRlQkxaaTBwTzBGc010NlNlcGNQbEt1dnJ6TXhzTFNLNl9yTzBQNHFmSHJLR1N5cmZoY292OUJVQWRrczh5Ti01TlIxaWxJbmpMSzFI?oc=5",
+      "fecha": "2026-12-30T15:09:15.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Revelan cómo van las obras del megaproyecto de ampliación del túnel de Oriente entre Medellín y Rionegro",
+      "medio": "Valora Analitik",
+      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa0hKLWUxd2E4OWJOcklsdlh0d2o0Q2V0Q3lIenVWQjI3WWM4b2dSeG14MVhZeVgzc2hyM193TGdtcEZXVHhab0gxalR6OVFiQlJNbnpldWZGbVFMdGdFM2pGNGtwWWxfdkdRRW5NeDlxVzNBWFBjMVJUMGFUOWlPa0hZbHJDR1RRZVdOTzFjZExMc1BlUFN0bm56cEpHVnU0UmVFdjhoMklyN2NqVjExZ1VDenIyaUc1RnlNSUU1WEHSAcYBQVVfeXFMT3ltUDJfUVVrM1Z6VkRvWlRKaFpyTmZlS1NEdTl4ZjUzWndXb2JaRW5WRGItNjBxRlpQWXZQVmxHcFZINXNjZXBXenRqWDFmZ1RMdDJjWmVJVzhuTW9IVDVkc2RESEV0aDVYeTNEVzFZeFQ0VVZEVG0zSkpkbTF5SU1wQTZyaWFza3Qtd19mTnJSMFFZd2RvdFJ4TEdsM0k4T2F0NTV3ZUxwRVJZRHhsaUJCNk9rSlBrMWdmUi1sQ2gxTFJBUW1R?oc=5",
+      "fecha": "2026-12-30T14:40:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "¡Atención! Denuncian aumento de intentos de extorsión en Rionegro: dos casos recientes alertan sobre nuevas modalidades",
+      "medio": "MiOriente",
+      "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd1JTUlc5bUxqR3k2a2wzd19oemhQcTNMQ24wQ283NDZ5NHZuZmc2YlBWM1g1aW9qby1CQWhkdUQybVVwWWlfdEY0d1VUUFI4WXdQX1lxMGROX3JSOE9Zb1hrT1poZzVKdFRKZmRzLXdwVnF1YlJMNWh5Y2NSTVdNaHpfc2lfdw?oc=5",
+      "fecha": "2026-12-29T22:25:16.000Z",
+      "auto": true
+    },
     {
       "titulo": "Se conocen más detalles de la Porzana carolina, el ave migratoria que por estos días visita un humedal de Rionegro",
       "medio": "MiOriente",
@@ -49,6 +112,13 @@
       "medio": "MiOriente",
       "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9XOWxMMDJzcDdwRDhldFlKOGUtSzg3YjdRWDF2dTN2NlI1UmZKcGx0NEhUYzJ3R3d2VnZOSUdTYkIyVzhqWGVaTEFPT0h1MXFoNHdfRS1EcjZkaWh1cGlhdGVrODZGb0ZteURRNnVJcUxnZFpSelBRMzRn?oc=5",
       "fecha": "2026-12-27T20:30:18.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Iba en moto: pareja falleció en accidente en la vía Rionegro-El Carmen | Q´HUBO Medellín",
+      "medio": "Qhubo Medellín",
+      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdWpWSXdHeXkzYmJxZ1RROUYxeDdjOXluWDhhcE5YdjFTV0FaNEdKbVpiUGRfdmF3X29GSUlqSWRYYngxLU1kVnltUmZ3cUdValJtM2NZVk11eWo3YWY2Z3FtcFpNZTJEcGNEUlgzWUhpTWJQV3NQMXBRYTZBM0RzbkFRRm5qeHEyWm5XNElHOFItWU8zcmZpeHRCUVVIMk52M3dRLXp1bnFFNkwyV0UxOFhJTzk4QWhSTXFMWjZDdk5hRndpLUHSAdABQVVfeXFMUHlORzJEZ3FVX05pVldZMzZMSGp2ZnlXblVEOUk5OUdudzY3MGRtcG1GYzZwc2syZjZ2LXB0a0RmRTBwcGlDaHVIcVVIUTJVanItc040LVVJcHhnNW1xWG9DcVpKdWdBZkhKOHVKMkNldWlSWldfS1g3OWhtNDRrMmRxMmdEa0h6ME5Cb3g4T040QjFVX3JfSFVGRFNCWjhXeFp0MmFaU2FvYnFaaENoTC1SZXdOVnNpN0NKR3VibWVNTmd0SWRBVGt1Q3hIX3dyUA?oc=5",
+      "fecha": "2026-12-27T20:20:51.000Z",
       "auto": true
     },
     {
@@ -980,76 +1050,6 @@
       "medio": "El Colombiano",
       "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRDZwRzRGeHVGbkVPY0ZoV0ItYjlzYlhXNWtDNXhnVGNZNFFBM0tfY2JsbkNSZjhWdUZlVjRmU0pvWHVWSFM5bW1IeHM5eGp5RWJmNmU2dmNJanFfY3MwVzUzUGxwZk1kNTNIY1FxU0hWOWJUbVpoVjJLdDFfaVU4VUZDeEpJZ25Vc1BnM01wdWZ5dEN0d0JTYmtVWXl3NWNVc1Ztd2E3dHJmck8yX3VrcmQ1TdIBuAFBVV95cUxPS242aFNickJZVW55U2JjUk1OdUtXS1hHWF8tVnptMGFyR19UN0NxOHhza1JTeHNrODJvcVRYUGY0TUpKb0MyUGhiTUZ1dDB0aHNqdlU4RzRWd1J4S1IwV2FMYWdscVE4Q2FLT1g2VGdyMXJtdmt4bENNWTZIN1JhWTRFWW8yRTEtZlpMVUgtcEo0TTV1M1VpemJ0YTRPcDZ4RlF6a0JwWjNZWGRUWWNodlRxMWRLRVNJ?oc=5",
       "fecha": "2026-12-08T21:50:06.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "El Carmen de Viboral promocionó su oferta turística en Colombia Travel Expo 2026",
-      "medio": "MiOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS1lpZzRXQkMzU3c5Ync1Qm00MmJKWjFRUmVsSm1SWHQzb190ZVdWbnppMmIzVXVtNW9mS3A2XzZiaVRyblNGanRkclF2ajFCSURnVUVvSENOaUxwWGFTRm9yMTBRQU9TRFRLWGRSVFVUU0hFM083TmJfNDJaeGhLWDdfVFljQmM3QnlhS2ZSSFhvendwUVdLdG9HWnhOSXdobHZBcnM4Nld0WUxlclZJdkk4Z2NFZGlfN2ZTWHZUUm0zWkowcU1N?oc=5",
-      "fecha": "2026-12-08T21:25:21.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "El Carmen de Viboral, nuevamente golpeado por la violencia: asesinan a Diana Carolina durante la Noche de Velitas",
-      "medio": "Análisis Urbano",
-      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVGdnUTNoc18wR1dSNWRVazBFanJPOFlmc2VKWnU4WVlCVmVSVnN3OXdGYW9FdlFzUUlpWUFoNGFkRlhXVWVWTVNlekxXcXJUMFFqcWgwSVVQbmluZFJxS1RpMVcwLUpzZjRTcDg2REZJNzk2OVU0TVNlZjhWR1ZCb2hCWmJLRHRSUkw0TVFMSVZENWFpX1BhMFhoUzZDVGNLSms0ZHNVUHJwRks5OElTZklJUGNmRVhjR0dHRlZJMjNYckp6SVdLazJBWU1LRjM0UTVWUFN3OXVwbDBPRDRz?oc=5",
-      "fecha": "2026-12-08T20:01:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "La tradición, la cultura, y el reconocimiento a los saberes, protagonistas en las Fiestas de La Loza",
-      "medio": "Orientese co",
-      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbHdrSnNnRDNreHJBQ2x5cUV0TGFCUXp3OVNWY2ctRmlUTzFnMnFETFp2NUVHTmV2TTFBb094MlQ2a2Y1dTAyclZueVNLbC1DSGxRSVYxWEp2VUptYlRwQ1VYRHpuaWxSWHhrLVVVNXlqRVRuNUpzTkVkbE41NVVXMm8wTkd0NjZDRkQ0MGFhbDV3VzNwZndUWHpQQjM4X2ZSOG8zOWRXbGl0QWJIc2JnZDNtUUNHT2MyYVBR?oc=5",
-      "fecha": "2026-12-08T19:31:38.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Asesinaron a una mujer de 25 años en El Carmen de Viboral durante la Noche de Velitas",
-      "medio": "La Prensa Oriente",
-      "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZXVFbDNKVVNYMjNrd2EzLXRVOGVZQV9LMkRzSFhON3A4dnNYdVhSSW4wWVhaeVgtQ2UtU2FGQWdlUFdqbkxBcmNEd2tPckpscld1TGo2bFRFSDhSeDZscXZTSUd5Q05IOXRsU291N2x6VlVTU1RERjdSTlJGUEZLYTBXdTV6d1BnaFBBdkIySno4Z2RDUF8wMEhhOHIxQ1RLLWp3SkNtMHBUSzZEWEFIdFpKdFpLN3ZkclZId0ZhMy1WV1ppS24yYkliVHlPOUtHMGc?oc=5",
-      "fecha": "2026-12-08T19:27:47.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "La Ceja, Rionegro y Guarne están en el top 10 de los Juegos Departamentales a tres días del cierre",
-      "medio": "La Prensa Oriente",
-      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUGZ4djZVX0VHOUVSOTF2Qkd4WUJzMTBZMm40TVZlTXI0bWR3UU1ZWG5qWXdLUXlzdmF4SW5oQVJ1c1Q3bDhBdnJJWVhUcVp6Y05RTk9KZW1fX200bzhQUXYyT0x1ZFczQ1dWVDA5bXcxbmhyNDJVbXdPRjhFR2RHV24tTGpzUkVHaXloLUQ4d1FwSy1OeUpqMzFKSGxLWDhaZHg2aFI0aDB4THZBLUxZdmg2ajBOSEZYcXBNSmh3RExWMFVVSEtRc283TXRkS1BFaGZDcGtUNA?oc=5",
-      "fecha": "2026-12-08T19:20:32.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "¿Por qué se está yendo el agua en El Carmen de Viboral? Dagran explica las causas",
-      "medio": "Entre Ceja y Ceja",
-      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUm51R2w2UF9JdllLX0pjek4tb2hubGprZmU1cHZ1UHllOTBwTUtWTEZvT0p3bWtsWWQxUkZyZVptcWRpT0QtLW1Wd2d3a2pJQmVnZGlzTEVCOFlWTVFtRlo5Tnl5dEFqeU45ZG9FX1BjUlRBbFM1Q1Q5ZkMwd0lQU2JTRTBiNkRwRnBRVUZrVzZzSU90MTEtUkJHckg4LXN2SXpUTndKWE1yd0xnVGVudTlRSnQxNWc?oc=5",
-      "fecha": "2026-12-08T18:41:46.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Asesinan con arma de fuego a una mujer en El Carmen de Viboral durante la Noche de las Velitas",
-      "medio": "Hora 13 Noticias",
-      "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oWXRWY3dWd21hQmhySUVsQW83TjNRU3F1M29KSGcwbHFOaFI3YmFobjVOR1J6YzhCdHZ5MThjSzQ5aGdzWHNUUU1ibjV1RzRFNlYtWnZ3aHl0ZXpVNVdCZTJRcHZ5Z2NXVUdHcDh0OA?oc=5",
-      "fecha": "2026-12-08T18:20:08.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Antioquia llegó a 20 quemados por pólvora tras la Noche de Velitas: Rionegro, Granada y El Santuario reportaron casos",
-      "medio": "DiariOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fajBwMk9DeXppQTZIdXgtdmZyOHBwVDRnaHdPSmtGVUNwRWs3SEI1amZ0SklCUVJaU2hLMU40VnJmWXZjam5jNWIwLWdBd185dVZHVWRIVDJNZ0g0TE5GUnk0X1dRb0Ry?oc=5",
-      "fecha": "2026-12-08T17:49:48.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Rionegro arrasa en el tenis de mesa y celebra tres títulos en el boxeo de los Juegos Departamentales",
-      "medio": "MiOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOXzI1TjVkLUNXX3NLbDQwNGFkNC1PbksteXZMMFMxMmU2Sk5TNEgtVFcyamY2aTdDU3lVYVJLdTN1VU5wQ0J4QVplQy03bk00bVRsN3NHMU1iVDNnQWx6bG16SVY5bFY4VmdYWEpoNnFVWTU1RFZmLXpwbnVmMVBuSmk0SU82VzNmOVA1SllOU200UzV1QUlBWm5xa1piVnVHNjlkRDB2S0FVVWRzWEY2WDgwRU5tOTY4ZUpQMmRkd3BzZnM5bzhZelR2cUZseFpaYm96UXg3T25yUQ?oc=5",
-      "fecha": "2026-12-08T17:37:53.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "EPM invertirá $4700 millones en aguas residuales de Rionegro",
-      "medio": "MiOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNenlOZzNScWNjdENPWmk5VExCMjFiakJGbENCbEVvTTlYajlXWjVObllwdk83SDNvNDc2YndTYUU5b3dDdVllZWQ1ZkFrbmxpZFhDbVVDTDJvQ2M5azBpVXotUVlhWUxoc012WDg2MWtZSzVZT3dsZS0tR2ttSktBS01CeG1GdWNnLTVxUHhJdnZJOVVZZlNCd3hKdUtFc3JxQVgw?oc=5",
-      "fecha": "2026-12-08T17:32:36.000Z",
       "auto": true
     }
   ]
