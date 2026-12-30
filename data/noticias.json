@@ -1,7 +1,14 @@
 {
-  "revisado": "2026-12-29T23:19:12.718Z",
-  "actualizado": "2026-12-29T23:19:12.718Z",
+  "revisado": "2026-12-30T03:40:29.803Z",
+  "actualizado": "2026-12-30T03:40:29.803Z",
   "noticias": [
+    {
+      "titulo": "Se conocen más detalles de la Porzana carolina, el ave migratoria que por estos días visita un humedal de Rionegro",
+      "medio": "MiOriente",
+      "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VelphazFnc3FIczJRcGlnSl9ReXdDQkZOcU5yWWRpUVVDOXdFRGw3YUhVM3d3RzEwRlFLNWN1VEd5NEhvZU1WY1ZrNktEamVTcjRERkZKZ1BaOHhRMDFKenR1dzNMWm8zd0hHemFuX2FZVE1iTkE?oc=5",
+      "fecha": "2026-12-29T21:29:47.000Z",
+      "auto": true
+    },
     {
       "titulo": "Capturan a un hombre por concierto para delinquir en El Carmen de Viboral, Antioquia",
       "medio": "Análisis Urbano",
@@ -1043,13 +1050,6 @@
       "medio": "Primero Oriente",
       "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ1hvMkszQS1Rd2xKRFdNZ0ZHUGNCTE1wNmlSZmtwRFBKc095WnozQlhUNWFWTmtRYXJneHhQc1ZfeFk1MEJIRWNIMEV5cXVKT2lZcFdheEJnNlhNTHUxR000bUNfNDh5NFNDcURSc1dzdjhwMFhNNjRpUVhxNFJ3M05PLVJvdEJtYTl1a21RMi1Kd0I4YnpLZmFubVdZWlhGSUVNSk0tWnZuenJVOWZFRGR4M2NNVWQ3dTZj?oc=5",
       "fecha": "2026-12-08T03:25:52.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Capturan en Marinilla a alias ‘La Diabla’, señalada de perfilar víctimas para homicidios",
-      "medio": "MiOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNazFZeHd0VjZzV2pMR0Z1NUNyV1NwSjhfV0g0NE1Ic0tVMXRIMEYtcW5vNDJUb2FsdlZMeHdwOE42Ulp0ZEZPRUowOTNvc3B5b2hrZEhZVDBlenkxaDZnb0pESFNXNnhsTHUtOVNXLVBkMEFPTHpianVQWGU5eTdIU0pR?oc=5",
-      "fecha": "2026-12-07T20:52:37.000Z",
       "auto": true
     }
   ]
