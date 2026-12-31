@@ -1,6 +1,6 @@
 {
-  "revisado": "2026-12-31T00:36:29.367Z",
-  "actualizado": "2026-12-31T00:36:29.367Z",
+  "revisado": "2026-12-31T07:12:19.744Z",
+  "actualizado": "2026-12-31T07:12:19.744Z",
   "noticias": [
     {
       "titulo": "Alcaldía de Rionegro entregó nueva vía que conecta varias veredas y beneficia a más de 6.000 habitantes",
@@ -91,6 +91,20 @@
       "medio": "Minuto30",
       "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdjZBZFRsRDQzTjA3LWRNMzROZXgwUW5WSGplWHZhaU9pYXlnQ3hxVTVoZFdfSTdoRlZZelowbktVV2h0UV9KQVJoVUxIQUwtZVhnMkdJeE1vdTRucDhYTnU4c0RDM2o1VkRwU3pWOGF6dWF4OFFaNEtidEdLZ0ktMzUzWHF1WDREWndZT0k1UWVvQjFUZ0E1NXYzRnU3aFdraEVrUERIcmVScW9IODZCejF3?oc=5",
       "fecha": "2026-12-29T00:03:24.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "¡Se complica el agua! El Carmen de Viboral opera hasta 14 carrotanques por la falta de lluvias",
+      "medio": "Minuto30",
+      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPREZ4ekx4eWV0Tk9KRGlfTkg4ZkZYcDRkSGEtSjMyNGZtaEVRY0pYRGdUM1RaZm1Ubk1zV1IyMHQwQllWUENoVUR0UWFtZVY2akswUXVLT0hLS1d4UnNUbjhvUmRFMUgyMmFfVHprN2MzMmZxNFFBQ25HLTFwRWN0UF9pYVpMVkRqUkIzdFgtbFVwUVlfSnQ5RE9lYWtkWWo4VXRRcVlKa1RDQWpBXzBoRld2M05sTmlTUXJvd2Q5Z2pIZk9R?oc=5",
+      "fecha": "2026-12-28T18:59:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Asesinaron a una mujer en plena noche de velitas en El Carmen de Viboral",
+      "medio": "Minuto30",
+      "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOREo3M1lxWTJKdHlOb1dBV1VNTGpjQnZhWXZ4c1dXTzdQeFRCbWRMOGgya0tOUkRvTlFMbWFGcGRNVHRzRUNMa0xYYmliY3JJUE9kbG84X0cwVGZYeVJpQk9FeDg1WElqeGFjeXd6bnJPT05UY3ltX1B1d05jbTh2eUVCUXBHQ1NZeGJZeGMzYzRHZmpfbUdWcUFtaS1sQUM5NVhoMGEwUHNEZw?oc=5",
+      "fecha": "2026-12-28T18:57:00.000Z",
       "auto": true
     },
     {
@@ -955,6 +969,13 @@
       "auto": true
     },
     {
+      "titulo": "¡Alerta en el Oriente antioqueño! Cinco municipios ya registran quemados por pólvora en diciembre",
+      "medio": "Minuto30",
+      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUndxSFRqTFp5eWJ1ZzdJaHdsMGdxXzIxYkRJWE90dXNHeGdhaGlkTVB4aWxnalRQOEQ1MlNYX0YzZU0zUno3eURJM0lVU3RlVjAwcnJOOThaSkNnckNCSmVkdGFUbGhvSFVKZDhfdWlKYkpQLXlMZnBxVXVhZV9sc3RKZ2d3NHZpRENxdVExVEp5SGZTTURSRlM3bTJKaG1FQ1F0ZkthQ2IwLTV3cWZCandzVXBoOWpHdFpUN1FBME1Pc3JpMWxyZA?oc=5",
+      "fecha": "2026-12-10T08:00:00.000Z",
+      "auto": true
+    },
+    {
       "titulo": "Plazoleta San José abre sus puertas como nuevo punto de encuentro en El Carmen de Viboral",
       "medio": "Orientese co",
       "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLUNTNzI5UUpRejdjSVljdnFza19ESmxLTEVSRUZseFRBc3dZRGFsR2EtbVJtSHNydnoxRWdNS2x5ODh6b1RUVlZIOTl3YjhaVzJOTnVNZUh5aWl1SXlDWTdpVVJFamZLWk5wOG5CZlBia1BMN2phUERKMlJXRXA3S1VlZlFLbWQ1VjR6aXEzZGxxdkFXUTVWMlN4REl0Yk56T3N5NzlHT3RjTEJ5bDFFVQ?oc=5",
@@ -1029,27 +1050,6 @@
       "medio": "Alerta",
       "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcWZrcTU5OGdralQxSDlyYUFBSnhMZDItSVBrZ1BfWmNZajNrQ0pCeUd6cGhVcUE2dzZucU9FZmtRRHRuSXNaQTJ5bjY2TnNLSXoybjZuV2Njei1wN2NYV2RVVVJ4MVMtZlU0ZGduRG9nbFI3OUdma1JrVHg0djFmQzRCdHVZYS1zMHdoTkV1UjQ1bVZ5dGZsM3VHcTZBcWlRVkcwOFZ1Rk1kTV9Ud3JSMFoxLXcwZ9IBtgFBVV95cUxPYnhiQnVNS003aktLb2h5UVVXNW5nUk5rYVFrdnA4aVpfcTRvZGk5VlVndGN0MHBWLS01d291Z0VwM1NaT3AxU0pYNlpUOFhWV2tGMDlzT0F0STJhUEhhTVA1V1RDV3I4ZV9jSlllQTJTRVQ3eWNTbXFZaHpfYkowMS1TZVhPTU5McXRnbnJic3FpckRIWmxoQ2tDRVVmUzlpUlYzNm13b2k5NGRwR0FDS2VURURVQQ?oc=5",
       "fecha": "2026-12-09T12:59:07.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Capturaron en Marinilla, Antioquia, a la presunta coordinadora de homicidios de El Mesa",
-      "medio": "Caracol Radio",
-      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYzlVTHdYT2RBSkpxbS12N3JZMnEwbFM5aDhoY0NlUkdMelo4VHd4a3ZrcFNQNi12X3AweGNqVk1xQVJHV1ZrUlZ0ZnVGWGlFdXNlanhTWHRaem9GMjVPTVNlOTh5NVBDWFdMaE9NSWtuTXVOa2ZvNHVPaVhnM0RpR083eUYtaWE3RGhDT2J0SWVSdmNSZ0otNVRzS04waVRab0t3a1RuRm9nMVY3RS1xOGpOa05IZkpyRDR1dNIB0AFBVV95cUxOTklzUndaWXJfV1hVd0ZOeHoxaHh0UU1SZml3dmZrdmhJWmlQMDZjRGV4RE9VanFqeDVycy1MNFQ2YW5NcUx4ZEIzREtMRnF6cEVUSDVXa1ZjLURpOFNad0hUTGZSRVR5ZDlIb3ZNLVJkakc4VVItU01tTXUwWjV6T2cwTE56VlFDdER1dExvN1hKLVEtUDhudlc3UDdmQUhDVzFjVDdMbHFUWFRLM0NOczFEUUlOTk1FVkMtMy0xalZiLWlpMGVQdTBHNXlWdDN0?oc=5",
-      "fecha": "2026-12-09T10:28:53.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Marinilla, protagonista de la historia antioqueña, recibió homenaje en el bicentenario de Medellín",
-      "medio": "Orientese co",
-      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTGlBdnJ1OUIyTnlGaG01bUxIbmJWNDRhdXQ3c0ZZaC1PRjR5b1k5aDA4dnhHRS1sR0E3cUJGM1VaMmZpUVNCRF9VTGtodUhtcklmOWI2TUhHUkRqSWNxMTNsekNHUDI1TS11a3JuREx3NHB5SG1CLUJWa1NuTWxvdkFqUUhSWF81a2Y0b1o1WURDbXJCX2VxVFBJNWsyWXVsMEo0bmNIcDI2akZZaTN4SmNUcWdYcXlfVXc?oc=5",
-      "fecha": "2026-12-09T08:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "¡Cayó con la moto robada! Capturan a un hombre en El Carmen de Viboral",
-      "medio": "Minuto30",
-      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRklpb0lZS0RhalBHUkNwTVE2b2RzbXRPREktckRUZTZ4dVc3dDhaOURmZXVpMW1ZTTJYZVJJcERzb00xbk1nWko0TWxLVW0wTDF6VFVoZHRvdE1rTXE1MUYyZXNIYmZoMTZLalhrcnh4SGJ4anN0S0tTREozZmpiNmVKQjlCRnB5bS0tN1lxRTBGbXZRTlEwRmUzcnZaQnVQejVOTFBVcDFBeC0wXzlN?oc=5",
-      "fecha": "2026-12-09T08:00:00.000Z",
       "auto": true
     }
   ]
