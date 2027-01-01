@@ -1,15 +1,6 @@
 {
-  "revisado": "2027-01-01T02:33:45.676Z",
+  "revisado": "2027-01-01T10:07:09.892Z",
   "videos": [
-    {
-      "id": "e1iGQxGj87k",
-      "titulo": "EL PUEBLO DE LOS PLATOS Y CERÁMICAS EN LA CALLE - Carmen de Viboral",
-      "canal": "Valentina Tips",
-      "hace": "hace 4 m",
-      "duracion": "28:36",
-      "tema": "El Carmen de Viboral",
-      "visto": "2027-01-01T02:33:42.008Z"
-    },
     {
       "id": "eChMoen7dtY",
       "titulo": "El Carmen de Viboral, tierra de la cerámica",
@@ -17,7 +8,16 @@
       "hace": "hace 6 a",
       "duracion": "4:40",
       "tema": "El Carmen de Viboral",
-      "visto": "2027-01-01T02:33:42.008Z"
+      "visto": "2027-01-01T10:07:06.299Z"
+    },
+    {
+      "id": "e1iGQxGj87k",
+      "titulo": "EL PUEBLO DE LOS PLATOS Y CERÁMICAS EN LA CALLE - Carmen de Viboral",
+      "canal": "Valentina Tips",
+      "hace": "hace 4 m",
+      "duracion": "28:36",
+      "tema": "El Carmen de Viboral",
+      "visto": "2027-01-01T10:07:06.299Z"
     },
     {
       "id": "fBXexupMuL4",
@@ -26,7 +26,7 @@
       "hace": "hace 11 m",
       "duracion": "5:39",
       "tema": "El Carmen de Viboral",
-      "visto": "2027-01-01T02:33:42.008Z"
+      "visto": "2027-01-01T10:07:06.299Z"
     },
     {
       "id": "F54GazOOgA8",
@@ -35,16 +35,7 @@
       "hace": "hace 4 a",
       "duracion": "10:37",
       "tema": "El Carmen de Viboral",
-      "visto": "2027-01-01T02:33:42.008Z"
-    },
-    {
-      "id": "tXe8LbJRyB0",
-      "titulo": "Así es El Carmen de Viboral: el PUEBLO COLOMBIANO donde todo es de CERÁMICA ",
-      "canal": "De Curiosos",
-      "hace": "hace 2 m",
-      "duracion": "17:42",
-      "tema": "El Carmen de Viboral",
-      "visto": "2027-01-01T02:33:42.008Z"
+      "visto": "2027-01-01T10:07:06.299Z"
     },
     {
       "id": "Kprk4w-fj78",
@@ -53,16 +44,25 @@
       "hace": "hace 7 m",
       "duracion": "19:19",
       "tema": "El Carmen de Viboral",
-      "visto": "2027-01-01T02:33:42.008Z"
+      "visto": "2027-01-01T10:07:06.299Z"
     },
     {
-      "id": "hUWctzY-57E",
-      "titulo": "El Carmen de Viboral: cerámica, alas de colores y un hotel que es una obra de arte",
-      "canal": "Lugares chimbas de Antioquia ",
-      "hace": "hace 5 días",
-      "duracion": "46:07",
+      "id": "i1LAVkLu3Qo",
+      "titulo": "El Carmen de Viboral - La Historia - Visión Antioquia",
+      "canal": "visionantioquia",
+      "hace": "hace 17 a",
+      "duracion": "7:53",
       "tema": "El Carmen de Viboral",
-      "visto": "2027-01-01T02:33:42.008Z"
+      "visto": "2027-01-01T10:07:06.299Z"
+    },
+    {
+      "id": "D7kEv7wMn0U",
+      "titulo": "El Carmen de Viboral",
+      "canal": "DronPaisajesyHorizontes",
+      "hace": "hace 1 a",
+      "duracion": "7:28",
+      "tema": "El Carmen de Viboral",
+      "visto": "2027-01-01T10:07:06.299Z"
     },
     {
       "id": "lGpl7ekEOM8",
@@ -71,7 +71,7 @@
       "hace": "hace 2 m",
       "duracion": "16:35",
       "tema": "El Carmen de Viboral",
-      "visto": "2027-01-01T02:33:42.008Z"
+      "visto": "2027-01-01T10:07:06.299Z"
     },
     {
       "id": "GxIUpilceWI",
@@ -80,7 +80,7 @@
       "hace": "hace 3 m",
       "duracion": "1:36",
       "tema": "cerámica El Carmen de Viboral",
-      "visto": "2027-01-01T02:33:42.599Z"
+      "visto": "2027-01-01T10:07:06.912Z"
     },
     {
       "id": "wmo7Ifneh14",
@@ -89,7 +89,7 @@
       "hace": "hace 8 a",
       "duracion": "1:01",
       "tema": "cerámica El Carmen de Viboral",
-      "visto": "2027-01-01T02:33:42.599Z"
+      "visto": "2027-01-01T10:07:06.912Z"
     },
     {
       "id": "4uKUk2UL2kU",
@@ -98,88 +98,79 @@
       "hace": "hace 4 m",
       "duracion": "7:36",
       "tema": "cerámica El Carmen de Viboral",
-      "visto": "2027-01-01T02:33:42.599Z"
+      "visto": "2027-01-01T10:07:06.912Z"
     },
     {
-      "id": "z_sk10wU8gY",
-      "titulo": "Proceso cerámica en El Carmen de Viboral",
-      "canal": "Safari Televisión",
-      "hace": "hace 1 a",
-      "duracion": "31:14",
+      "id": "tXe8LbJRyB0",
+      "titulo": "Así es El Carmen de Viboral: el PUEBLO COLOMBIANO donde todo es de CERÁMICA ",
+      "canal": "De Curiosos",
+      "hace": "hace 2 m",
+      "duracion": "17:42",
       "tema": "cerámica El Carmen de Viboral",
-      "visto": "2027-01-01T02:33:42.599Z"
+      "visto": "2027-01-01T10:07:06.912Z"
     },
     {
-      "id": "J1pSUPnVpNI",
-      "titulo": "Los Tucanes de Oriente - Fiestas de la loza (El Carmen de Viboral)",
-      "canal": "Los Tucanes de Oriente",
-      "hace": "hace 4 a",
-      "duracion": "0:58",
+      "id": "B1SOSQIxKZM",
+      "titulo": "El CARMÉN DE VIBORAL y su FAMOSA CERÁMICA",
+      "canal": "Viajando Con El Paisa",
+      "hace": "hace 2 a",
+      "duracion": "22:36",
+      "tema": "cerámica El Carmen de Viboral",
+      "visto": "2027-01-01T10:07:06.912Z"
+    },
+    {
+      "id": "r_e0199kYpA",
+      "titulo": "GRAN SEMIFINAL /TORNEO ABIERTO NACIONAL FIESTAS DE LA LOZA 8 H MORALES 16 VS STIVEN CASTAÑO",
+      "canal": "BILLAR EN CASA HD",
+      "hace": "hace 2 sem.",
+      "duracion": "1:10:22",
       "tema": "Fiestas de la Loza El Carmen de Viboral",
-      "visto": "2027-01-01T02:33:43.241Z"
+      "visto": "2027-01-01T10:07:07.483Z"
     },
     {
-      "id": "9Ddqr95am08",
-      "titulo": "Especial último día de fiestas de la loza 2017 Diciembre 11 2017",
-      "canal": "Administración Municipal El Carmen de Viboral ",
-      "hace": "hace 9 a",
-      "duracion": "7:14",
+      "id": "YKSGN60T3Sk",
+      "titulo": "FIESTAS DE LA LOZA EN EL CARMEN DE VIBOAL DEL 6 AL 8 DE DICIEMBRE",
+      "canal": "CANAL 8 la union",
+      "hace": "hace 7 a",
+      "duracion": "0:53",
       "tema": "Fiestas de la Loza El Carmen de Viboral",
-      "visto": "2027-01-01T02:33:43.241Z"
+      "visto": "2027-01-01T10:07:07.483Z"
     },
     {
-      "id": "_nR3EvnO0QQ",
-      "titulo": "Promo fiestas de la loza 2017",
-      "canal": "Administración Municipal El Carmen de Viboral ",
-      "hace": "hace 9 a",
-      "duracion": "1:08",
-      "tema": "Fiestas de la Loza El Carmen de Viboral",
-      "visto": "2027-01-01T02:33:43.241Z"
-    },
-    {
-      "id": "Lp1rwNpUa1o",
-      "titulo": "Festival infantil de las Fiestas de la Loza El Carmen de viboral 2026",
-      "canal": "Trova Fans",
-      "hace": "Transmitido hace 3 sem.",
-      "duracion": "1:44:20",
-      "tema": "Fiestas de la Loza El Carmen de Viboral",
-      "visto": "2027-01-01T02:33:43.241Z"
-    },
-    {
-      "id": "hQB572wBhCQ",
-      "titulo": "concierto de ñejo en las fiestas de loza el carmen de viboral 2015",
-      "canal": "Kevin Estrada",
-      "hace": "hace 11 a",
-      "duracion": "9:15",
-      "tema": "Fiestas de la Loza El Carmen de Viboral",
-      "visto": "2027-01-01T02:33:43.241Z"
-    },
-    {
-      "id": "xC8ToQgtrbM",
-      "titulo": "Fiestas de la Loza 2026: El Carmen de Viboral celebra su tradición artesanal",
-      "canal": "Noticias Telemedellín",
+      "id": "Ks9cz9vgUxI",
+      "titulo": "GRAN FINAL TORNEO ABIERTO NACIONAL FIESTAS DE LA LOZA /Henry Morales  16  VS Montoya 18.",
+      "canal": "BILLAR EN CASA HD",
       "hace": "hace 3 sem.",
-      "duracion": "1:21",
+      "duracion": "47:14",
       "tema": "Fiestas de la Loza El Carmen de Viboral",
-      "visto": "2027-01-01T02:33:43.241Z"
+      "visto": "2027-01-01T10:07:07.483Z"
     },
     {
-      "id": "94wa-NrhZaA",
-      "titulo": "Fiestas de La Loza El Carmen de Viboral 2014 Informe  1",
-      "canal": "DM Medios (DmProducciones)",
-      "hace": "hace 12 a",
-      "duracion": "11:53",
+      "id": "oIbKACDToww",
+      "titulo": "UNA LOCURA !! LA FIESTA EN LA LOZA DE LOS PADRES EL 25 DE DICIEMBRE",
+      "canal": "PuroRol",
+      "hace": "hace 5 días",
+      "duracion": "21:43",
       "tema": "Fiestas de la Loza El Carmen de Viboral",
-      "visto": "2027-01-01T02:33:43.241Z"
+      "visto": "2027-01-01T10:07:07.483Z"
     },
     {
-      "id": "r4haBPnoX_8",
-      "titulo": "Fiestas de la Loza El Carmen de Viboral, Néstor Martínez Jiménez",
-      "canal": "DM Medios (DmProducciones)",
+      "id": "Gz3IB96AvJ0",
+      "titulo": "El Carmen de Viboral  fiestas de la loza 2014",
+      "canal": "Gaama Producciones",
       "hace": "hace 12 a",
-      "duracion": "5:20",
+      "duracion": "19:31",
       "tema": "Fiestas de la Loza El Carmen de Viboral",
-      "visto": "2027-01-01T02:33:43.241Z"
+      "visto": "2027-01-01T10:07:07.483Z"
+    },
+    {
+      "id": "6IItiKa-FL8",
+      "titulo": "Patrocinadores fiestas de la loza 2016",
+      "canal": "Administración Municipal El Carmen de Viboral ",
+      "hace": "hace 10 a",
+      "duracion": "1:22",
+      "tema": "Fiestas de la Loza El Carmen de Viboral",
+      "visto": "2027-01-01T10:07:07.483Z"
     },
     {
       "id": "A7rohEIk4vc",
@@ -188,7 +179,7 @@
       "hace": "hace 2 a",
       "duracion": "9:40",
       "tema": "río Melcocho",
-      "visto": "2027-01-01T02:33:43.870Z"
+      "visto": "2027-01-01T10:07:07.990Z"
     },
     {
       "id": "TBWaqKlQx4g",
@@ -197,16 +188,7 @@
       "hace": "hace 4 a",
       "duracion": "18:47",
       "tema": "río Melcocho",
-      "visto": "2027-01-01T02:33:43.870Z"
-    },
-    {
-      "id": "xRzJ6DsGyzk",
-      "titulo": "Instrucciones de cómo llegar al paradisíaco río Melcocho el más cristalino Hostal Puente Amarillo",
-      "canal": "Montañero Andariego",
-      "hace": "hace 2 a",
-      "duracion": "3:01",
-      "tema": "río Melcocho",
-      "visto": "2027-01-01T02:33:43.870Z"
+      "visto": "2027-01-01T10:07:07.990Z"
     },
     {
       "id": "oQSfhoqoev0",
@@ -215,7 +197,25 @@
       "hace": "hace 5 m",
       "duracion": "24:53",
       "tema": "río Melcocho",
-      "visto": "2027-01-01T02:33:43.870Z"
+      "visto": "2027-01-01T10:07:07.990Z"
+    },
+    {
+      "id": "xRzJ6DsGyzk",
+      "titulo": "Instrucciones de cómo llegar al paradisíaco río Melcocho el más cristalino Hostal Puente Amarillo",
+      "canal": "Montañero Andariego",
+      "hace": "hace 2 a",
+      "duracion": "3:01",
+      "tema": "río Melcocho",
+      "visto": "2027-01-01T10:07:07.990Z"
+    },
+    {
+      "id": "KZ6thIT1yng",
+      "titulo": "El Melcocho el rio mas cristalino de Colombia!!😱 Como llegar??",
+      "canal": "Tacoma",
+      "hace": "hace 3 a",
+      "duracion": "12:39",
+      "tema": "río Melcocho",
+      "visto": "2027-01-01T10:07:07.990Z"
     }
   ]
 }
