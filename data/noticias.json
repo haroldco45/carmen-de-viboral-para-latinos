@@ -1,7 +1,35 @@
 {
-  "revisado": "2027-01-01T18:06:32.303Z",
-  "actualizado": "2027-01-01T18:06:32.303Z",
+  "revisado": "2027-01-01T23:29:04.247Z",
+  "actualizado": "2027-01-01T23:29:04.247Z",
   "noticias": [
+    {
+      "titulo": "Operativo en Rionegro deja una captura y pólvora incautada",
+      "medio": "MiOriente",
+      "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96VDJNcjgyWHBReFFrOUpwempneHY0a0JnNl9tZXlPVEpJd0NMM2Y5ZGVsWGsxQXJuUVVyTUc5dDZ2M1RkbmduLTdGeVIwS3U0eXQySnU2R0lhZFhlQ2pjWTJZSTg0R3BxLTZXLTg4cUNDejJkMmc?oc=5",
+      "fecha": "2027-01-01T21:41:58.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Antioquia suma 10 nuevos lesionados por pólvora en el primer día de 2027, dos en El Carmen de Viboral",
+      "medio": "DiariOriente",
+      "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tUWNsTnFjbkFuVGFhUW5lWUNyeFZhc0p2cGE2eF9aeGNGNEF1UC1fNC0yZm85aThLRE9zOGdXSDcxWUVsZWphbm5pbEQ4RXJrdk5zYU1KTW4xS3g5YWxvQ1VFZWtpdHFfVGhtNmpLczNJUQ?oc=5",
+      "fecha": "2027-01-01T21:18:06.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Falleció Dainnel, joven cantante urbano de El Carmen de Viboral, en accidente de tránsito",
+      "medio": "DiariOriente",
+      "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMUpjZ281S3ZoWGIyeUxFM0lKakFILVZ3OXh2TWtjZHRjblpLTFl3MWVMbXFLeWtIZzd5MDlxNDMtS3NaRm9jeTNmRkozRGpZZlQ5TGo3T1FHUnplT08yVjRma2FlbXQ5SG9kek4tX25MdF9DMDRuN3BnazQ0bzR6MU5Mbi1PRkFs?oc=5",
+      "fecha": "2027-01-01T19:22:26.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Cantante urbano Dainnel murió en accidente de tránsito en El Carmen de Viboral",
+      "medio": "La Prensa Oriente",
+      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOVBnMEZJeENXVk1qOXdXZ19SdWgyQml3NmkyaXZOTXdScHdkMXJwSld1NElCR0JFdEtQRUVPa0E2c3l5T2pfOE1iX0V2SGtvR2FSdkh6b0hkbHBjNVFSTU1qenpMX1lBaERfQ3BpcWpMVEk5VzFPTEtKcFZmdUg1TW05elRSb1c3bDAydzBkNE45cjBNZHF3dlUzOUdEVVRELW9NRDNFaXpNYUJ5c2paRnNfMVk3cUVfVUpOWDJMTi1qSHlXVmppYg?oc=5",
+      "fecha": "2027-01-01T18:54:47.000Z",
+      "auto": true
+    },
     {
       "titulo": "Comunidad sacó un vehículo de un parqueadero en llamas en El Carmen de Viboral por presunto globo",
       "medio": "MiOriente",
@@ -175,6 +203,13 @@
       "medio": "Minuto30",
       "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdjZBZFRsRDQzTjA3LWRNMzROZXgwUW5WSGplWHZhaU9pYXlnQ3hxVTVoZFdfSTdoRlZZelowbktVV2h0UV9KQVJoVUxIQUwtZVhnMkdJeE1vdTRucDhYTnU4c0RDM2o1VkRwU3pWOGF6dWF4OFFaNEtidEdLZ0ktMzUzWHF1WDREWndZT0k1UWVvQjFUZ0E1NXYzRnU3aFdraEVrUERIcmVScW9IODZCejF3?oc=5",
       "fecha": "2026-12-29T00:03:24.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Las Cuchillas ganó las Olimpiadas Veredales de Rionegro tras cuatro meses de competencia",
+      "medio": "MiOriente",
+      "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV285SVRTdk55eWE1dTdBMHNJRFpITlhnTC1qQnkwRjlaTXZxal9fclVqNFo4XzFPajFSQTdvbkVTUEFIeEtIbTJOTjVJVk0zQ0xadzVYdlE4RTA3U1dnMzBXU0xhcXlxN192WXh4V25YdUxQY21Sa21EendmSFJmSQ?oc=5",
+      "fecha": "2026-12-28T19:37:00.000Z",
       "auto": true
     },
     {
@@ -668,6 +703,13 @@
       "auto": true
     },
     {
+      "titulo": "Golpe al lavado de activos: Fiscalía ocupa bienes por más de $641 000 millones; uno de ellos en Rionegro",
+      "medio": "MiOriente",
+      "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYM2ZicndYdFkxSkNmVWg0N2hBQ3MxcXBtNUVPczk0SzlxX19MSjgtT2tDTUlIcmdvbml0X2JUNllvLWFRUV9pNEljSl9mOXY1M013eTF2N2FFRzZZaE1XM2ZjUGFYSXJLRUhEcHlQYlIyNDBBNThDUjdiZkFrNkk?oc=5",
+      "fecha": "2026-12-15T08:00:00.000Z",
+      "auto": true
+    },
+    {
       "titulo": "Más de 1.000 corredores participaron en la Media Maratón de la Loza 2026 en El Carmen de Viboral",
       "medio": "DiariOriente",
       "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRnBYYkxaNGw0V2JHTzMwQUxzYVNSSVpvTkN6b05hbUczQ2M3SG93SUR1Yjg0UkxzVUZ4Q0FKbjVrTDNzYnJvUUQ2OFNWbUJZY0xBYnFJRVFiLVYwLVhTX21YUXIzdkVrTmRsSmsyV0hqU0pxdlhGS2cxWDZMcTFGMW9YVGFidHc?oc=5",
@@ -1008,48 +1050,6 @@
       "medio": "La Prensa Oriente",
       "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNelFhMUtsT01DMzEwa2lmTEpKWWlMMEh5Nkp1SHNXeXFQUXE2c21lYzFFdDRaeGxHczFGTU13UERxNm5MZGJQOS1CQ1VXZ0plUWl4UnJNNmVSZEFGekRYYm5jSENzWWRDSWtxOVBubS1WRmhvUEVOSWxnNjdYLTFQdVV0dkNZa29FTUVSclRnLVhSMUJPblRDOVZTSTNFNlNySjlCZENxMHZJTXZYQ0RjSEtXNThxQ3dvcDQyNHVVcXA2YnF3TmFsNFhsZ2dvc1AyWlFHT1FMVnI?oc=5",
       "fecha": "2026-12-10T23:41:45.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "El deporte del Oriente se destacó en la final departamental disputada en Rionegro y Envigado",
-      "medio": "La Prensa Oriente",
-      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ3pNZy1SZ195clpTdS1pb2pyYVNTVVJkTEoxd1NPX2dwVkotTDk2bDFTalRtdFBJcVZLMGszUlJCM25wUFJVNUJlZndOc0swZmtJYTNacWZkUjNjUkhXZ0p3S0hpUWRpSExrOHR3UllqQ1VEMnMwVHprVkROa2d3WThuSkFhZm9kQk1YWjBDcXdWeWZqRldtWXdlcjh4LTBmdzVBbDY0Wl84YkxRaFFMcEdBRDJseVQ5X2l5c0RsNlpGdlVlRWN2WjF2b2xNcFlD?oc=5",
-      "fecha": "2026-12-10T23:41:45.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Concurso de zapatería en Rionegro premió a seis zapateros",
-      "medio": "MiOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YM0l3ZUVfWlRYbXVLcVlET2dfRlllTFlOeS13Zk5PZWx3WnB3WWhka2JjYXdHMnNCZ3o3YWs0ekdrc2t6aGJHbVJodlh0VUxOYjZjSFBNNnRyaUZuU1NLeWZNY1V4X1I5aFBBckJSSjJWM1VwZFdj?oc=5",
-      "fecha": "2026-12-10T23:37:10.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Comfenalco Antioquia realizará concierto gratuito de música tropical con Pastor López de Yo Me Llamo en Rionegro",
-      "medio": "MiOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4WkhvTE5vb2xpeUE5bHk4MTc0SzZVR3lrT3JRbkpFZkRqN2xPTzNfMWNwZFQ5ZEM0Y0M0el83V05COGJIY2RPWjhBMHVLYnhGb1FMNkZYZWFodkxHMUlEcnUzd0JKRzV1aWJBQUFjc1pfbW93anhaOGl6UVFaVHc?oc=5",
-      "fecha": "2026-12-10T22:31:28.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Rionegro, Marinilla y El Carmen de Viboral se reunieron en consejo de seguridad subregional",
-      "medio": "La Prensa Oriente",
-      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNW5MelZRRXJIdXB3dlJhQ0pTRWZoYm8wS3ppdnVrWFBFYmpXMElmbWZDVVl0eGVRcEpYeHgzelh5VDhDOXVlV194N2xlbXYtTUZpVU9CbnA3LTNtV2xKTWQxOFVBd0ZYbUQ1T0FyWkkwYUNvZkdUNXFwU3UwVS1VYkhkRk5WT19iLUtFcFdkdmdLczhIVjZkckw3T2swcXdmaTVSX0NRUXoybG16NXVDZ1BkS2N4UDlOamVNNVNIMDZ1MkRpZEFMWjR5MXVNVHJFVTZfLUxiMmU?oc=5",
-      "fecha": "2026-12-10T22:06:26.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Frontier Airlines inicia vuelos diarios entre Orlando y Rionegro",
-      "medio": "MiOriente",
-      "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hRTJ2N2FYalkzUl9mSzlBNElVaUlEMHNSODlTNjJYSG45MWhSQzhxVEljUG9YdTFjbjZPYXlsQTRkMGMzRExnbVhJd1lxUkRqNmRNcUoyNkV4R3c5d0kwVlRWS0d5ZW56b01jU3lPSDVyVVN6Yjg2SENlcHNCR2M?oc=5",
-      "fecha": "2026-12-10T20:49:31.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "IDEA aprobó créditos por 1,09 billones de pesos para 94 municipios y financió obras viales en el Oriente antioqueño",
-      "medio": "La Prensa Oriente",
-      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVHVJOXRvWHRIT0lSX0hfeVNfaXM3dXJIbGZLYndmSmJjZXRvOWF2NXE5QXF3bm9kQTZvRUNld0ZNRnM0YWZ1UHhOM3BxTTlDR0lKdTJHYWRodndxNnpzNi1DSG1IVmJlSmVCaUJjVVV5NWFHcVNDMlR0R09tTFFsYUdKcHByNVN2dWc2WDNHZDQ3R0x3Y1MyelN2SHYzZGctUl9RdE4wRTdnWGxzbWEyeS03UkVwTjEyMHE0RFpkejFTSmlLZDJ3MzhkWG9oQWFyQzFVOXJYSWtyVUp2RnlETE1GQmYxY2JEOEVBdWZEVQ?oc=5",
-      "fecha": "2026-12-10T19:12:03.000Z",
       "auto": true
     }
   ]
